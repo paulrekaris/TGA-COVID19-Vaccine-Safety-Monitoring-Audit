@@ -26,11 +26,11 @@ This directory contains the main audit report and supporting analysis materials.
 
 ## Replication Materials
 
-- [Output Assessment Evidence Matrix (Excel Workbook)](output-assessment-evidence-matrix.xlsx) – Granular evidence matrix assessing all 19 Plan outputs. Open the file, go to the Evidence Matrix sheet (19 rows, one per assessed Plan output), filter the `Status` column (column D) to see classifications by output. The Rating Criteria sheet defines each classification; the Summary sheet pre-computes the headline statistics. For variable definitions and replication code in Python and R, see the [Dataset Codebook](dataset-codebook.md) and [Replication README](replication-readme.md).
+- [Output Assessment Evidence Matrix (Excel Workbook)](output-assessment-evidence-matrix.xlsx) – Granular evidence matrix assessing all 19 Plan outputs. Open the file, go to the Evidence Matrix sheet (19 rows, one per assessed Plan output), filter the `Status` column (column D) to see classifications by output. The Rating Criteria sheet defines each classification; the Summary sheet pre-computes the headline statistics. For variable definitions and replication code in Python, R, and Stata, see the [Dataset Codebook](dataset-codebook.md) and [Replication README](replication-readme.md).
 
 - [Dataset Codebook](dataset-codebook.md) – Documents variables, classification codes, evidence tiers, and rating scales used in the evidence matrix. Defines documentation status classifications, severity rating scale, analytical objective categories, and all matrix variables.
 
-- [Replication README](replication-readme.md) – Replication code in Python and R for all summary statistics reported in the dataset paper, with quick start guide and file structure notes.
+- [Replication README](replication-readme.md) – Replication code in Python, R, and Stata for all summary statistics reported in the dataset paper, with quick start guide and file structure notes.
 
 ## Visual Summaries
 

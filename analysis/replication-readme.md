@@ -26,9 +26,9 @@ Expected output:
 Name: count, dtype: int64
 ```
 
-Full replication code for all three analytical operations is provided below in Python and R.
+Full replication code for all three analytical operations is provided below in Python, R and Stata.
 
-Tested with Python 3.13, pandas 3.0 and openpyxl 3.1 (pandas needs openpyxl to read .xlsx files), and R 4.3 with readxl 1.4.
+Tested with Python 3.13, pandas 3.0 and openpyxl 3.1 (pandas needs openpyxl to read .xlsx files), and R 4.3 with readxl 1.4. The Stata block has not been run by the author.
 
 ---
 
@@ -132,12 +132,56 @@ mean(df$`Rating (1-5)`)  # → 3.26
 
 ---
 
+## Stata
+
+The Stata block has not been run by the author. After running it, use `describe`, then check that `count` returns 19 and `tabulate Objective` shows seven categories.
+
+```stata
+* Load evidence matrix (headers on row 2)
+import excel "output-assessment-evidence-matrix.xlsx", sheet("Evidence Matrix") cellrange(A2) firstrow clear
+
+* Note: Stata strips special characters from column names on import
+* "Output ID" imports as "OutputID" and "Rating (1-5)" as "Rating15" — run describe to confirm
+describe
+
+* Drop the blank row and footer; leaves the 19 outputs
+drop if missing(Status)
+
+* Documentation status distribution
+tabulate Status
+
+* Clean Output ID: some IDs are stored as numbers, e.g. 5.0999999999999996
+gen id = OutputID
+replace id = string(round(real(OutputID), 0.1), "%3.1f") if real(OutputID) < .
+
+* Derive seven objective categories from the Output ID prefix
+gen Objective = ""
+replace Objective = "Governance"                       if strpos(id,"GOV")==1
+replace Objective = "Enhanced AEFI Reporting"          if strpos(id,"1.")==1
+replace Objective = "Signal Detection & Investigation" if strpos(id,"2.")==1
+replace Objective = "Regulatory Actions"               if strpos(id,"3.")==1
+replace Objective = "Communications"                   if strpos(id,"4.")==1
+replace Objective = "National Collaborations"          if id=="5.1"
+replace Objective = "International Collaborations"      if id=="5.2"
+
+* Status by objective cross-tabulation
+tabulate Objective Status
+
+* Severity rating by objective
+bysort Objective: summarize Rating15
+
+* Mean severity rating across all 19 outputs
+summarize Rating15
+```
+
+---
+
 ## Notes
 
 - Variable names and column headers are defined in the [codebook](dataset-codebook.md) Section 6
 - Classification criteria are defined in the [codebook](dataset-codebook.md) Section 2–4
 - The criteria for revising any classification are specified in the Rating Criteria sheet within the evidence matrix
-- The Evidence Matrix sheet ends with a blank row and a "Last Updated" footer. The code drops them, leaving the 19 assessed outputs. Some Output IDs are stored as numbers in the spreadsheet, and the R code normalises them
+- The Evidence Matrix sheet ends with a blank row and a "Last Updated" footer. The code drops them, leaving the 19 assessed outputs. Some Output IDs are stored as numbers in the spreadsheet, and the R and Stata code normalise them
 - The seven objective categories are derived from the `Output ID` prefix (Section above); the raw `Assessment objective` column holds the full per-output objective text
 
 For variable definitions, evidence tier classification, severity rating scale, and analytical objective categories, see the [codebook](dataset-codebook.md).
