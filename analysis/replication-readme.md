@@ -26,7 +26,9 @@ Expected output:
 Name: count, dtype: int64
 ```
 
-Full replication code for all three analytical operations is provided below.
+Full replication code for all three analytical operations is provided below in Python and R.
+
+Tested with Python 3.13, pandas 3.0 and openpyxl 3.1 (pandas needs openpyxl to read .xlsx files), and R 4.3 with readxl 1.4.
 
 ---
 
@@ -61,6 +63,7 @@ import pandas as pd
 
 # Load evidence matrix (headers on row 2)
 df = pd.read_excel('output-assessment-evidence-matrix.xlsx', sheet_name='Evidence Matrix', header=1)
+df = df[df['Status'].notna()]  # drops the blank row and footer; leaves the 19 outputs
 
 # Documentation status distribution
 df['Status'].value_counts()
@@ -97,6 +100,7 @@ library(readxl)
 
 # Load evidence matrix (headers on row 2)
 df <- read_excel("output-assessment-evidence-matrix.xlsx", sheet = "Evidence Matrix", skip = 1)
+df <- df[!is.na(df$Status), ]  # drops the blank row and footer; leaves the 19 outputs
 
 # Documentation status distribution
 table(df$Status)
@@ -104,6 +108,8 @@ table(df$Status)
 # Derive seven objective categories from the Output ID prefix
 to_objective <- function(oid) {
   s <- as.character(oid)
+  n <- suppressWarnings(as.numeric(s))
+  if (!is.na(n)) s <- format(round(n, 1), nsmall = 1)  # some IDs are stored as numbers, e.g. 5.0999999999999996
   if (startsWith(s, "GOV")) return("Governance")
   if (startsWith(s, "1."))  return("Enhanced AEFI Reporting")
   if (startsWith(s, "2."))  return("Signal Detection & Investigation")
@@ -126,46 +132,12 @@ mean(df$`Rating (1-5)`)  # → 3.26
 
 ---
 
-## Stata
-
-```stata
-* Load evidence matrix (headers on row 2)
-import excel "output-assessment-evidence-matrix.xlsx", sheet("Evidence Matrix") cellrange(A2) firstrow clear
-
-* Note: Stata strips special characters from column names on import
-* "Output ID" imports as "OutputID" and "Rating (1-5)" as "Rating15" — run describe to confirm
-describe
-
-* Documentation status distribution
-tabulate Status
-
-* Derive seven objective categories from the Output ID prefix
-gen Objective = ""
-replace Objective = "Governance"                       if strpos(OutputID,"GOV")==1
-replace Objective = "Enhanced AEFI Reporting"          if strpos(OutputID,"1.")==1
-replace Objective = "Signal Detection & Investigation" if strpos(OutputID,"2.")==1
-replace Objective = "Regulatory Actions"               if strpos(OutputID,"3.")==1
-replace Objective = "Communications"                   if strpos(OutputID,"4.")==1
-replace Objective = "National Collaborations"          if OutputID=="5.1"
-replace Objective = "International Collaborations"      if OutputID=="5.2"
-
-* Status by objective cross-tabulation
-tabulate Objective Status
-
-* Severity rating by objective
-bysort Objective: summarize Rating15
-
-* Mean severity rating across all 19 outputs
-summarize Rating15
-```
-
----
-
 ## Notes
 
 - Variable names and column headers are defined in the [codebook](dataset-codebook.md) Section 6
 - Classification criteria are defined in the [codebook](dataset-codebook.md) Section 2–4
 - The criteria for revising any classification are specified in the Rating Criteria sheet within the evidence matrix
+- The Evidence Matrix sheet ends with a blank row and a "Last Updated" footer. The code drops them, leaving the 19 assessed outputs. Some Output IDs are stored as numbers in the spreadsheet, and the R code normalises them
 - The seven objective categories are derived from the `Output ID` prefix (Section above); the raw `Assessment objective` column holds the full per-output objective text
 
 For variable definitions, evidence tier classification, severity rating scale, and analytical objective categories, see the [codebook](dataset-codebook.md).
@@ -174,5 +146,5 @@ For variable definitions, evidence tier classification, severity rating scale, a
 
 Social Science Data Editors. (n.d.). *Template README for social science replication packages*. https://social-science-data-editors.github.io/template_README/
 
-**Version:** v1.2  
-**Last updated:** 15 October 2026
+**Version:** v1.3  
+**Last updated:** 29 November 2026

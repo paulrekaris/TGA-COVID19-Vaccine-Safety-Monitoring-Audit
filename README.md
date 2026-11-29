@@ -829,7 +829,7 @@ The probability that comprehensive implementation documentation exists but could
 
 ## Falsifiability
 
-The methodology is explicitly falsifiable: any finding can be disproved by production of contradicting documentation. Corrections and additional evidence are welcomed, and would be incorporated into future versions with transparent version history.
+The methodology is explicitly falsifiable: any finding can be disproved by production of contradicting documentation. Corrections and additional evidence are welcomed, and would be incorporated into future versions with transparent version history. Classifications and severity ratings are the auditor's application of the published codebook to the public evidence matrix. Independent re-rating against the codebook is invited, and any disagreement can be reported as a challenge to a specific classification.
 
 ## Alternative explanations for absent records
 
