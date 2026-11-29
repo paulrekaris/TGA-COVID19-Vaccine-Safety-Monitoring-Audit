@@ -2,7 +2,7 @@ name: Export Traffic with Daily Summary and Email
 
 on:
   schedule:
-    - cron: '17 12 * * *'
+    - cron: '5 11 * * *'
   workflow_dispatch:
 
 jobs:
