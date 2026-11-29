@@ -6,7 +6,7 @@
 
 ## 1. Purpose
 
-This codebook documents the variables, classification codes, evidence tiers, and rating scales used in the evidence matrix underlying the TGA COVID-19 Vaccine Safety Monitoring Documentation Dataset (v1.9.6). The matrix assesses 19 analytical outputs derived from the TGA Safety Monitoring Plan (February 2021) — comprising 17 pharmacovigilance strategies and two additional governance-related outputs. The primary analytical unit is the assessed output classification, with each output mapped to associated documentary evidence, evidence tiers, severity ratings, and explanatory metadata. All summary statistics are directly reproducible from the matrix using standard analytical tools.
+This codebook documents the variables, classification codes, evidence tiers, and rating scales used in the evidence matrix underlying the TGA COVID-19 Vaccine Safety Monitoring Documentation Dataset. The matrix assesses 19 analytical outputs derived from the TGA Safety Monitoring Plan (February 2021) — comprising 17 pharmacovigilance strategies and two additional governance-related outputs. The primary analytical unit is the assessed output classification, with each output mapped to associated documentary evidence, evidence tiers, severity ratings, and explanatory metadata. All summary statistics are directly reproducible from the matrix using standard analytical tools.
 
 Documented classification outcome across all 19 outputs: 3 Fully Implemented, 13 Partially Implemented, 3 Not Documented.
 
@@ -110,7 +110,7 @@ The following statistics are directly reproducible from the evidence matrix usin
 
 The dataset evaluates the extent to which documentary evidence associated with the published monitoring framework can be identified and mapped to specified outputs. It does not assess clinical effectiveness, vaccine safety outcomes, or whether undocumented activities may have occurred outside retrievable records.
 
-Classifications reflect the evidentiary position based on retrievable documentation as at November 2026 (v1.9.6). Each classification is anchored to identifiable documentary evidence, and the criteria for revising any classification are specified in the Rating Criteria sheet within the evidence matrix.
+Classifications reflect the evidentiary position based on retrievable documentation as at November 2026. Each classification is anchored to identifiable documentary evidence, and the criteria for revising any classification are specified in the Rating Criteria sheet within the evidence matrix.
 
 Later document releases or institutional disclosures may alter the available evidence base. Corrections and additional evidence are welcomed and will be incorporated into future versions with transparent version history. Independent re-rating against this codebook is also welcomed, and any disagreement can be reported as a challenge to a specific classification.
 
@@ -126,5 +126,4 @@ Replication code for all summary statistics is provided in [Replication README](
 
 ---
 
-**Codebook version:** v1.4  
-**Last updated:** 29 November 2026
+**Last updated:** 30 November 2026
