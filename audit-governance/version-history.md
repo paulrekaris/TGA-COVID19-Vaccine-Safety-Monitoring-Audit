@@ -64,6 +64,7 @@
 - Report: dose wording refined to more than 68.4 million doses to 23 July 2023, most under provisional registration, with the Spikevax and Comirnaty full registration dates and a note that the AIR data does not split doses by registration date.
 - Slide deck: peer regulator comparison refined to the FDA and EMA documents verified against their published records, with the slide title reworded, the TGA's published safety reports added, the Comirnaty and Spikevax AusPAR dates aligned and the dose wording matched to the report.
 - Replication README refined to v1.3: Python, R and Stata code now handle the evidence matrix footer, and software versions added.
+- Evidence matrix refined: Output IDs stored as text so they import identically in Python and R.
 - Limitations and Falsifiability section and codebook (v1.4) refined to invite independent re-rating against the codebook.
 
 ### Sources and records

@@ -28,7 +28,7 @@ Name: count, dtype: int64
 
 Full replication code for all three analytical operations is provided below in Python, R and Stata.
 
-Tested with Python 3.13, pandas 3.0 and openpyxl 3.1 (pandas needs openpyxl to read .xlsx files), and R 4.3 with readxl 1.4. The Stata block has not been run by the author.
+Tested with Python 3.13, pandas 3.0 and openpyxl 3.1 (pandas needs openpyxl to read .xlsx files), and R 4.3 with readxl 1.4. The Python and R code was tested on 30 November 2026 against the evidence matrix with the Output IDs stored as text. The Stata block has not been run by the author.
 
 ---
 
@@ -196,4 +196,4 @@ For variable definitions, evidence tier classification, severity rating scale, a
 Social Science Data Editors. (n.d.). *Template README for social science replication packages*. https://social-science-data-editors.github.io/template_README/
 
 **Version:** v1.3  
-**Last updated:** 29 November 2026
+**Last updated:** 30 November 2026
