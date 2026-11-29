@@ -112,7 +112,7 @@ The dataset evaluates the extent to which documentary evidence associated with t
 
 Classifications reflect the evidentiary position based on retrievable documentation as at October 2026 (v1.9.6). Each classification is anchored to identifiable documentary evidence, and the criteria for revising any classification are specified in the Rating Criteria sheet within the evidence matrix.
 
-Later document releases or institutional disclosures may alter the available evidence base. Corrections and additional evidence are welcomed and will be incorporated into future versions with transparent version history.
+Later document releases or institutional disclosures may alter the available evidence base. Corrections and additional evidence are welcomed and will be incorporated into future versions with transparent version history. Independent re-rating against this codebook is also welcomed, and any disagreement can be reported as a challenge to a specific classification.
 
 ---
 
@@ -126,5 +126,5 @@ Replication code for all summary statistics is provided in [Replication README](
 
 ---
 
-**Codebook version:** v1.3  
-**Last updated:** 21 October 2026
+**Codebook version:** v1.4  
+**Last updated:** 29 November 2026
