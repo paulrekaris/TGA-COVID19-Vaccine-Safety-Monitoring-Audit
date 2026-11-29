@@ -195,5 +195,4 @@ For variable definitions, evidence tier classification, severity rating scale, a
 
 Social Science Data Editors. (n.d.). *Template README for social science replication packages*. https://social-science-data-editors.github.io/template_README/
 
-**Version:** v1.3  
 **Last updated:** 30 November 2026
