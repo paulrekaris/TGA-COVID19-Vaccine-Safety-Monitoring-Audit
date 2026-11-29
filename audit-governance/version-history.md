@@ -4,7 +4,7 @@
 
 **Note:** This log records significant revisions only. Minor corrections, typographical fixes, and formatting changes are not individually listed but are preserved in the repository's commit history. Best efforts are made to document substantive changes; this log is not exhaustive.
 
-**Last updated:** 28 November 2026
+**Last updated:** 29 November 2026
 
 
 ---
@@ -61,6 +61,7 @@
 - Report: Senate wording aligned with the Hansard, and wording refined on the verification sentence, the statutory basis for provisional registration, the Policy’s monitoring commitment, the PGPA Act records duty, the TGA’s stated reason for refusing FOI 25-0166, department names, the cadence of safety reports, the recommendations and the glossary, with minor typographical fixes. Cover date updated to November 2026. Attributions to ICH E2E, CIOMS Working Group VIII and EMA GVP Module IX were corrected where they did not match the sources, and the Malikova (2020) citation was aligned with the paper. They are now presented as recognised good-practice benchmarks, with the TGA's adoption status stated. A footnote was added pointing to the Commonwealth–state agreements in the Policy folder. The README description of the cadence of the TGA's safety reports was refined to match the surveillance analysis.
 - Deck: Senate wording aligned, with cover date and subtitle updated. Standards table and benchmark wording refined to match the report, and the PIC/S row removed.
 - SQ13-19 gap analysis, evidence matrix and one-page flowchart: ICH E2E, CIOMS Working Group VIII and EMA GVP Module IX presented as good-practice benchmarks, with the TGA's adoption status stated.
+- Report: dose wording refined to more than 68.4 million doses to 23 July 2023, most under provisional registration, with the Spikevax and Comirnaty full registration dates and a note that the AIR data does not split doses by registration date.
 
 ### Sources and records
 

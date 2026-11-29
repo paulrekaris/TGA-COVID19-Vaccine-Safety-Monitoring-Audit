@@ -189,7 +189,7 @@ On 13 November 2020, National Cabinet endorsed the Australian COVID‑19 Vaccina
 
 The Commonwealth signed formal bilateral agreements with Australian states and territories (including the Victorian plan, dated 19 February 2021) that established governance frameworks for reporting vaccine safety and surveillance data through agreed channels, including adverse event monitoring via the TGA. These agreements operationalised the Australian COVID‑19 Vaccination Policy (endorsed by National Cabinet in November 2020), which anticipated enhanced TGA‑led pharmacovigilance and was given operational effect through the TGA’s February 2021 COVID‑19 Vaccine Safety Monitoring Plan. Together, this policy and intergovernmental framework created an expectation that the Plan’s enhanced monitoring strategies would be delivered and documented across jurisdictions. 
 
-Between February 2021 and late June 2023, more than 68.4 million COVID‑19 vaccine doses (approximately 91% of the total rollout as at October 2025) were administered to 21.2 million Australians under provisional registration on the ARTG — Australia’s largest deployment of provisionally approved medicines.
+Between February 2021 and 23 July 2023, more than 68.4 million COVID‑19 vaccine doses (approximately 91% of the total rollout as at October 2025) were administered to 21.2 million Australians, most while the vaccines were provisionally registered on the ARTG — Australia’s largest deployment of provisionally approved medicines. Spikevax moved to full registration on 21 April 2023 and Comirnaty on 13 July 2023. The Australian Immunisation Register data does not split doses by registration date.
 
 Provisional approval under the Therapeutic Goods Act 1989 permits time-limited registration on the basis of preliminary clinical data while further evidence is generated. TGA guidance provides for enhanced post-market surveillance of provisionally registered medicines, alongside sponsor obligations including additional pharmacovigilance and evidence-generation requirements. In the COVID-19 vaccine context, the TGA’s enhanced monitoring approach was set out in its February 2021 COVID-19 Vaccine Safety Monitoring Plan.
 
@@ -1052,7 +1052,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.6   
-**Last Updated:** 28 November 2026  
+**Last Updated:** 29 November 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin timestamp verified (block 942725). 
 
