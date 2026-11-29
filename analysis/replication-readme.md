@@ -146,16 +146,17 @@ describe
 
 * Drop the blank row and footer; leaves the 19 outputs
 drop if missing(Status)
+assert _N == 19
 
 * Documentation status distribution
 tabulate Status
 
 * Clean Output ID: some IDs are stored as numbers, e.g. 5.0999999999999996
-gen id = OutputID
-replace id = string(round(real(OutputID), 0.1), "%3.1f") if real(OutputID) < .
+gen str20 id = strtrim(OutputID)
+replace id = string(round(real(id), 0.1), "%3.1f") if real(id) < .
 
 * Derive seven objective categories from the Output ID prefix
-gen Objective = ""
+gen str40 Objective = ""
 replace Objective = "Governance"                       if strpos(id,"GOV")==1
 replace Objective = "Enhanced AEFI Reporting"          if strpos(id,"1.")==1
 replace Objective = "Signal Detection & Investigation" if strpos(id,"2.")==1
@@ -163,6 +164,9 @@ replace Objective = "Regulatory Actions"               if strpos(id,"3.")==1
 replace Objective = "Communications"                   if strpos(id,"4.")==1
 replace Objective = "National Collaborations"          if id=="5.1"
 replace Objective = "International Collaborations"      if id=="5.2"
+
+* Confirm every output has been assigned a category
+assert Objective != ""
 
 * Status by objective cross-tabulation
 tabulate Objective Status
@@ -172,6 +176,7 @@ bysort Objective: summarize Rating15
 
 * Mean severity rating across all 19 outputs
 summarize Rating15
+assert abs(r(mean) - 3.2631579) < 0.000001
 ```
 
 ---
