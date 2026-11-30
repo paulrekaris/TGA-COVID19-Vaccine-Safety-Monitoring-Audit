@@ -946,7 +946,7 @@ Rekaris, Paul, Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vac
   author = {Rekaris, Paul},
   orcid = {0009-0000-1338-9578},
   title = {Documentation Gap Analysis: Implementation Audit of TGA COVID-19 Vaccine Safety Monitoring Plan},
-  month = {October},
+  month = {December},
   year = {2026},
   version = {1.9.7},
   publisher = {Zenodo},
@@ -1054,7 +1054,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 **Document Version:** 1.9.7   
 **Last Updated:** 1 December 2026  
 **First Published:** 27 November 2025  
-**Archive:** Zenodo DOI current. Bitcoin timestamp verified (block 942725). 
+**Archive:** Zenodo DOI current. Blockchain and Arweave verification pending. 
 
 **Maintenance:** Updates are generally limited to material new evidence, significant corrections and other substantive developments. See the [Version Policy](audit-governance/version-control-policy.md) for further details.
 
