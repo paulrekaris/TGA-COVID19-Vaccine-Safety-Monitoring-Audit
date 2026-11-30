@@ -54,7 +54,7 @@
 > 
 > - **Peer-reviewed support:** Malikova (2020) states that all actions and recommendations in signal management must be accurately tracked and documented at every stage (p. 2), as a sponsor obligation used here as a benchmark; relevant to Finding 1 (data source reconciliation absence) and Finding 3 (expected rates methodology gap)
 >
-> - **Standards Framework Applied:** ISO 19011:2018 (audit methodology), ANAO Better Practice Guide (performance information), ICH E2E Pharmacovigilance Planning (adopted by the TGA), EMA GVP Module IX (signal management; not adopted by the TGA), CIOMS Working Group VIII (signal detection)
+> - **Standards Framework Applied:** ISO 19011:2018 (audit methodology), ANAO Better Practice Guide (performance information), ICH E2E Pharmacovigilance Planning (adopted by the TGA), EMA GVP Module IX (signal management; not confirmed as adopted by the TGA), CIOMS Working Group VIII (signal detection)
 
 ---
 
@@ -63,7 +63,7 @@
 - **ISO 19011:2018** - Guidelines for auditing management systems
 - **ANAO Reporting Meaningful Performance Information (2023)** - Performance assessment principles
 - **ICH E2E** - Pharmacovigilance Planning (adopted by TGA)
-- **EMA GVP Module IX** - Signal Management (comparative benchmark; not adopted by the TGA)
+- **EMA GVP Module IX** - Signal Management (comparative benchmark; not confirmed as adopted by the TGA)
 - **CIOMS Working Group VIII** - Practical Aspects of Signal Detection in Pharmacovigilance (2010)
 
 ---
@@ -458,7 +458,7 @@ The question "Was the Plan implemented as operational accountability framework a
 
 **Document Status:** Evidence-based analysis following ISO 19011, ANAO, ICH E2E, and GVP IX standards
 
-**Last updated:** 19 November 2026
+**Last updated:** 30 November 2026
 
 **Archive:** Complete 150+ report corpus preserved in National Library of Australia Trove and Internet Archive Wayback Machine
 

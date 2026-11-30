@@ -48,6 +48,7 @@
 - ISO checklist: wording on the 150 signals and 57 actions refined to state the difference as arithmetic.
 - QON 559 analysis and ISO checklist: Objective and Strategy terminology defined against the Plan's five key objectives and five key strategies, QON documentation levels labelled as describing the TGA's answer, and statements on Strategies 1, 4 and 5 and Findings 3 and 7 aligned to the checklist ratings. Ratings and counts unchanged.
 - Evidence matrix, codebook and ISO checklist: Output 2.8 updated, definitions added, QON 559 added to the matrix evidence sources, an unsupported Senate citation removed, and criterion 2 resting on the Policy, with the Therapeutic Goods Act framework recorded as out of scope.
+- EMA GVP Module IX: wording refined to state that the TGA's adoption of the module is not confirmed.
 
 ### Policy and agreements wording
 
