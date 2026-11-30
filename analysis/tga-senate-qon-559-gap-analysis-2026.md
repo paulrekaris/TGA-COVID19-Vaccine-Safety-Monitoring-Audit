@@ -138,7 +138,7 @@ The 14-day publication improvement is a concrete change — but it is not refere
 
 **ANAO relevance:** Performance information should enable assessment of whether outcomes were achieved and outputs delivered as planned. The answer describes inputs and processes — not outputs against stated commitments.
 
-**Finding:** Partially documented. Operational activity confirmed. Plan-level output mapping absent. Consistent with audit's partial conformity rating for this output.
+**Finding:** Partially documented. Operational activity confirmed. Plan-level output mapping absent. The audit rates Outputs 1.1 and 1.2 Fully documented and 1.3 to 1.5 Partial; the answer is rated Partial because it maps no activity to those outputs. The audit's ratings are unchanged.
 
 ---
 
