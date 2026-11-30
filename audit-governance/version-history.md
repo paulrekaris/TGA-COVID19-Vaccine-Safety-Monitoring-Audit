@@ -45,6 +45,7 @@
 - FOI and OAIC: FOI 25-0166 analysis, AICmr 54 quotations, the OAIC review date and TGA statements aligned to source, with estimates labelled as estimates.
 - Compensation analysis: replaced with the official Services Australia counts and a clearer basis for the not payable or withdrawn rate. Wording neutralised. COVERSE/UNSW figures restated as the report gives them (324 of 3,533 finalised claims paid). The analysis remains contextual and is not a finding.
 - AusVaxSafety survey total: sourced to AusVaxSafety's "at a glance" chart as at 14 April 2025 in the vaccine surveillance README and dated on the overview page.
+- ISO checklist: wording on the 150 signals and 57 actions refined to state the difference as arithmetic.
 - Evidence matrix, codebook and ISO checklist: Output 2.8 updated, definitions added, QON 559 added to the matrix evidence sources, an unsupported Senate citation removed, and criterion 2 resting on the Policy, with the Therapeutic Goods Act framework recorded as out of scope.
 
 ### Policy and agreements wording

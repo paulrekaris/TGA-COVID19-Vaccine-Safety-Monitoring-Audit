@@ -384,7 +384,7 @@ TGA’s formal OAIC submission (20 September 2024, MR22/00538, paragraph 15) sta
 
 **Criterion.** The Plan's positioning of active surveillance as informing regulatory action; EMA GVP Module IX (section IX.B.5) on audit trails of signal management activities (comparative benchmark).
 
-**Evidence.** About 6.8 million AusVaxSafety responses collected; 148 to 150 signals investigated and 57 actions taken (see the note above); no documented pathway connecting active-surveillance outputs to specific signals or actions; the OAIC searches omitted "AusVaxSafety" as a search term; QON 559 does not mention AusVaxSafety in the TGA's formal answer on collaborations, despite Strategy 2.4. Peer-reviewed practice (Malikova 2020) describes signal management as including tracked, documented actions at every stage; against that benchmark, the absence of a documented pathway is a material traceability gap. EMA GVP Module IX (section IX.B.5) expects an audit trail of signal management activities, including analyses, decisions and rationale; the TGA has not adopted Module IX, and it is used as a comparative benchmark. TGA reports 150 signals investigated and 57 regulatory actions taken, and no documented decision rationale is available for the 93 signals (about 62 per cent) that did not result in a recorded regulatory action.
+**Evidence.** About 6.8 million AusVaxSafety responses collected; 148 to 150 signals investigated and 57 actions taken (see the note above); no documented pathway connecting active-surveillance outputs to specific signals or actions; the OAIC searches omitted "AusVaxSafety" as a search term; QON 559 does not mention AusVaxSafety in the TGA's formal answer on collaborations, despite Strategy 2.4. Peer-reviewed practice (Malikova 2020) describes signal management as including tracked, documented actions at every stage; against that benchmark, the absence of a documented pathway is a material traceability gap. EMA GVP Module IX (section IX.B.5) expects an audit trail of signal management activities, including analyses, decisions and rationale; the TGA has not adopted Module IX, and it is used as a comparative benchmark. TGA reports 150 signals investigated and 57 regulatory actions taken, and no documented decision rationale is available for the 93 signals (about 62 per cent) left after subtracting the 57 actions.
 
 **Finding.** Major non-conformity. No objective evidence of a documented pathway from active surveillance to regulatory action.
 
@@ -478,7 +478,7 @@ With that stated: ICAO and IAEA frameworks treat safety management as an auditab
 
 In healthcare, high-reliability and patient-safety frameworks developed by bodies such as WHO, the Institute for Healthcare Improvement (IHI) and the Joint Commission similarly emphasise leadership for safety, a culture that encourages reporting and learning from harm, and the routine use of data systems to measure safety performance over time. The Manchester Patient Safety Assessment Framework (MaPSAF) provides a recognised tool for evaluating safety culture in healthcare settings. TGA's limited evidence of systematic learning from expert warnings, absence of a documented signal-to-action trail, and lack of performance measures for its Safety Plan contrast with these healthcare safety expectations for data-driven learning cultures.
 
-**The regulator's own standard for industry.** The TGA requires sponsors to establish and manage a pharmacovigilance system, directs them to develop written procedures, recommends an audit trail for electronic safety data, and requires a sponsor that verifies a signal and finds additional risk mitigation necessary to report it with the actions proposed or a justification for no further action (TGA, *Pharmacovigilance Responsibilities of Medicine Sponsors*, Version 3.0, 2023). On the disclosable record, the TGA's own COVID-19 monitoring does not demonstrate the same documentation discipline: no documented decision rationale is available for the 93 signals that did not result in a recorded regulatory action. That asymmetry is the accountability point.
+**The regulator's own standard for industry.** The TGA requires sponsors to establish and manage a pharmacovigilance system, directs them to develop written procedures, recommends an audit trail for electronic safety data, and requires a sponsor that verifies a signal and finds additional risk mitigation necessary to report it with the actions proposed or a justification for no further action (TGA, *Pharmacovigilance Responsibilities of Medicine Sponsors*, Version 3.0, 2023). On the disclosable record, the TGA's own COVID-19 monitoring does not demonstrate the same documentation discipline: no documented decision rationale is available for the 93 signals left after subtracting the 57 actions. That asymmetry is the accountability point.
 
 ---
 
@@ -853,7 +853,7 @@ A four-year investigation (2022 to 2026) through escalating formal processes: in
 
 This audit used ISO 19011:2018 as its method to provide a systematic, independent and documented assessment of the implementation of the TGA's COVID-19 Vaccine Safety Monitoring Plan. It is not an ISO certification audit. All evidence, methods and findings are public, for verification and critique.
 
-**Last updated:** 19 November 2026
+**Last updated:** 30 November 2026
 
 [Back to top](#table-of-contents)
 
