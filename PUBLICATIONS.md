@@ -31,7 +31,7 @@ Comprehensive independent audit assessing implementation of the TGA's February 2
   title = {Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan},
   month = {October},
   year = {2026},
-  version = {1.9.6},
+  version = {1.9.7},
   publisher = {Zenodo},
   doi = {10.5281/zenodo.17731054},
   url = {https://doi.org/10.5281/zenodo.17731054}
@@ -89,4 +89,4 @@ You are free to share, adapt, and build upon this work with appropriate attribut
 
 ---
 
-**Last updated:** 28 November 2026
+**Last updated:** 1 December 2026

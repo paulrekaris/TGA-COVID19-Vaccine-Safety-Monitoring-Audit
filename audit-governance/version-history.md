@@ -4,13 +4,13 @@
 
 **Note:** This log records significant revisions only. Minor corrections, typographical fixes, and formatting changes are not individually listed but are preserved in the repository's commit history. Best efforts are made to document substantive changes; this log is not exhaustive.
 
-**Last updated:** 30 November 2026
+**Last updated:** 1 December 2026
 
 
 ---
 
 ## Table of Contents
-- [Version 1.9.7 (Unreleased)](#version-197-unreleased)
+- [Version 1.9.7 (1 December 2026)](#version-197-1-december-2026)
 - [Version 1.9.6 (16 October 2026) — Ratings Revision and Quality Assurance](#version-196-16-october-2026--ratings-revision-and-quality-assurance)
 - [Version 1.9.5 (7 September 2026)](#version-195-7-september-2026)
 - [Version 1.9.4 (5 August 2026)](#version-194-5-august-2026)
@@ -30,11 +30,11 @@
 - [Version 1.5.0 (December 2025)](#version-150-december-2025)
 - [Version 1.0 (27 November 2025)](#version-10-27-november-2025)
 
-# Version 1.9.7 (Unreleased)
+# Version 1.9.7 (1 December 2026)
 
 [Release Notes](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases/latest)
 
-[Commits 1.9.6...HEAD](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/compare/1.9.6...HEAD)
+[Commits 1.9.6...1.9.7](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/compare/1.9.6...1.9.7)
 
 **Evidence, wording and consistency refinements since the 1.9.6 release. Findings, ratings and overall conclusions unchanged: 3 Fully / 13 Partially / 3 Not Documented; mean severity 3.26; NON-CONFORMING.**
 

@@ -5,7 +5,7 @@
 Title: Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan
 Author: Paul Rekaris
 ORCID: https://orcid.org/0009-0000-1338-9578
-Version: 1.9.6
+Version: 1.9.7
 Year: 2026
 Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
 

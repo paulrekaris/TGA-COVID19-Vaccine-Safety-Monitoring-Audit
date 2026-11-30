@@ -12,7 +12,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 - **RSS feed:** add the [releases feed](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases.atom) to a feed reader.
 - **Email alerts:** Watch this repository, choose Custom, then tick Releases.
 
-**Last updated:** 21 November 2026, 12:34 pm AEDT
+**Last updated:** 1 December 2026
 
 ---
 
@@ -27,6 +27,13 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 ---
 
 ## Updates
+
+### 1 December 2026: Version 1.9.7, evidence, wording and consistency refinements
+
+[![Audit version 1.9.7](https://img.shields.io/static/v1?label=Version&message=v1.9.7&color=blue)](audit-governance/version-history.md)
+
+- Findings, ratings and overall conclusions are unchanged: 3 Fully / 13 Partially / 3 Not Documented; mean severity 3.26; NON-CONFORMING.
+- Evidence, sources and wording refined: the Department's answer to SQ25-003155, Senate evidence and FOI decisions quoted directly, Services Australia and COVERSE/UNSW compensation figures, the AusVaxSafety survey total sourced to its April 2025 chart, and the TGA's non-adoption of EMA GVP Module IX sourced to its October 2023 FAQ. See the [version history](audit-governance/version-history.md).
 
 ### 20 November 2026: Ombudsman makes enquiries with the OAIC
 
