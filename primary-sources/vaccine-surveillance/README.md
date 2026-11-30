@@ -10,7 +10,7 @@ This folder contains vaccine surveillance reports and related materials used in 
 
 Describes AusVaxSafety as operating "as part of the national COVID-19 Vaccine Pharmacovigilance Plan, led by the TGA and the Australian Government", complementing TGA and state/territory spontaneous reporting systems.
 
-Used in this audit for estimates of approximately 6.8 million survey responses, approximately 3 million adverse event reports, and approximately 62,000 reports of medical attention.
+Used in this audit for the approximately 3 million adverse event reports and approximately 62,000 reports of medical attention. The 6.8 million survey total is taken from AusVaxSafety's own "COVID-19 vaccine safety data – at a glance" chart, as at 14 April 2025, which reports 6,887,520 surveys completed, 43.5% reporting at least one adverse event and 0.9% visiting a GP or emergency department. AusVaxSafety's earlier public statements give more than 6.5 million.
 
 **File:** [active-and-enhanced-vaccine-safety-surveillance-for-covid-19-vaccines-in-australia-ausvaxsafety-feb-2021.pdf](../vaccine-surveillance/active-and-enhanced-vaccine-safety-surveillance-for-covid-19-vaccines-in-australia-ausvaxsafety-feb-2021.pdf)
 
@@ -36,5 +36,5 @@ Transcript and documentation of Department of Health communications characterisi
 
 ---
 
-**Last Updated:** 12 March 2026  
+**Last Updated:** 30 November 2026  
 **Licence:** CC BY 4.0

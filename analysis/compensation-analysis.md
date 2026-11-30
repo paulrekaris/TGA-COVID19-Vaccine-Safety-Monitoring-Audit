@@ -45,7 +45,7 @@ The scheme requires treating doctors to opine, on the balance of probabilities, 
 
 *Counts are as at 30 June 2025. Percentages are the auditor's calculations from the agency's counts, rounded to one decimal place. The "finalised" percentages use finalised claims as the denominator; all others use claims received.*
 
-COVERSE (COVID-19 Vaccine Injury Support and Research), in partnership with UNSW, documented 91% rejection/withdrawal rate in August 2024 research, citing barriers including narrow 'approved condition' lists and difficulty obtaining medical statements affirming causation.³
+COVERSE (COVID-19 Vaccine Injury Support and Research), in partnership with UNSW, reported in August 2024 that only 324 of 3,533 finalised claims had been paid (about 91% rejected or withdrawn, calculated from their figures), citing barriers including narrow 'approved condition' lists and difficulty obtaining medical statements affirming causation.³
 
 ### TGA Surveillance Data
 
@@ -72,7 +72,7 @@ COVERSE (COVID-19 Vaccine Injury Support and Research), in partnership with UNSW
 | **Sep 2021** | FOI 4029-03: TGA presents Strategy 2.3 methodology to Advisory Committee | Internal demonstration of PRR/MaxSPRT capacity—not published to citizens¹² |
 | **Dec 2022** | 137,000+ DAEN reports documented | Peak passive surveillance activity during mass rollout |
 | **Jul 2023** | Approximately 68.4 million doses administered under provisional approval | Represents approximately 91% of total rollout—one of the largest deployments of provisionally approved medicines in Australian history |
-| **Aug 2024** | COVERSE/UNSW reports approximately 91% rejected/withdrawn claims | Independent research documents systemic barriers including difficulty obtaining causation opinions |
+| **Aug 2024** | COVERSE/UNSW reports 324 of 3,533 finalised claims paid (about 91% rejected or withdrawn) | Independent research documents systemic barriers including difficulty obtaining causation opinions |
 | **Sep 2024** | Scheme closes to new claims | 4,962 claims received in total; as at 30 June 2025, 495 paid (10.0%), 4,145 finalised and 817 still in progress² |
 | **Sep 2024** | TGA OAIC-directed searches locate no records responsive to the requested implementation documentation | Sample searches under Information Commissioner direction; one term returned 531+ TRIM containers |
 | **Oct 2025** | Senate testimony: TGA confirms investigating 148 signals, taking 57 actions | Official confirmation of extensive signal investigation activity—documentation not released to citizens |
@@ -92,7 +92,7 @@ Michelle Grace Hunder diagnosed with vaccine-induced pericarditis did not apply 
 An anonymous claimant with severe neurological injury waited three years from injury to settlement noting the process was not the "quick administrative process" promised.³
 
 ### Systemic Rejection Pattern
-COVERSE/UNSW research (August 2024) documents 91% rejection/withdrawal rate identifying systemic barriers including narrow 'approved condition' lists and difficulty obtaining medical statements affirming causation.³
+COVERSE/UNSW research (August 2024) reports 324 of 3,533 finalised claims paid, about 91% rejected or withdrawn, identifying systemic barriers including narrow 'approved condition' lists and difficulty obtaining medical statements affirming causation.³
 
 ## The Documented Transparency Gap
 
@@ -335,6 +335,6 @@ https://www.sbs.com.au/news/article/australias-covid-vaccine-compensation-scheme
 
 29. ABC News, 'Thousands of Australians fighting "cruel" battle for COVID vaccine injury compensation', 24 September 2025, https://www.abc.net.au/news/2025-09-24/fight-for-compensation-for-covid-19-vaccination-injuries/105808630.
 
-Last updated: 21 November 2026
+Last updated: 30 November 2026
 
 [↑ Back to top](#table-of-contents)
