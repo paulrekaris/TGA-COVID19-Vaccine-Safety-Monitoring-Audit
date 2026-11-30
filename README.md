@@ -350,7 +350,7 @@ The assessment systematically evaluated all 19 plan outputs against publicly ava
 
 **Why this matters**
 
-Recognised pharmacovigilance good practice expects **traceable audit trails** of signal management. EMA GVP Module IX (section IX.B.5) expects organisations to keep an audit trail of signal management activities, including analyses, decisions and rationale. The audit has not confirmed that the TGA has adopted Module IX, and the audit uses it as a comparative benchmark. Without such trails:
+Recognised pharmacovigilance good practice expects **traceable audit trails** of signal management. EMA GVP Module IX (section IX.B.5) expects organisations to keep an audit trail of signal management activities, including analyses, decisions and rationale. The TGA states that Module IX has not been adopted, although its safety-issue reporting requirements were informed by it (TGA, Frequently asked questions: Identifying and reporting safety issues, PV Guidelines version 3.0, October 2023). The audit uses it as a comparative benchmark. Without such trails:
 
 - The enhanced monitoring framework cannot be verified.  
 - Compliance with the Plan's enhanced monitoring commitments during the provisional‑approval period cannot be demonstrated.  

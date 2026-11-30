@@ -85,7 +85,7 @@ However, the QON provides no signal-by-signal mapping linking individual signals
 
 **GVP Module IX relevance:** EMA GVP Module IX provides for systematic signal validation, analysis, prioritisation, assessment and tracking of signal-management activities. TGA's answer identifies investigated signals and regulatory actions but provides no public signal-by-signal documentation linking individual signals to their assessment, disposition and resulting action or decision.
 
-**Benchmark relevance:** EMA GVP Module IX (section IX.B.5) expects organisations to keep an audit trail of signal management activities, including analyses, decisions and rationale. The absence of publicly documented outcomes and dispositions for the investigated signals represents a material documentation gap against this benchmark. The audit has not confirmed that the TGA has adopted Module IX.
+**Benchmark relevance:** EMA GVP Module IX (section IX.B.5) expects organisations to keep an audit trail of signal management activities, including analyses, decisions and rationale. The absence of publicly documented outcomes and dispositions for the investigated signals represents a material documentation gap against this benchmark. The TGA states that Module IX has not been adopted, although its safety-issue reporting requirements were informed by it (TGA, Frequently asked questions: Identifying and reporting safety issues, PV Guidelines version 3.0, October 2023).
 
 This is a derived finding from TGA's own figures **and the absence of signal-by-signal traceability** on the parliamentary record — not an assertion by the auditor.
 

@@ -491,7 +491,7 @@ Partly. Sparke Helmore Lawyers published independent legal analysis of the OAIC 
 
 ### Q20: How many safety signals were investigated?
 
-TGA reported 148 COVID-19 vaccine safety signals in Senate testimony, then 150 in writing (QON 559), and 57 regulatory actions. The audit calculates that 93 signals (150 less 57) have no publicly documented disposition or decision criteria. This is the audit's calculation, not a TGA figure. Zero audit trails linking signals to specific regulatory actions have been identified through systematic searches. This absence of audit trails is inconsistent with recognised good practice, including EMA GVP Module IX, which expects an audit trail of signal management activities. The audit has not confirmed that the TGA has adopted Module IX.
+TGA reported 148 COVID-19 vaccine safety signals in Senate testimony, then 150 in writing (QON 559), and 57 regulatory actions. The audit calculates that 93 signals (150 less 57) have no publicly documented disposition or decision criteria. This is the audit's calculation, not a TGA figure. Zero audit trails linking signals to specific regulatory actions have been identified through systematic searches. This absence of audit trails is inconsistent with recognised good practice, including EMA GVP Module IX, which expects an audit trail of signal management activities. The TGA states that Module IX has not been adopted, although its safety-issue reporting requirements were informed by it (TGA, Frequently asked questions: Identifying and reporting safety issues, PV Guidelines version 3.0, October 2023).
 
 ### Q21: What’s the AusVaxSafety integration gap?
 
