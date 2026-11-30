@@ -52,7 +52,7 @@ COVERSE (COVID-19 Vaccine Injury Support and Research), in partnership with UNSW
 | Metric | Value | Source |
 |--------|-------|--------|
 | DAEN adverse event reports | 137,000+ (Dec 2022); ~140,000 (July 2023) | TGA Safety Report (22 Dec 2022)⁴ ⁵|
-| AusVaxSafety survey responses | 6.8 million+ | AusVaxSafety Data⁶ |
+| AusVaxSafety survey responses | 6.8 million+ (April 2025) | AusVaxSafety Data⁶ |
 | Adverse events reported via AusVaxSafety | ~3 million | AusVaxSafety Data⁶ ⁷ |
 | Safety signals investigated (testimony) | 148 | Senate Hansard (9 Oct 2025)⁸ |
 | Safety signals investigated (written answer (QON 559) | 150 | Senate QON 559 (SQ25-001584)¹⁰ |

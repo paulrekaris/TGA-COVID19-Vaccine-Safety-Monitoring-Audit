@@ -217,7 +217,7 @@ National Cabinet endorsed the *Australian COVID-19 Vaccination Policy* in Novemb
 > TGA reported 150 safety signals investigated and 57 regulatory actions taken. QON 559 listed the 57 actions, but did not provide a signal-level audit trail linking individual signals to their assessment, disposition and resulting action.
 >  
 > #### 5. AusVaxSafety integration cannot be demonstrated
-> Strategy 2.4 of the Plan explicitly committed to AusVaxSafety active surveillance integration. AusVaxSafety conducted 6.8 million SMS surveys capturing approximately 3 million adverse events and described its program as operating "as part of" the TGA-led national pharmacovigilance plan. No coordination protocols, data integration frameworks, or audit trails showing how these active surveillance findings informed TGA signal detection or regulatory decisions have been located through four years of FOI requests, OAIC-directed searches, or systematic review of published TGA material. TGA's OAIC-directed searches omitted "AusVaxSafety" as a search term entirely — a significant methodological gap given its explicit role in the Plan.
+> Strategy 2.4 of the Plan explicitly committed to AusVaxSafety active surveillance integration. AusVaxSafety had completed more than 6.8 million SMS surveys by April 2025 capturing approximately 3 million adverse events and described its program as operating "as part of" the TGA-led national pharmacovigilance plan. No coordination protocols, data integration frameworks, or audit trails showing how these active surveillance findings informed TGA signal detection or regulatory decisions have been located through four years of FOI requests, OAIC-directed searches, or systematic review of published TGA material. TGA's OAIC-directed searches omitted "AusVaxSafety" as a search term entirely — a significant methodological gap given its explicit role in the Plan.
 >
 > #### 6. Provisional approval verification gap  
 > No documentation demonstrates that the Safety Monitoring Plan's enhanced monitoring commitments were verified before provisionally approved COVID-19 vaccines transitioned to full registration, leaving the evidentiary basis for those transitions impossible to independently verify.
@@ -384,7 +384,7 @@ Without documented verification:
 
 **What operated**
 
-- AusVaxSafety conducted around **6.8 million** vaccine‑safety surveys.  
+- AusVaxSafety had completed more than **6.8 million** vaccine‑safety surveys by April 2025.  
 - TGA investigated **150** safety signals and took **57** regulatory actions.  
 - More than **150** weekly COVID‑19 vaccine safety reports were published.
 

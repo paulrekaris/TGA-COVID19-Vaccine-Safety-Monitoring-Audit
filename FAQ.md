@@ -76,7 +76,7 @@ TGA published a COVID-19 Vaccine Safety Monitoring Plan with 17 numbered strateg
 Approximately 21.2 million Australians received 68.4 million doses under this framework, with mandates and significant consequences for non‑compliance.
 
 **AusVaxSafety Implementation**  
-Government‑funded active surveillance delivered 6.8 million SMS surveys, around 3 million adverse events and about 62,000 self‑reported medical visits.
+Government‑funded active surveillance delivered more than 6.8 million SMS surveys by April 2025, around 3 million adverse events and about 62,000 self‑reported medical visits.
 
 -----
 
@@ -297,7 +297,7 @@ In February 2021, TGA published the COVID-19 Vaccine Safety Monitoring Plan as t
 
 ### Q9: What was AusVaxSafety’s enhanced role in the national vaccination rollout?
 
-The TGA’s COVID-19 Vaccine Safety Monitoring Plan (February 2021) explicitly committed under Strategy 2.4 to collaboration with AusVaxSafety for SMS-based active surveillance. The Cabinet-endorsed policy describes the Plan as “expanding active surveillance systems for COVID-19 vaccines”, and anticipated that active surveillance programs would be “likely operated by AusVaxSafety”. This government-funded programme (via NCIRS) conducted 6.8 million SMS surveys, reported approximately 3 million adverse events, and documented 62,000 medical visits. Despite this scale of active surveillance data collection, TGA cannot demonstrate systematic integration of AusVaxSafety findings into signal detection and regulatory decision-making processes.
+The TGA’s COVID-19 Vaccine Safety Monitoring Plan (February 2021) explicitly committed under Strategy 2.4 to collaboration with AusVaxSafety for SMS-based active surveillance. The Cabinet-endorsed policy describes the Plan as “expanding active surveillance systems for COVID-19 vaccines”, and anticipated that active surveillance programs would be “likely operated by AusVaxSafety”. This government-funded programme (via NCIRS) had completed more than 6.8 million SMS surveys by April 2025, reported approximately 3 million adverse events, and documented 62,000 medical visits. Despite this scale of active surveillance data collection, TGA cannot demonstrate systematic integration of AusVaxSafety findings into signal detection and regulatory decision-making processes.
 
 ### Q10: What role did the states play in managing enhanced safety monitoring?
 
