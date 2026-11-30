@@ -22,7 +22,7 @@
 >
 > **What This Analysis Documents:**
 >
-> - **TGA's formal written answer to direct Plan compliance question produced no Plan-level implementation documentation:** Senate QON 559 (SQ25-001584) asked TGA directly how it complied with the COVID-19 Vaccine Safety Monitoring Plan. The written answer describes general activities but does not map any activity to the Plan's 17 numbered strategies or 2 governance outputs, and produces no implementation documentation
+> - **TGA's formal written answer to direct Plan compliance question produced no Plan-level implementation documentation:** Senate QON 559 (SQ25-001584) asked TGA directly how it complied with the COVID-19 Vaccine Safety Monitoring Plan. The written answer describes general activities but does not map any activity to the Plan's 17 numbered strategies, and produces no implementation documentation
 >
 > - **93-signal traceability gap**: TGA's QON answer confirms 150 signals investigated and 57 regulatory actions reported—a numerical gap of 93—but provides no public signal-by-signal mapping linking individual signals to their assessment, disposition, closure rationale, or resulting regulatory action.
 >
@@ -67,7 +67,7 @@ TGA's answer to Question 19 states:
 
 This framing characterises the Plan's five elements as describing routine pharmacovigilance practice — consistent with the audit's finding that monitoring was conducted as "day-to-day processes" not systematically tracked against Plan objectives (Senate testimony, 9 October 2025).
 
-TGA's answer to Question 20 provides examples of activities under each of the five key strategies. These examples reference DAEN entries, weekly safety reports, safety updates, FOI releases, and collaborative processes. None of the examples map activities to the Plan's 17 numbered strategies or 2 governance outputs. No document is produced demonstrating systematic Plan implementation as a distinct accountability framework.
+TGA's answer to Question 20 provides examples of activities under each of the five key strategies. These examples reference DAEN entries, weekly safety reports, safety updates, FOI releases, and collaborative processes. None of the examples map activities to the Plan's 17 numbered strategies. No document is produced demonstrating systematic Plan implementation as a distinct accountability framework.
 
 The gap between what was asked — documentary evidence of Plan implementation — and what was provided — general descriptions of activities — directly corroborates the audit's central finding.
 
@@ -104,6 +104,8 @@ The main audit document cites 148 — the contemporaneous testimony figure — a
 ## Analysis of TGA's Answer to Question 20: Five Strategy Assessment
 
 Question 20 asked TGA to provide documentary evidence demonstrating how each of the five key strategies of the Plan was put into practice. TGA's answer provides examples under each strategy heading. This section assesses each answer against the Plan's specific outputs and ISO 19011 audit principles.
+
+Strategy 1–5 follow the wording of Question 20 ("five key strategies"). The Plan sets five key objectives (p. 5) and five key strategies (pp. 6–11) that correspond by number, and the ISO checklist calls the same five groups Objectives 1–5. The documentation levels below describe the TGA's answer to Question 20. They are not the audit's output ratings, which are unchanged.
 
 **Overview:**
 
@@ -208,7 +210,7 @@ Note: TGA states 104 reports in the QON answer. The audit's surveillance analysi
 
 **ANAO principle:** Performance reporting should track outputs against published commitments. Zero Plan references across the sampled safety reports confirms the Plan did not function as the public accountability framework for those communications.
 
-**Finding:** Partially documented. Communications occurred and are verifiable. Plan framework integration is absent. Consistent with audit conformity rating. The QON answer reinforces rather than resolves the communications contradiction finding.
+**Finding:** Partially documented. Communications occurred and are verifiable. Plan framework integration is absent. The audit rates Output 4.1 Fully documented; the answer is rated Partial because it carries no Plan references. The audit's rating is unchanged. The QON answer reinforces rather than resolves the communications contradiction finding.
 
 ---
 
@@ -230,7 +232,7 @@ Most significantly, AusVaxSafety is not mentioned in TGA's collaboration answer 
 
 **Malikova (2020) relevance:** Malikova (2020) states that actions and recommendations in signal management must be accurately tracked and documented (p. 2), in the context of sponsor obligations.
 
-**Finding:** Not documented at Plan output level. AusVaxSafety omission directly strengthens Finding 5 (AusVaxSafety integration gap). The absence of any coordination protocol documentation reinforces Finding 4 (signal investigation audit trails). This is the second most significant gap in TGA's QON answer after Strategy 2.
+**Finding:** Not documented at Plan output level. AusVaxSafety omission directly strengthens Finding 5 (AusVaxSafety integration gap). The absence of any coordination protocol documentation reinforces Finding 4 (signal investigation audit trails). This is the second most significant gap in TGA's QON answer after Strategy 2. The audit's ratings for Outputs 5.1 and 5.2 (Partial) are unchanged.
 
 **Methodology Note:** This assessment evaluates whether TGA's QON answers demonstrate Plan-level documentation — specifically whether activities are mapped to the Plan's numbered outputs and strategies. It applies a finer-grained standard than the main ISO 19011 conformity assessment, which rates output delivery. A strategy may be rated Partial here where the main conformity assessment rates the corresponding output Fully Documented — for example, Strategy 4 (Communications): TGA's QON answer references 104 dedicated safety reports (the weekly/fortnightly series); the broader surveillance corpus exceeds 150 documents when safety updates, media statements, and supplementary publications are included. Reports were published (fully documented as output delivery) but contain zero Plan framework references (partial at Plan integration level). Both assessments are correct within their respective scopes.
 
@@ -259,7 +261,7 @@ The signal-to-action traceability gap is now derived directly from TGA's own par
 Strategy 2 answer produces no signal detection methodology outputs despite [FOI 4029-03](../primary-sources/foi/foi-4029/foi-4029-03.pdf) proving methodology existed. AusVaxSafety is omitted entirely from the Strategy 5 collaboration answer, and no coordination protocol documentation is produced for any collaboration partner, despite Strategy 2.4's specific commitment.
 
 **Finding 7 — 0% Conformity for Core Monitoring Outputs: Confirmed**
-Strategy 2 (Signal Detection) produces no methodology outputs — not documented at Plan output level. Governance produces no documentation across any strategy answer. Consistent with the ISO 19011 conformity assessment: Objective 2 has no fully documented outputs (7 of 8 partial) and Governance has none documented.
+Strategy 2 (Signal Detection) produces no methodology outputs — not documented at Plan output level. Governance produces no documentation across any strategy answer. Consistent with the ISO 19011 conformity assessment: Objective 2 has no fully documented outputs (7 of 8 partial, 1 not documented) and Governance has none documented.
 
 **Finding 8 — Safety Plan Did Not Meet Auditability Standards: Confirmed**
 TGA's characterisation of the Plan elements as describing "internationally agreed practice of pharmacovigilance that is the core work of the TGA's Pharmacovigilance Branch" — in a formal written parliamentary answer — supports the audit's finding that the Plan was not demonstrably operated as a distinct enhanced monitoring framework with verifiable outputs.
@@ -278,11 +280,11 @@ TGA's formal written answer to the most direct question put to it about Plan com
 |---|---|
 | Finding 1: No systematic implementation documentation | TGA answer confirms monitoring as "core work" of Pharmacovigilance Branch — routine, not plan-tracked. Zero implementation documentation produced in formal parliamentary answer. |
 | Finding 2: Day-to-day processes instead of enhanced monitoring | TGA's Question 19 answer characterises Plan elements as routine pharmacovigilance practice — consistent with Senate testimony that the Plan's themes “essentially describe our day-to-day processes” |
-| Finding 3: 84% of Plan outputs not fully documented | Five strategy assessment confirms pattern — 2 strategies not documented at Plan output level, 3 partial, none fully documented |
+| Finding 3: 84% of Plan outputs not fully documented | None of the five answers fully documents the Plan's outputs (2 not documented at Plan output level, 3 partial). The audit's ratings are unchanged |
 | Finding 4: Signal investigations lack audit trails | TGA's QON answer references FOI releases as evidence of transparency — yet the four-year FOI record shows TGA moving from stating that the requested implementation report "does not exist" (2022) to estimating "more than 399 documents containing 3,926 pages" in scope of the original FOI 25-0166 request, then refusing a revised request for up to 30 documents as a practical refusal (2025). TGA's formal parliamentary answer does not address this contradiction. The signal-to-action traceability gap directly corroborates the absence of publicly documented signal investigation audit trails. |
 | Finding 5: AusVaxSafety integration cannot be demonstrated | AusVaxSafety not mentioned in Strategy 5 answer despite Strategy 2.4 commitment. AusVaxSafety not mentioned in Strategy 5 answer despite Strategy 2.4 commitment; no publicly documented pathway linking surveillance inputs to signal investigation and outcome. |
 | Finding 6: Provisional approval verification gap | Not addressed in TGA's QON answer — TGA's formal written answer says nothing about verification before transition to full registration. Absence of any reference leaves the gap unresolved. |
-| Finding 7: No fully documented core monitoring outputs | Strategy 2 not documented at Plan output level. No governance documentation produced across any strategy answer. Consistent with the ISO 19011 conformity assessment: Objective 2 has no fully documented outputs (7 of 8 partial) and Governance has none documented. |
+| Finding 7: No fully documented core monitoring outputs | The Strategy 2 answer produced no signal detection methodology outputs. No governance documentation produced across any strategy answer. The audit's ratings are unchanged: Objective 2 has no fully documented outputs (7 of 8 partial, 1 not documented) and Governance has none documented. |
 | Finding 8: Safety Monitoring Plan did not meet auditability standards | TGA's characterisation of Plan elements as describing routine pharmacovigilance practice in a formal parliamentary answer supports the conclusion that the Plan was not designed or operated as a distinct auditable framework with verifiable outputs. |
 
 ---
@@ -349,6 +351,6 @@ The core audit finding — NON-CONFORMING — stands.
 - [ISO 19011 Conformity Assessment](ISO-19011-conformity-assessment-checklist.md)
 - [Primary Sources — Senate Community Affairs Legislation Committee](../primary-sources/senate-community-affairs-legislation-committee/)
 
-**Last updated:** 19 November 2026
+**Last updated:** 30 November 2026
 
 [↑ Back to top](#table-of-contents)

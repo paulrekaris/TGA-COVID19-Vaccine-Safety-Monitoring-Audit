@@ -498,6 +498,8 @@ In healthcare, high-reliability and patient-safety frameworks developed by bodie
 
 Conformity % below denotes **fully-documented outputs only**. "◐ Partial" and "✗ Not documented" together represent the outputs that cannot be verified as fully implemented.
 
+Objectives 1–5 are the Plan's five key objectives (p. 5), which correspond by number to its five key strategies (pp. 6–11). Outputs 1.1 to 5.2 are the Plan's 17 numbered strategies (table rows). GOV.1 and GOV.2 are added by the audit.
+
 | Objective | Output | Description | Status | Evidence basis |
 |--------|--------|-------------|--------|----------------|
 | **1: Enhanced AEFI reporting** | 1.1 | Enhanced AEFI reporting | ✓ Fully | Website content; 150+ reports published |
