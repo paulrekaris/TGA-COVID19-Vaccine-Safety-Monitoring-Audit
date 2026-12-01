@@ -307,4 +307,4 @@ https://doi.org/10.31235/osf.io/sb4gz
 
 ---
 
-**Last revised:** 19 October 2026
+**Last revised:** 1 December 2026
