@@ -28,16 +28,16 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 
 ## Updates
 
-### 1 December 2026: Article published on Trial Site News
-
-"Australia's Regulator Cannot Show It Delivered Its Promised COVID-19 Vaccine Safety Monitoring" by Paul Rekaris is published on Trial Site News and sets out why the public record cannot show that the monitoring promised for Australia's largest vaccination rollout was delivered. See the [media coverage](media-coverage/README.md) folder.
-
 ### 1 December 2026: Version 1.9.7, evidence, wording and consistency refinements
 
 [![Audit version 1.9.7](https://img.shields.io/static/v1?label=Version&message=v1.9.7&color=blue)](audit-governance/version-history.md)
 
 - Findings, ratings and overall conclusions are unchanged: 3 Fully / 13 Partially / 3 Not Documented; mean severity 3.26; NON-CONFORMING.
 - Evidence, sources and wording refined, including the analysis of the Department's answer to SQ25-003155, direct quotation of Senate evidence and FOI decisions, and updated compensation figures from Services Australia and COVERSE/UNSW. See the [version history](audit-governance/version-history.md).
+
+### 1 December 2026: Article published on Trial Site News
+
+"Australia's Regulator Cannot Show It Delivered Its Promised COVID-19 Vaccine Safety Monitoring" by Paul Rekaris is published on Trial Site News and sets out why the public record cannot show that the monitoring promised for Australia's largest vaccination rollout was delivered. See the [media coverage](media-coverage/README.md) folder.
 
 ### 20 November 2026: Ombudsman makes enquiries with the OAIC
 
