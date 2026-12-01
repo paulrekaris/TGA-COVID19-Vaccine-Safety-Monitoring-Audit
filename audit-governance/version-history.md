@@ -79,6 +79,7 @@
 - Added FOI 27-3717 (AusVaxSafety signals; lodged 16 September 2026) to the FOI index and recorded the TGA's consultation notice of 12 October 2026. The entry records the request only; no findings from it are included.
 - Updated the Commonwealth Ombudsman entry to record further consideration of complaint 2025-806374.
 - Added NEWS.md, a dated log of OAIC, Ombudsman and FOI developments and audit releases with a status table, linked from the README by a Latest News badge, and a GitHub Actions workflow that updates its "Last updated" line.
+- Added an article by Paul Rekaris published on Trial Site News, with a PDF copy in the media coverage folder and listings in the media coverage README, the main README and NEWS.md.
 - Regulatory accountability framework diagram: added the November 2020 date to the policy box.
 - Revised the description of Ombudsman complaint 2025-806374 to the OAIC's administrative handling of IC review MR22/00538 (FOI 3643).
 - Added a Software Heritage archive record (capture of 25 October 2026) and a section recording the datasets' NIH National Library of Medicine Dataset Catalog listings to the Blockchain and Archival Verification Records page, with badge and verification note. The README links to the catalogue.

@@ -892,11 +892,13 @@ The comprehensive audit report includes:
 
 - [Open Review Architecture](audit-governance/open-review-architecture.md) – Documents how the audit's public, forkable GitHub architecture functions as a continuous open review mechanism in place of traditional closed peer review.
 
-- [Media Coverage](media-coverage/) – Investigative journalism co‑authored by Paul Rekaris and Dr Julie Sladden on Maryanne Demasi's Substack:  
+- [Media Coverage](media-coverage/) – Articles on the audit, including investigative journalism co‑authored by Paul Rekaris and Dr Julie Sladden on Maryanne Demasi's Substack, and an article by Paul Rekaris on Trial Site News:  
   - "TGA's vaccine safety black hole: A concerned citizen's four‑year quest for answers"  
     <https://blog.maryannedemasi.com/p/tgas-vaccine-safety-black-hole-a>  
   - "Stairs to nowhere: TGA's vanishing vaccine safety monitoring trail"  
     <https://blog.maryannedemasi.com/p/stairs-to-nowhere-tgas-vanishing>
+  - "Australia's Regulator Cannot Show It Delivered Its Promised COVID-19 Vaccine Safety Monitoring"  
+    <https://www.trialsitenews.com/a/australias-regulator-cannot-show-it-delivered-its-promised-covid-19-vaccine-safety-monitoring-94049c23>
 
 ## Open Access Framework
 
