@@ -52,12 +52,12 @@
 ### Blockchain Steps:
 - [ ] Download repository ZIP from GitHub release
 - [ ] Get commit hash: `git rev-parse HEAD`
-- [ ] Generate SHA-256 hash of ZIP file
+- [ ] Generate SHA-256 hash of the ZIP and use that same file for every step below. Do not download it again: GitHub states that the compression settings and byte layout of generated archives may change over time ([GitHub Docs](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives)), and OpenTimestamps verification requires the original stamped file, because the timestamp cannot be changed without invalidating it ([Redaelli, FOSDEM 2024](https://archive.fosdem.org/2024/events/attachments/fosdem-2024-3661-timestamping-with-opentimestamps/slides/22386/opentimestamps_J4Bncta.pdf); [Todd, 2016](https://petertodd.org/2016/opentimestamps-announcement))
 - [ ] Create Bitcoin timestamp via OpenTimestamps
 - [ ] Record Bitcoin transaction ID: `___________________________`
 - [ ] Upload ZIP to Arweave permanent storage
 - [ ] Record Arweave transaction ID: `___________________________`
-- [ ] Verify Arweave transaction is retrievable via public gateway (e.g., arweave.net)
+- [ ] Verify Arweave transaction is retrievable via public gateway (e.g., arweave.net), then download it and confirm its SHA-256 matches the ZIP, which proves the timestamped file and the archived file are identical
 
 ### Documentation Updates:
 - [ ] Update blockchain verification README.md in `/blockchain-and-archival-verification/` folder
