@@ -4,7 +4,7 @@
 
 **Note:** This log records significant revisions only. Minor corrections, typographical fixes, and formatting changes are not individually listed but are preserved in the repository's commit history. Best efforts are made to document substantive changes; this log is not exhaustive.
 
-**Last updated:** 2 December 2026
+**Last updated:** 3 December 2026
 
 
 ---
@@ -41,6 +41,7 @@
 
 - FAQ Q18 and Senate evidence README: added the TGA's statement to the Senate that there is "ample information in the public domain which provides evidence of compliance with the plan", with the audit's finding that the public record does not support it.
 - ISO checklist: added the TGA's October 2023 pharmacovigilance FAQ to the references as the source for the statement that the TGA has not adopted EMA GVP Module IX. The references that follow are renumbered.
+- Main audit report: added the TGA's October 2023 pharmacovigilance FAQ as a footnote and reference for the statement that the TGA has not adopted EMA GVP Module IX.
 
 ### Publications
 
