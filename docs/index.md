@@ -3,7 +3,7 @@ title: "Did Australia's TGA Monitor COVID Vaccine Safety as Promised?"
 author: Paul Rekaris
 description: "Did Australia's Therapeutic Goods Administration (TGA) deliver the enhanced COVID-19 vaccine safety monitoring it promised? Independent compliance audit: 3 of 19 outputs documented."
 canonical: https://paulrekaris.github.io/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/
-date_modified: 2026-12-01
+date_modified: 2026-12-02
 version: 1.9.7
 licence: CC BY 4.0
 orcid: https://orcid.org/0009-0000-1338-9578
@@ -92,6 +92,8 @@ Further questions on scope, methodology, limitations and how to verify or challe
 Audit report (SSRN) [10.2139/ssrn.6333058](https://doi.org/10.2139/ssrn.6333058)
 
 Dataset and methodology paper (SSRN) [10.2139/ssrn.6610438](https://doi.org/10.2139/ssrn.6610438)
+
+Verifiability paper (SSRN) [10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)
 
 Preprint (SocArXiv) [10.31235/osf.io/sb4gz](https://osf.io/preprints/socarxiv/sb4gz)
 

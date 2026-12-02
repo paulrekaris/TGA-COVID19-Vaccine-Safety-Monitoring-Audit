@@ -66,6 +66,31 @@ Companion paper describing the structured dataset and methodology compiled betwe
 
 ---
 
+### Verifiability Paper
+
+**Rekaris, P. (2026).** *Documentary Verifiability of Australia's COVID-19 Vaccine Safety Monitoring Plan: Sixteen of 19 Outputs Cannot Be Fully Verified from Public Records: An Independent Audit.*
+
+Presents the audit's finding that 16 of the Plan's 19 outputs (13 Partially and 3 Not Documented) cannot be fully verified from public records.
+
+**Access:**
+- SSRN: [https://doi.org/10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)
+
+**BibTeX:**
+```bibtex
+@misc{rekaris2026verifiability,
+  author = {Rekaris, Paul},
+  orcid = {0009-0000-1338-9578},
+  title = {Documentary Verifiability of Australia's COVID-19 Vaccine Safety Monitoring Plan: Sixteen of 19 Outputs Cannot Be Fully Verified from Public Records: An Independent Audit},
+  month = {November},
+  year = {2026},
+  publisher = {SSRN},
+  doi = {10.2139/ssrn.7762439},
+  url = {https://doi.org/10.2139/ssrn.7762439}
+}
+```
+
+---
+
 ## Related Publications
 
 *Further publications drawing on this audit, including research submitted to international peer-reviewed academic journals, are in preparation and will be listed here as they become available*
@@ -89,4 +114,4 @@ You are free to share, adapt, and build upon this work with appropriate attribut
 
 ---
 
-**Last updated:** 1 December 2026
+**Last updated:** 2 December 2026
