@@ -848,7 +848,7 @@ All three explanations represent significant accountability failures. The first 
 
 [Main Audit Report](analysis/documentation-gap-analysis-audit-report.pdf)
 
-**Implementation Status Assessment Report: TGA COVID‑19 Vaccine Safety Monitoring Plan (November 2026)**
+**Implementation Status Assessment Report: TGA COVID‑19 Vaccine Safety Monitoring Plan (December 2026)**
 
 The comprehensive audit report includes:
 
@@ -1054,7 +1054,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 1 December 2026  
+**Last Updated:** 3 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Blockchain and Arweave verification pending. 
 
