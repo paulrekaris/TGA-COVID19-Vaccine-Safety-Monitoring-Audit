@@ -30,7 +30,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 
 ### 2 December 2026: New paper posted on SSRN as a preprint
 
-A new preprint, "Documentary Verifiability of Australia's COVID-19 Vaccine Safety Monitoring Plan: Sixteen of 19 Outputs Cannot Be Fully Verified from Public Records: An Independent Audit", was posted on SSRN on 28 November 2026 ([10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)). It presents the audit's findings in terms of verifiability: only 3 of the Plan's 19 outputs (16 per cent) can be fully verified from public records, and 16 cannot. See [publications](PUBLICATIONS.md).
+A new preprint, "Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan", was posted on SSRN on 28 November 2026 ([10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)). It presents the audit's findings in terms of verifiability: only 3 of the Plan's 19 outputs (16 per cent) can be fully verified from public records, and 16 cannot. See [publications](PUBLICATIONS.md).
 
 ### 1 December 2026: Version 1.9.7, evidence, wording and consistency refinements
 

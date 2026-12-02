@@ -45,7 +45,7 @@
 
 ### Publications
 
-- Added the new SSRN preprint "Documentary Verifiability of Australia's COVID-19 Vaccine Safety Monitoring Plan: Sixteen of 19 Outputs Cannot Be Fully Verified from Public Records: An Independent Audit" (10.2139/ssrn.7762439, posted 28 November 2026) to the publications list, overview page, llms.txt and NEWS.
+- Added the new SSRN preprint "Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan" (10.2139/ssrn.7762439, posted 28 November 2026) to the publications list, overview page, llms.txt and NEWS.
 
 ### Release housekeeping
 
