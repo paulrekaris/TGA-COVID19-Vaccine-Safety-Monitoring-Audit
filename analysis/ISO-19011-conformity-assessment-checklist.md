@@ -738,37 +738,38 @@ All URLs were verified as accessible in January 2026.
 54. European Medicines Agency. (2012). Guideline on good pharmacovigilance practices (GVP) Module I. EMA/541760/2011. https://dcvmn.org/wp-content/uploads/2019/05/ema_gvp_module_i_pv_quality_management_systems.pdf
 55. European Medicines Agency. (2017). Guideline on good pharmacovigilance practices (GVP) Module IX (Rev 1). EMA/827661/2011 Rev 1. https://dcvmn.org/wp-content/uploads/2019/05/ema_gvp_module_ix_signal_management.pdf
 56. International Council for Harmonisation (ICH). (2004). ICH E2E: Pharmacovigilance Planning, Step 4 Guideline. https://database.ich.org/sites/default/files/E2E_Guideline.pdf
+57. Therapeutic Goods Administration (TGA). (2023). Frequently asked questions: Identifying and reporting safety issues, PV Guidelines version 3.0, October 2023 (page 3 states that GVP Module IX has not been adopted by the TGA). Accessed 2 December 2026. https://www.tga.gov.au/sites/default/files/2023-10/frequently-asked-questions-identifying-reporting-safety-issues-pv-guidelines.pdf
 
 ### Safety Culture Frameworks
 
-57. Manchester Patient Safety Assessment Framework (MaPSAF). University of Manchester.
-58. Agency for Healthcare Research and Quality (AHRQ). Hospital Survey on Patient Safety Culture. Rockville, MD.
-59. World Health Organization. (2023). Patient safety (fact sheet). Geneva: WHO. https://www.who.int/news-room/fact-sheets/detail/patient-safety
-60. Institute for Healthcare Improvement. (2023). A Framework for Safe, Reliable, and Effective Care. Cambridge, MA: IHI. https://www.ihi.org
-61. The Joint Commission. (2021). Sentinel Event Policy and Procedures. Oakbrook Terrace, IL: The Joint Commission. https://www.jointcommission.org
+58. Manchester Patient Safety Assessment Framework (MaPSAF). University of Manchester.
+59. Agency for Healthcare Research and Quality (AHRQ). Hospital Survey on Patient Safety Culture. Rockville, MD.
+60. World Health Organization. (2023). Patient safety (fact sheet). Geneva: WHO. https://www.who.int/news-room/fact-sheets/detail/patient-safety
+61. Institute for Healthcare Improvement. (2023). A Framework for Safe, Reliable, and Effective Care. Cambridge, MA: IHI. https://www.ihi.org
+62. The Joint Commission. (2021). Sentinel Event Policy and Procedures. Oakbrook Terrace, IL: The Joint Commission. https://www.jointcommission.org
 
 ### High-Reliability Industry and Safety Framework References
 
-62. International Civil Aviation Organization (ICAO). (2018). Safety Management Manual (Doc 9859), 4th ed. Montreal: ICAO.
-63. International Atomic Energy Agency (IAEA). (2016). Leadership and Management for Safety (GSR Part 2). Vienna: IAEA.
-64. Weick, K. E., & Sutcliffe, K. M. (2015). Managing the Unexpected: Sustained Performance in a Complex World, 3rd ed. San Francisco: Jossey-Bass.
-65. Agency for Healthcare Research and Quality (AHRQ). (2019). High Reliability. PSNet: Patient Safety Network. Rockville, MD.
-66. SKYbrary. Safety Management System (SMS). EUROCONTROL.
-67. University of California, Berkeley, Center for Catastrophic Risk Management. High Reliability Organizations. https://ccrm.berkeley.edu/high-reliability-management-and-critical-infrastructures
+63. International Civil Aviation Organization (ICAO). (2018). Safety Management Manual (Doc 9859), 4th ed. Montreal: ICAO.
+64. International Atomic Energy Agency (IAEA). (2016). Leadership and Management for Safety (GSR Part 2). Vienna: IAEA.
+65. Weick, K. E., & Sutcliffe, K. M. (2015). Managing the Unexpected: Sustained Performance in a Complex World, 3rd ed. San Francisco: Jossey-Bass.
+66. Agency for Healthcare Research and Quality (AHRQ). (2019). High Reliability. PSNet: Patient Safety Network. Rockville, MD.
+67. SKYbrary. Safety Management System (SMS). EUROCONTROL.
+68. University of California, Berkeley, Center for Catastrophic Risk Management. High Reliability Organizations. https://ccrm.berkeley.edu/high-reliability-management-and-critical-infrastructures
 
 ### Data Repositories
 
-68. GitHub repository. https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
-69. Zenodo (DOI 10.5281/zenodo.17731054). https://doi.org/10.5281/zenodo.17731054
-70. Harvard Dataverse (DOI 10.7910/DVN/BDKZQJ). https://doi.org/10.7910/DVN/BDKZQJ
-71. SSRN (DOI 10.2139/ssrn.6333058). https://doi.org/10.2139/ssrn.6333058
-72. SocArXiv (DOI 10.31235/osf.io/sb4gz). https://doi.org/10.31235/osf.io/sb4gz
-73. National Library of Australia (Australian Web Archive). https://webarchive.nla.gov.au/tep/221557
-74. Internet Archive (v1.9.5). https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-final-v-1.9.5
-75. Arweave permanent storage. https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps
-76. TGA FOI Disclosure Log. https://www.tga.gov.au/about-us/freedom-information-foi/foi-disclosure-log
-77. AustLII: OAIC decision AICmr 54. https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/AICmr/2025/54.html
-78. Rekaris, P. (2026). TGA COVID-19 Vaccine Safety Monitoring: Documentation Gap Analysis (main audit report). https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/blob/main/analysis/documentation-gap-analysis-audit-report.pdf
+69. GitHub repository. https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
+70. Zenodo (DOI 10.5281/zenodo.17731054). https://doi.org/10.5281/zenodo.17731054
+71. Harvard Dataverse (DOI 10.7910/DVN/BDKZQJ). https://doi.org/10.7910/DVN/BDKZQJ
+72. SSRN (DOI 10.2139/ssrn.6333058). https://doi.org/10.2139/ssrn.6333058
+73. SocArXiv (DOI 10.31235/osf.io/sb4gz). https://doi.org/10.31235/osf.io/sb4gz
+74. National Library of Australia (Australian Web Archive). https://webarchive.nla.gov.au/tep/221557
+75. Internet Archive (v1.9.5). https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-final-v-1.9.5
+76. Arweave permanent storage. https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps
+77. TGA FOI Disclosure Log. https://www.tga.gov.au/about-us/freedom-information-foi/foi-disclosure-log
+78. AustLII: OAIC decision AICmr 54. https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/AICmr/2025/54.html
+79. Rekaris, P. (2026). TGA COVID-19 Vaccine Safety Monitoring: Documentation Gap Analysis (main audit report). https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/blob/main/analysis/documentation-gap-analysis-audit-report.pdf
 
 ---
 
@@ -855,7 +856,7 @@ A four-year investigation (2022 to 2026) through escalating formal processes: in
 
 This audit used ISO 19011:2018 as its method to provide a systematic, independent and documented assessment of the implementation of the TGA's COVID-19 Vaccine Safety Monitoring Plan. It is not an ISO certification audit. All evidence, methods and findings are public, for verification and critique.
 
-**Last updated:** 30 November 2026
+**Last updated:** 2 December 2026
 
 [Back to top](#table-of-contents)
 
