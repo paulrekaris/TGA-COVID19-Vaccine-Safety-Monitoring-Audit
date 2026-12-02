@@ -478,8 +478,11 @@ In testimony to the Senate Community Affairs Legislation Committee on 9 October 
 - A "vast volume" of documents would be involved in producing records by Plan objective
 - They are “very happy to receive FOI requests” whilst simultaneously defending refusal to release implementation documentation
 - Producing organised documentation would be difficult because activities were not tracked by Plan objectives
+- There is “ample information in the public domain which provides evidence of compliance with the plan”, citing 148 safety signals investigated, 57 updates to product information and consumer medicine information, the adverse event notification database and documents released under FOI
 
 The audit concludes that monitoring was not systematically tracked against Plan objectives, indicated by the TGA’s evidence that there is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”.
+
+**What did the audit find on the “ample public information” claim?** The audit tests that statement against the public record and finds it does not support it. Three of the Plan’s 19 outputs are rated Fully, 13 Partially and 3 Not Documented. The TGA’s examples describe activity, not delivery against the Plan. A count of signals and actions does not show how any signal was assessed or what followed from it, and no public record links the two. The adverse event database records reports received, not the assessment of signals. The audit tests the public record only. It does not conclude that the TGA holds no other documents, or that the monitoring did not occur.
 
 ### Q19: Has this been independently verified by others?
 
@@ -775,7 +778,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 1 December 2026   
+**Last Updated:** 2 December 2026   
 **Licence:** CC BY 4.0
 
 
