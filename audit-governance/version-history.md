@@ -4,12 +4,13 @@
 
 **Note:** This log records significant revisions only. Minor corrections, typographical fixes, and formatting changes are not individually listed but are preserved in the repository's commit history. Best efforts are made to document substantive changes; this log is not exhaustive.
 
-**Last updated:** 1 December 2026
+**Last updated:** 2 December 2026
 
 
 ---
 
 ## Table of Contents
+- [Version 1.9.8 (in preparation)](#version-198-in-preparation)
 - [Version 1.9.7 (1 December 2026)](#version-197-1-december-2026)
 - [Version 1.9.6 (16 October 2026) — Ratings Revision and Quality Assurance](#version-196-16-october-2026--ratings-revision-and-quality-assurance)
 - [Version 1.9.5 (7 September 2026)](#version-195-7-september-2026)
@@ -29,6 +30,25 @@
 - [Version 1.5.1 (December 2025)](#version-151-december-2025)
 - [Version 1.5.0 (December 2025)](#version-150-december-2025)
 - [Version 1.0 (27 November 2025)](#version-10-27-november-2025)
+
+# Version 1.9.8 (in preparation)
+
+[Commits 1.9.7...HEAD](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/compare/1.9.7...HEAD)
+
+**Changes since the 1.9.7 release. Findings, ratings and overall conclusions unchanged: 3 Fully / 13 Partially / 3 Not Documented; mean severity 3.26; NON-CONFORMING.**
+
+### Evidence and sources
+
+- FAQ Q18 and Senate evidence README: added the TGA's statement to the Senate that there is "ample information in the public domain which provides evidence of compliance with the plan", with the audit's finding that the public record does not support it.
+- ISO checklist: added the TGA's October 2023 pharmacovigilance FAQ to the references as the source for the statement that the TGA has not adopted EMA GVP Module IX. The references that follow are renumbered.
+
+### Publications
+
+- Added the new SSRN preprint "Documentary Verifiability of Australia's COVID-19 Vaccine Safety Monitoring Plan: Sixteen of 19 Outputs Cannot Be Fully Verified from Public Records: An Independent Audit" (10.2139/ssrn.7762439, posted 28 November 2026) to the publications list, overview page, llms.txt and NEWS.
+
+### Release housekeeping
+
+- Changed the Release Notes and Commits links in the 1.9.7 entry to point to its own tag.
 
 # Version 1.9.7 (1 December 2026)
 
