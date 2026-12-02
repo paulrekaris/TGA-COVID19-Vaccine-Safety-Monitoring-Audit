@@ -49,8 +49,10 @@ Asked whether the COVID-19 Vaccine Safety Monitoring Plan (February 2021) was us
 
 This is consistent with the audit finding that monitoring was not tracked as a distinct enhanced framework against Plan objectives.
 
+On the statement that there is “ample information in the public domain which provides evidence of compliance with the plan”, the audit tests it against the public record and finds it does not support it. See [FAQ Q18](../../FAQ.md#q18-what-did-tga-tell-the-senate).
+
 ### Significance for Audit
 
 Senate testimony is consistent with findings from FOI requests and OAIC reviews that Plan implementation was not tracked as a distinct framework despite Cabinet endorsement and the role enhanced monitoring was intended to play alongside provisional approval. The characterisation of Plan strategies as "day-to-day processes" is consistent with the audit finding that the documentary record does not show enhanced monitoring was implemented as operationally distinct from routine pharmacovigilance.
 
-**Last updated:** 3 November 2026
+**Last updated:** 2 December 2026
