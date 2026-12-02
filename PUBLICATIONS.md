@@ -66,7 +66,7 @@ Companion paper describing the structured dataset and methodology compiled betwe
 
 ---
 
-### Documentation Verifiability Paper
+### Documentary Verifiability Paper
 
 **Rekaris, P. (2026).** *Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan.*
 

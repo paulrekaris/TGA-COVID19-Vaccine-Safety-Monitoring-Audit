@@ -93,7 +93,7 @@ Audit report (SSRN) [10.2139/ssrn.6333058](https://doi.org/10.2139/ssrn.6333058)
 
 Dataset and methodology paper (SSRN) [10.2139/ssrn.6610438](https://doi.org/10.2139/ssrn.6610438)
 
-Documentation Verifiability paper (SSRN) [10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)
+Documentary verifiability paper (SSRN) [10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)
 
 Preprint (SocArXiv) [10.31235/osf.io/sb4gz](https://osf.io/preprints/socarxiv/sb4gz)
 

@@ -126,7 +126,7 @@ ORCID: https://orcid.org/0009-0000-1338-9578
 - [Regulatory and accountability framework](https://raw.githubusercontent.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/main/analysis/regulatory-accountability-framework.svg): Diagram mapping the national policy commitment, TGA Plan, provisional-registration framework, sponsor obligations and Commonwealth accountability.
 - [Research paper](https://doi.org/10.2139/ssrn.6333058): Audit report published as a preprint on SSRN.
 - [Dataset and methodology paper](https://doi.org/10.2139/ssrn.6610438): Companion research output documenting the dataset and methodology.
-- [Documentation Verifiability paper](https://doi.org/10.2139/ssrn.7762439): Paper presenting the finding that 16 of the Plan's 19 outputs cannot be fully verified from public records.
+- [Documentary verifiability paper](https://doi.org/10.2139/ssrn.7762439): Paper presenting the finding that 16 of the Plan's 19 outputs cannot be fully verified from public records.
 
 ## Persistent Archives
 
