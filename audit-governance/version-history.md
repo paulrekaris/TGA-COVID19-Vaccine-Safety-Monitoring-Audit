@@ -50,7 +50,7 @@
 
 ### Declarations
 
-- README: added a "Use of AI Tools" statement to the disclaimer section and table of contents.
+- README: expanded the "Use of AI Tools" statement to cover human oversight, the GitHub Actions workflows and the Australian Code for the Responsible Conduct of Research, and linked it to "Accuracy and Good Faith".
 - README: changed "Accuracy and Good Faith" to state that the findings reflect the public record available at the date of each version, and that readers are encouraged to check the cited sources.
 
 ### Release housekeeping
