@@ -121,6 +121,7 @@ This repository has been accepted for preservation by the National Library of Au
   - [Accuracy and Good Faith](#accuracy-and-good-faith)
   - [Living Document](#living-document)
   - [Conflicts of Interest](#conflicts-of-interest)
+  - [Use of AI Tools](#use-of-ai-tools)
   - [Legal Disclaimer](#legal-disclaimer)
 - [Contact](#contact)
 - [Acknowledgements](#acknowledgements)
@@ -1017,6 +1018,10 @@ Updates occur as new official documents (e.g., FOI, OAIC material) or substantiv
 ## Conflicts of Interest
 
 The author has no financial, professional, or personal conflicts related to this work. No funding was received from pharmaceutical companies, government agencies, advocacy groups, or other interested parties.
+
+## Use of AI Tools
+
+Claude (Anthropic) is used as an AI assistant on this project, for drafting, editing and document formatting. Because the repository holds more than 130,000 words across many interlinked files, it is also used to check that a change is carried consistently through all of them. Since October 2026 it has committed changes to this repository at the author's direction, each one proposed and approved by the author before it was made. The research, analysis and ideas are the author's, as are all findings, ratings and conclusions. Every claim is tied to a cited public source, so each can be checked independently.
 
 ## Legal Disclaimer
 
