@@ -1021,7 +1021,7 @@ The author has no financial, professional, or personal conflicts related to this
 
 ## Use of AI Tools
 
-Claude (Anthropic) is used for editing, document formatting and checking that changes are carried consistently through the repository's 130,000+ words. AI significantly improves efficiency, consistency and the capacity to process information and explore ideas. It frees up time and cognitive effort for higher-value work requiring human judgement, critical thinking and analysis. It does not replace human judgement, decision making, thinking or analysis. Since October 2026, it has also committed changes at the author's direction, each proposed and approved by the author before it was made. Claude is not an author or co-author. The research, analysis, ideas, findings, ratings and conclusions are the author's. The author reviews the content and takes full responsibility for the work.
+Claude (Anthropic) is used for editing, document formatting and checking that changes are carried consistently through the repository's 130,000+ words. It does not replace human judgement, decision making, thinking or analysis. Since October 2026, it has also committed changes at the author's direction, each proposed and approved by the author before it was made. Claude is not an author or co-author. The research, analysis, ideas, findings, ratings and conclusions are the author's. The author reviews the content and takes full responsibility for the work.
 
 Two GitHub Actions workflows update the NEWS.md timestamp (as `github-actions[bot]`) and export traffic statistics to a separate repository. Neither makes editorial or analytical changes.
 
