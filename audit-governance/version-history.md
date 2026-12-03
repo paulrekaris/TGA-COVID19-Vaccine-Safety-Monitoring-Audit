@@ -54,6 +54,7 @@
 
 - README: expanded the "Use of AI Tools" statement to cover human oversight, the GitHub Actions workflows and the Australian Code for the Responsible Conduct of Research, and linked it to "Accuracy and Good Faith".
 - README: changed "Accuracy and Good Faith" to state that the findings reflect the public record available at the date of each version, and that readers are encouraged to check the cited sources.
+- README: changed the Conflicts of Interest statement to match the Documentary verifiability paper, disclosing the author's role as the FOI and OAIC applicant and the information provided to parliamentarians and a not-for-profit organisation.
 
 ### Release housekeeping
 
