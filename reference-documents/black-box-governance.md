@@ -84,7 +84,7 @@ The evidence pattern suggests several possible explanations:
 
 The [Documentary verifiability paper](https://doi.org/10.2139/ssrn.7762439) tests verifiability only and treats these explanations as open. Option 4 is the inference this repository's evidence most supports.
 
-**Critical limitation:** Abduction produces probable explanations, not definitive proof. The finding is **absence of verifiable evidence**, not evidence of absence. This distinction is crucial in contexts of uncertainty, particularly in medical and regulatory settings where, as economist Kenneth Arrow demonstrated, information asymmetry creates unique verification challenges that require special institutional safeguards. 
+**Critical limitation:** Abduction produces probable explanations, not definitive proof. The finding is **absence of verifiable evidence**, not evidence of absence. This distinction is crucial in contexts of uncertainty, particularly in medical settings, where Kenneth Arrow showed that unequal information between physicians and patients creates verification problems that special institutions and trust arrangements address. This audit applies the same concern to regulators.
 
 Abductive reasoning risks unfalsifiable speculation—inferring absence from patterns rather than proving it through evidence. This audit mitigates that risk through three safeguards: (1) abduction follows deductive reasoning establishing what *should* exist if claims were true, (2) empirical verification confirms the absence (OAIC searches, Senate testimony), and (3) conclusions remain falsifiable—TGA can refute findings by producing implementation records. The epistemic limitation persists: in contexts of information asymmetry, citizens cannot achieve perfect falsification of institutional claims. Transparent methodology and maintained falsifiability are the best available compromise between accountability research and scientific rigour.
 
@@ -108,11 +108,11 @@ This transparency creates its own accountability: if the analysis is flawed, the
 
 ## **The Trust Framework**
 
-Philosopher Onora O'Neill established that institutions must earn trust through verifiable evidence, not demand it. The TGA's "enhanced monitoring" commitment was precisely such a ground for trust—a specific promise requiring demonstrable proof.
+Philosopher Onora O'Neill argues that real accountability means independent, knowledgeable judgement of an institution's work, which depends on evidence the assessors can examine. The TGA's "enhanced monitoring" commitment was such a ground for assessment: a specific promise requiring demonstrable proof.
 
 When that promise cannot be verified—when the line between routine and enhanced remains undefined and undocumented—the foundational bargain of provisional approval breaks down. Citizens cannot assess whether the regulatory *quid pro quo* was honoured.
 
-O'Neill's framework applies to this audit itself: citizen oversight must earn trust through transparent methodology, acknowledged limitations, and openness to correction. The audit's credibility depends not on claiming certainty but on demonstrating rigorous, falsifiable analysis while embracing uncertainty.
+Applying O'Neill's argument to this audit: citizen oversight must earn trust through transparent methodology, acknowledged limitations, and openness to correction. The audit's credibility depends not on claiming certainty but on demonstrating rigorous, falsifiable analysis while embracing uncertainty.
 
 ## **Why This Matters: The Stakes for the Future**
 
