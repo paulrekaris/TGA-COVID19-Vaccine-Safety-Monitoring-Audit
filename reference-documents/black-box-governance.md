@@ -1,6 +1,6 @@
 # The Challenge of Black Box Governance for Private Citizens
 
-“Black-box governance” refers to governance arrangements in which the interactions, information flows and decision rules between public authorities and other actors that shape the implementation and enforcement of public policy and regulatory requirements are opaque to outsiders, even though they significantly affect public and compliance outcomes (Hood, 2006; Power, 1997).
+“Black-box governance” refers to governance arrangements in which the interactions, information flows and decision rules between public authorities and other actors that shape the implementation and enforcement of public policy and regulatory requirements are opaque to outsiders, even though they significantly affect public and compliance outcomes. The term is used here for this concept. It draws on work on transparency (Hood, 2006) and on audit and verification (Power, 1997).
 
 This audit addresses a core problem of democratic accountability: asymmetric information. Regulatory agencies possess complete knowledge of their internal processes, while the public sees only outputs. For COVID-19 vaccine safety monitoring, this creates a specific definitional crisis established by the TGA's own contradictory statements.
 
@@ -35,9 +35,9 @@ This pattern combines with:
 
 ## **The Knowledge Problem**
 
-Friedrich Hayek identified that knowledge in complex systems is often tacit and dispersed—it cannot be fully articulated even by those who possess it. When regulatory agencies claim processes are "enhanced" but cannot document what makes them so, this creates Hayek's knowledge problem in reverse: knowledge that cannot be articulated cannot be verified.
+Friedrich Hayek (1945) argued that knowledge relevant to economic decisions is dispersed among individuals, much of it concerning particular circumstances of time and place. Such knowledge cannot simply be aggregated and conveyed to a central authority in statistical form. He used this argument to question the feasibility of central economic planning. It is used here for its epistemic point only, not for his views on state intervention or regulation, which this audit does not take up. Polanyi (1966) made a separate point about individual knowing: people can know more than they can tell. Organisational scholarship applies it to organisations (Nonaka, 1994; Lam, 2000).
 
-This explains why the TGA might genuinely believe it conducted enhanced monitoring while being unable to demonstrate it externally. But it also reveals why such situations are democratically untenable: if enhanced monitoring cannot be distinguished from routine operations—even by the agency itself—the regulatory commitment becomes meaningless in practice.
+When a regulator describes its processes as enhanced but cannot document what makes them so, knowledge that cannot be articulated cannot be verified from outside. That could explain why an agency believed it delivered enhanced monitoring and still cannot show it. It does not show that it did, and the audit does not test it. In either case, a commitment that cannot be distinguished from routine operations cannot be checked.
 
 ## **The Lemon Market Problem**
 
@@ -81,6 +81,8 @@ The evidence pattern suggests several possible explanations:
 4. Enhanced monitoring as a distinct framework wasn't systematically implemented
 
 **Best explanation given available evidence: Option 4**—enhanced monitoring as a discrete, systematically implemented framework cannot be verified through records.
+
+The [Documentary verifiability paper](https://doi.org/10.2139/ssrn.7762439) tests verifiability only and treats these explanations as open. Option 4 is the inference this repository's evidence most supports.
 
 **Critical limitation:** Abduction produces probable explanations, not definitive proof. The finding is **absence of verifiable evidence**, not evidence of absence. This distinction is crucial in contexts of uncertainty, particularly in medical and regulatory settings where, as economist Kenneth Arrow demonstrated, information asymmetry creates unique verification challenges that require special institutional safeguards. 
 
@@ -143,15 +145,21 @@ It demonstrates that democratic accountability requires not perfect knowledge bu
 
 4. Hood, C. (2006). "Transparency in Historical Perspective." In C. Hood & D. Heald (Eds.), Transparency: The Key to Better Governance? Oxford University Press, 3–23.
 
-5. Lipton, P. (2004). *Inference to the Best Explanation* (2nd ed.). London: Routledge.
+5. Lam, A. (2000). "Tacit Knowledge, Organizational Learning and Societal Institutions: An Integrated Framework." *Organization Studies*, 21(3), 487–513.
 
-6. O'Neill, O. (2002). *A Question of Trust*. Cambridge: Cambridge University Press.
+6. Lipton, P. (2004). *Inference to the Best Explanation* (2nd ed.). London: Routledge.
 
-7. Popper, K.R. (2002). *The Logic of Scientific Discovery*. London: Routledge. (Original work published 1959.)
+7. Nonaka, I. (1994). "A Dynamic Theory of Organizational Knowledge Creation." *Organization Science*, 5(1), 14–37.
 
-8. Power, M. (1997). The Audit Society: Rituals of Verification. Oxford University Press.
+8. O'Neill, O. (2002). *A Question of Trust*. Cambridge: Cambridge University Press.
 
-9. Stiglitz, J.E. (2002). "Information and the Change in the Paradigm in Economics." *American Economic Review*, 92(3), 460–501.
+9. Polanyi, M. (1966). *The Tacit Dimension*. Garden City, NY: Doubleday.
+
+10. Popper, K.R. (2002). *The Logic of Scientific Discovery*. London: Routledge. (Original work published 1959.)
+
+11. Power, M. (1997). The Audit Society: Rituals of Verification. Oxford University Press.
+
+12. Stiglitz, J.E. (2002). "Information and the Change in the Paradigm in Economics." *American Economic Review*, 92(3), 460–501.
 
 
-**Last updated:** 3 November 2026
+**Last updated:** 3 December 2026
