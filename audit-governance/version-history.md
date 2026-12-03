@@ -42,6 +42,7 @@
 - FAQ Q18 and Senate evidence README: added the TGA's statement to the Senate that there is "ample information in the public domain which provides evidence of compliance with the plan", with the audit's finding that the public record does not support it.
 - ISO checklist: added the TGA's October 2023 pharmacovigilance FAQ to the references as the source for the statement that the TGA has not adopted EMA GVP Module IX. The references that follow are renumbered.
 - Main audit report: added the TGA's October 2023 pharmacovigilance FAQ as a footnote and reference for the statement that the TGA has not adopted EMA GVP Module IX.
+- Main audit report: added the TGA's Senate statement that there is ample information in the public domain showing compliance to Finding 2, with the audit's finding that it could not be verified, and added the Documentary verifiability paper and the Trial Site News article to the publications and public interest reporting lists.
 - Black-box governance page: changed the Hayek section to use his argument on dispersed knowledge only, not his views on state intervention, added Polanyi, Nonaka and Lam on tacit knowledge, refined the attribution of the definition to Hood and Power, scoped the Arrow and O'Neill citations, and linked the page to the Documentary verifiability paper.
 
 ### Publications
