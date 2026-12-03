@@ -936,8 +936,11 @@ Full licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 When citing this work, please use:
 
-**Zenodo (primary):**
-Rekaris, P. (2026). Documentation Gap Analysis: Implementation Audit of TGA COVID-19 Vaccine Safety Monitoring Plan (Version 1.9.7). Zenodo. https://doi.org/10.5281/zenodo.17731054
+**Zenodo, version 1.9.7 (primary):**
+Rekaris, P. (2026). Documentation Gap Analysis: Implementation Audit of TGA COVID-19 Vaccine Safety Monitoring Plan (Version 1.9.7). Zenodo. https://doi.org/10.5281/zenodo.24706077
+
+**Zenodo, all versions (resolves to the latest release):**
+Rekaris, P. (2026). Documentation Gap Analysis: Implementation Audit of TGA COVID-19 Vaccine Safety Monitoring Plan. Zenodo. https://doi.org/10.5281/zenodo.17731054
 
 **SSRN:**
 Rekaris, Paul, Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan (January 12, 2026). Available at SSRN: https://ssrn.com/abstract=6333058 or http://dx.doi.org/10.2139/ssrn.6333058
@@ -953,8 +956,8 @@ Rekaris, Paul, Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vac
   year = {2026},
   version = {1.9.7},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.17731054},
-  url = {https://doi.org/10.5281/zenodo.17731054}
+  doi = {10.5281/zenodo.24706077},
+  url = {https://doi.org/10.5281/zenodo.24706077}
 }
 ```
 

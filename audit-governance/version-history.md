@@ -57,6 +57,7 @@
 
 - Changed the Release Notes and Commits links in the 1.9.7 entry to point to its own tag.
 - Changed the main audit report cover date and its README label to December 2026, and aligned the name of the SSRN verifiability paper across the overview pages.
+- README: changed the Zenodo citation to the version DOI for 1.9.7 and kept the all-versions DOI alongside it.
 
 # Version 1.9.7 (1 December 2026)
 
