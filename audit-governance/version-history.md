@@ -47,7 +47,7 @@
 
 ### Publications
 
-- Added the new SSRN preprint "Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan" (10.2139/ssrn.7762439, posted 28 November 2026) to the publications list, overview page, llms.txt and NEWS.
+- Added the new SSRN preprint "Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan" (10.2139/ssrn.7762439, posted 28 November 2026) to the publications list, overview page, llms.txt, NEWS and the README permanent archive list, and aligned its description of the findings across those pages.
 
 ### Declarations
 

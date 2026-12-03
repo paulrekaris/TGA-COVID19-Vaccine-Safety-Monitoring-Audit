@@ -70,7 +70,7 @@ Companion paper describing the structured dataset and methodology compiled betwe
 
 **Rekaris, P. (2026).** *Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan.*
 
-Presents the audit's finding that 16 of the Plan's 19 outputs (13 Partially and 3 Not Documented) cannot be fully verified from public records.
+Presents the audit's findings in terms of verifiability: only 3 of the Plan's 19 outputs (16 per cent) can be fully verified from public records. The other 16 are partially documented (13) or not documented (3).
 
 **Access:**
 - SSRN: [https://doi.org/10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)

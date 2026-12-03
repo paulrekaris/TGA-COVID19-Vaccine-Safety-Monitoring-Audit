@@ -1092,6 +1092,8 @@ This audit has been permanently archived and cryptographically timestamped:
 
 - **SSRN:** [Abstract 6333058](https://ssrn.com/abstract=6333058) | DOI: [10.2139/ssrn.6333058](https://doi.org/10.2139/ssrn.6333058) Academic preprint repository; indexed by Google Scholar
 
+- **SSRN (Documentary verifiability paper):** DOI: [10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439) Companion preprint presenting the audit's findings in terms of verifiability
+
 - **Mendeley Data:** [10.17632/y5wmt6f8j9](https://doi.org/10.17632/y5wmt6f8j9) (companion dataset to SSRN preprint)
 
 - **SocArXiv:** [10.31235/osf.io/sb4gz](https://osf.io/preprints/socarxiv/sb4gz) Social science preprint repository
