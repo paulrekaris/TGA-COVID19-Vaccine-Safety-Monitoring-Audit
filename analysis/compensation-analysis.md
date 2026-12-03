@@ -335,6 +335,6 @@ https://www.sbs.com.au/news/article/australias-covid-vaccine-compensation-scheme
 
 29. ABC News, 'Thousands of Australians fighting "cruel" battle for COVID vaccine injury compensation', 24 September 2025, https://www.abc.net.au/news/2025-09-24/fight-for-compensation-for-covid-19-vaccination-injuries/105808630.
 
-Last updated: 30 November 2026
+Last updated: 3 December 2026
 
 [↑ Back to top](#table-of-contents)
