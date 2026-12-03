@@ -1020,7 +1020,7 @@ Updates occur as new official documents (e.g., FOI, OAIC material) or substantiv
 
 ## Conflicts of Interest
 
-The author has no financial interests to declare. The author was the applicant in the FOI and OAIC matters analysed here, and has provided information on this research to parliamentarians and to a not-for-profit organisation supporting people who report harm following COVID-19 vaccination. No funding was received from pharmaceutical companies, government agencies, advocacy groups, or other interested parties.
+The author has no financial interests to declare. The author was the applicant in some of the FOI matters analysed here and in the related OAIC reviews, and has provided information on this research to parliamentarians and to a not-for-profit organisation supporting people who report harm following COVID-19 vaccination. No funding was received from pharmaceutical companies, government agencies, advocacy groups, or other interested parties.
 
 ## Use of AI Tools
 
