@@ -1009,7 +1009,7 @@ Corrections and additional evidence are welcomed and would be incorporated into 
 
 ## Accuracy and Good Faith
 
-This analysis is accurate to the best of the author’s knowledge. Given the volume and complexity of material, inadvertent errors in citation or interpretation may occur; corrections are welcomed via public contact channels. The work is conducted in good faith and in the public interest, consistent with principles of open government and citizen-led accountability. The findings reflect the public record available at the date of each version, and would change if new documents were produced. Readers are encouraged to check the cited sources and reach their own conclusions.
+This analysis is accurate to the best of the author’s knowledge. Given the volume and complexity of material, inadvertent errors in citation or interpretation may occur; corrections are welcomed via public contact channels. This includes work that used AI tools (see [Use of AI Tools](#use-of-ai-tools)). The work is conducted in good faith and in the public interest, consistent with principles of open government and citizen-led accountability. The findings reflect the public record available at the date of each version, and would change if new documents were produced. Readers are encouraged to check the cited sources and reach their own conclusions.
 
 ## Living Document
 
@@ -1021,7 +1021,11 @@ The author has no financial, professional, or personal conflicts related to this
 
 ## Use of AI Tools
 
-Claude (Anthropic) is used as an AI assistant on this project, for drafting, editing and document formatting. Because the repository holds more than 130,000 words across many interlinked files, it is also used to check that a change is carried consistently through all of them. Since October 2026 it has committed changes to this repository at the author's direction, each one proposed and approved by the author before it was made. The research, analysis and ideas are the author's, as are all findings, ratings and conclusions. Every claim is tied to a cited public source, so each can be checked independently.
+Claude (Anthropic) is used for editing, document formatting and checking that changes are carried consistently through the repository's 130,000+ words. AI significantly improves efficiency, consistency and the capacity to process information and explore ideas. It frees up time and cognitive effort for higher-value work requiring human judgement, critical thinking and analysis. It does not replace human judgement, decision making, thinking or analysis. Since October 2026, it has also committed changes at the author's direction, each proposed and approved by the author before it was made. Claude is not an author or co-author. The research, analysis, ideas, findings, ratings and conclusions are the author's. The author reviews the content and takes full responsibility for the work.
+
+Two GitHub Actions workflows update the NEWS.md timestamp (as `github-actions[bot]`) and export traffic statistics to a separate repository. Neither makes editorial or analytical changes.
+
+Errors can occur with or without AI assistance. See [Accuracy and Good Faith](#accuracy-and-good-faith). Changes are recorded in the [version history](audit-governance/version-history.md). This approach is informed by the principles of transparency, rigour and accountability in the [Australian Code for the Responsible Conduct of Research 2018](https://www.nhmrc.gov.au/about-us/publications/australian-code-responsible-conduct-research-2018).
 
 ## Legal Disclaimer
 
