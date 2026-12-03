@@ -45,7 +45,7 @@ The scheme requires treating doctors to opine, on the balance of probabilities, 
 
 *Counts are as at 30 June 2025. Percentages are the auditor's calculations from the agency's counts, rounded to one decimal place. The "finalised" percentages use finalised claims as the denominator; all others use claims received.*
 
-COVERSE (COVID-19 Vaccine Injury Support and Research), in partnership with UNSW, reported in August 2024 that only 324 of 3,533 finalised claims had been paid (about 91% rejected or withdrawn, calculated from their figures), citing barriers including narrow 'approved condition' lists and difficulty obtaining medical statements affirming causation.³
+COVERSE (COVID-19 Vaccine Injury Support and Research), in partnership with UNSW, reported in August 2024, citing Senate Estimates evidence from early 2024, that only 324 of 3,533 finalised claims had been paid (about 91% rejected or withdrawn, calculated from their figures), citing barriers including narrow 'approved condition' lists and difficulty obtaining medical statements affirming causation.³
 
 ### TGA Surveillance Data
 
