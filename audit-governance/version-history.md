@@ -47,9 +47,15 @@
 
 - Added the new SSRN preprint "Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan" (10.2139/ssrn.7762439, posted 28 November 2026) to the publications list, overview page, llms.txt and NEWS.
 
+### Declarations
+
+- README: added a "Use of AI Tools" statement to the disclaimer section and table of contents.
+- README: changed "Accuracy and Good Faith" to state that the findings reflect the public record available at the date of each version, and that readers are encouraged to check the cited sources.
+
 ### Release housekeeping
 
 - Changed the Release Notes and Commits links in the 1.9.7 entry to point to its own tag.
+- Changed the main audit report cover date and its README label to December 2026, and aligned the name of the SSRN verifiability paper across the overview pages.
 
 # Version 1.9.7 (1 December 2026)
 
