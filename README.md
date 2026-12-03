@@ -1009,7 +1009,7 @@ Corrections and additional evidence are welcomed and would be incorporated into 
 
 ## Accuracy and Good Faith
 
-This analysis is accurate to the best of the author’s knowledge. Given the volume and complexity of material, inadvertent errors in citation or interpretation may occur; corrections are welcomed via public contact channels. The work is conducted in good faith and in the public interest, consistent with principles of open government and citizen-led accountability.
+This analysis is accurate to the best of the author’s knowledge. Given the volume and complexity of material, inadvertent errors in citation or interpretation may occur; corrections are welcomed via public contact channels. The work is conducted in good faith and in the public interest, consistent with principles of open government and citizen-led accountability. The findings reflect the public record available at the date of each version, and would change if new documents were produced. Readers are encouraged to check the cited sources and reach their own conclusions.
 
 ## Living Document
 
