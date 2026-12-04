@@ -58,7 +58,7 @@
 - [ ] Upload ZIP to Arweave permanent storage
 - [ ] Record Arweave transaction ID: `___________________________`
 - [ ] Verify Arweave transaction is retrievable via public gateway (e.g., arweave.net), then download it and confirm its SHA-256 matches the ZIP, which proves the timestamped file and the archived file are identical
-  - Note: a recently uploaded file may not be downloadable for several days, because gateways take time to retrieve and index new data. A 404 error soon after upload does not mean the upload failed. Confirm the transaction on a block explorer (e.g., ViewBlock), record it as confirmed on-chain with the download-back check pending, and retry later.
+  - Note: a recently uploaded file may not be downloadable for some days (this has been the author's experience with releases 1.9.2 and 1.9.7), because gateways take time to retrieve and index new data. A 404 error soon after upload does not mean the upload failed. Confirm the transaction is finalised on a block explorer (e.g., ViewBlock), try the same ID on other gateways (e.g., turbo-gateway.com, ar-io.net), record it as confirmed on-chain with the download-back check pending, and retry later. See ArDrive guidance: [cannot access or retrieve file](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file/) and [trouble accessing data through arweave.net](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net/).
 
 ### Documentation Updates:
 - [ ] Update blockchain verification README.md in `/blockchain-and-archival-verification/` folder
