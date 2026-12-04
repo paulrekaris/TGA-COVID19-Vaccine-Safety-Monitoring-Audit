@@ -58,6 +58,7 @@
 - [ ] Upload ZIP to Arweave permanent storage
 - [ ] Record Arweave transaction ID: `___________________________`
 - [ ] Verify Arweave transaction is retrievable via public gateway (e.g., arweave.net), then download it and confirm its SHA-256 matches the ZIP, which proves the timestamped file and the archived file are identical
+  - Note: a recently uploaded file may not be downloadable for several days, because gateways take time to retrieve and index new data. A 404 error soon after upload does not mean the upload failed. Confirm the transaction on a block explorer (e.g., ViewBlock), record it as confirmed on-chain with the download-back check pending, and retry later.
 
 ### Documentation Updates:
 - [ ] Update blockchain verification README.md in `/blockchain-and-archival-verification/` folder
@@ -134,4 +135,4 @@ This workflow checklist aligns with the following frameworks:
 
 ---
 
-**Last Updated:** 1 November 2026
+**Last Updated:** 4 December 2026
