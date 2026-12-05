@@ -346,7 +346,7 @@ The assessment systematically evaluated all 19 plan outputs against publicly ava
 
 - No published documentation linking individual signals to specific actions.  
 - No documented investigation protocols applied to each signal.  
-- why 57 regulatory actions followed from 150 signals (the audit's calculation leaves 93 without a recorded outcome).
+- why 57 regulatory actions followed from 150 signals (the audit's calculation leaves 93 with no publicly documented decision rationale).
 - No signal‑by‑signal audit trails enabling independent scrutiny.
 
 **Why this matters**

@@ -127,7 +127,7 @@ IC review MR25/01153 (lodged June 2025) — pending. Based on the precedent of M
 | 9 October 2025 | Senate testimony: the TGA said the Plan's five key themes "essentially describe our day-to-day processes" |
 | 17 October 2025 | QON SQ25-001584 placed on notice |
 | November–December 2025 | ANAO submissions lodged |
-| 21 January 2026 | QON SQ25-001584 answered — no systematic tracking, audit calculation: 93 of 150 signals with no recorded outcome |
+| 21 January 2026 | QON SQ25-001584 answered — no systematic tracking, audit calculation: 93 of 150 signals with no publicly documented decision rationale |
 | 24 March 2026 | Australian Senate — audit cited by name, Senator Malcolm Roberts |
 | 1 September 2026 | Supporting material reconstructed and resubmitted to Commonwealth Ombudsman (2025-806374) |
 | 18 September 2026 | Commonwealth Ombudsman advised that complaint 2025-806374 had been referred for further consideration within the Office and would be allocated for further assessment |
