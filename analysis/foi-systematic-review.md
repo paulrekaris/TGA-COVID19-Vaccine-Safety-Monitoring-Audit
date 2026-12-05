@@ -43,7 +43,7 @@ https://www.tga.gov.au/about-us/freedom-information-foi/foi-disclosure-log
 - **Timeframe**: July 2020–December 2025
 - **Document type**: Section 11C public releases only
 - **Exclusions**: Material not publicly available through the TGA FOI disclosure log
-- **Deep-dive verification**: Three promising candidates reviewed in detail (FOI 25-0220, 2389-01, 3727-04)
+- **Deep-dive verification**: Three additional promising candidates reviewed in detail (FOI 25-0220, 2389-01, 3727-04)
 
 **OSINT Principles Applied:**
 - Systematic source review (complete disclosure log)
@@ -69,6 +69,8 @@ https://www.tga.gov.au/about-us/freedom-information-foi/foi-disclosure-log
 | Further Plan framework references identified (beyond FOI 4029 and FOI 5082) | 0 |
 
 ## Detailed Candidate Assessment
+
+FOI 4029 and FOI 5082 were already held in the repository as core evidence before this review and are therefore not separately assessed below.
 
 ### FOI 2389-01
 **Description**: Pfizer COVID-19 vaccine evaluation and AESI lists (January 2021)
@@ -156,7 +158,7 @@ No additional FOI documents were identified that would alter implementation stat
 
 ## Conclusion
 
-**Evidence collection reviewed**: OSINT systematic review of 500+ FOI releases confirms FOI 4029 suite, FOI 5082 and FOI 5275 were identified as Plan-related evidence in the public FOI disclosure log.
+**Evidence collection reviewed**: OSINT systematic review of 500+ FOI releases confirms that the FOI 4029 suite, FOI 5082 and FOI 5275, already held as core evidence, are Plan-related documents identified in the public FOI disclosure log.
 
 **Repository coverage checked**: Core documents (FOI 4029 suite, FOI 5082, and FOI 5275) identified as core Plan-related evidence from the FOI disclosure log.
 
@@ -186,7 +188,7 @@ FOI 26-2651, 26-2931 and 27-3438 were also screened. They are product-specific a
 
 These releases show that individual signal assessments and case-level coordination exist. This screening did not identify a signal-to-decision trail across the 150 signals or a Plan-level record of implementation. They are not added to the primary sources.
 
-Limitation: the screening covered the disclosure log only and examined two releases in full. It does not show that no other relevant release exists.
+Limitation: the screening covered the disclosure log only. FOI 25-0158 and document 2 of FOI 2494 were examined. The other releases were screened. It does not show that no other relevant release exists.
 
 ---
 
