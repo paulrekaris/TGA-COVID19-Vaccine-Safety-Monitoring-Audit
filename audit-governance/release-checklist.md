@@ -64,6 +64,38 @@
 
 - [ ] Back up the ZIP, proofs and screenshots to a second location
 
+### How to run the verification (macOS)
+
+References: see "Release Verification" under References and Standards below.
+
+**Prepare**
+1. Download the release ZIP once into a folder for that version. Do not unzip, re-save or download it again.
+2. Record its hash: `shasum -a 256 <ZIP>`
+
+**Bitcoin**
+
+3. At https://opentimestamps.org, drop in the ZIP. Save the `.ots` file that downloads (the pending proof) in its own subfolder.
+4. After a few hours or more, drop in the `.ots` file first, then the ZIP. Dropping in only the ZIP creates a new stamp.
+5. When a Bitcoin block is shown, take a screenshot and save the upgraded `.ots` file in a second subfolder. Do not overwrite the pending proof.
+6. Record the earliest block number. Open `https://mempool.space/block/<number>` and record the block hash and time.
+7. For the transaction ID, install the client once:
+   `python3 -m venv ~/ots-tool`
+   `~/ots-tool/bin/pip install opentimestamps-client`
+8. Run `~/ots-tool/bin/ots info "<upgraded .ots file>"`. Record the "Transaction id" printed just above the attestation for that block.
+
+**Arweave**
+
+9. Upload the same ZIP through ArDrive.
+10. On ViewBlock, record the data transaction ID (the ZIP itself), not the file record (metadata) transaction. Record the block, time and confirmations, and take a screenshot of each.
+11. Download the copy from arweave.net, turbo-gateway.com or console.ar.io into a separate folder.
+12. Run `shasum -a 256 <downloaded copy>`. It must match step 2. Until it does, record the check as pending.
+
+**Record and back up**
+
+13. Name screenshots `bitcoin-timestamp-verification-YYYY-MM-DD.png`, `arweave-transaction-verification-YYYY-MM-DD.png` and `arweave-metadata-verification-YYYY-MM-DD.png`.
+14. Back up the ZIP, both proofs and the screenshots to a second location.
+15. Complete the permanent archive record, then the Documentation Updates below.
+
 ### Documentation Updates:
 - [ ] Update blockchain verification README.md in `/blockchain-and-archival-verification/` folder
 - [ ] Upload Bitcoin timestamp verification PNG to `/blockchain-and-archival-verification/`
