@@ -166,10 +166,32 @@ No additional FOI documents were identified that would alter implementation stat
 
 **Recommendation**: No additions to audit evidence base identified.
 
+## Addendum: further disclosure log screening (6 December 2026)
+
+On 6 December 2026 the [TGA FOI disclosure log](https://www.tga.gov.au/about-us/freedom-information-foi/foi-disclosure-log) (last updated 24 November 2026) was screened again for releases after the January 2026 review window and for earlier releases not named in that review. No release identified a Plan-level record of governance, tracking, coordination or evaluation. No ratings change.
+
+| FOI | Subject | Status |
+|---|---|---|
+| 2494 | AstraZeneca vaccine evaluation, including condition 23 (sponsor reporting) | Document 2 examined. The other six documents were not examined. Sponsor obligations, not a Plan output |
+| 25-0094 | Periodic safety update report outputs, October 2022 | Screened. Routine reporting, not necessarily Plan-specific |
+| 25-0095 | Type 1 diabetes and stroke signal assessments | Screened |
+| 25-0158 | Menstrual disorder signal investigation | Examined. Documents a signal disposition (return to routine monitoring) and does not refer to the Plan |
+| 26-3001 | Correspondence with state surveillance bodies on fatal cases | Screened |
+| 26-3068 | Paediatric deaths and causality, Senate Estimates brief | Screened |
+| 26-3110 | AusVaxSafety Annual Report 2022 | Already in the repository. Not re-examined |
+| 26-3347 | Adverse event dataset, December 2020 to June 2026 | Screened. Data only |
+| 4302 | Preliminary fatal case assessment | Already in the repository. Not re-examined |
+
+FOI 26-2651, 26-2931 and 27-3438 were also screened. They are product-specific and have no apparent relevance to the Plan.
+
+These releases show that individual signal assessments and case-level coordination exist. This screening did not identify a signal-to-decision trail across the 150 signals or a Plan-level record of implementation. They are not added to the primary sources.
+
+Limitation: the screening covered the disclosure log only and examined two releases in full. It does not show that no other relevant release exists.
+
 ---
 
 **Systematic review conducted by**: Paul Rekaris  
-**Last updated**: 6 November 2026   
+**Last updated**: 6 December 2026   
 **Version**: 1.2  
 **Methodology**: OSINT systematic collection and verification
 
