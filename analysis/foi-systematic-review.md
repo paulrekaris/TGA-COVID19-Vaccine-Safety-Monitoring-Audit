@@ -194,7 +194,7 @@ Limitation: the screening covered the disclosure log only. FOI 25-0158 and docum
 
 **Systematic review conducted by**: Paul Rekaris  
 **Last updated**: 6 December 2026   
-**Version**: 1.2  
+**Version**: 1.3  
 **Methodology**: OSINT systematic collection and verification
 
 ---
