@@ -54,11 +54,15 @@
 - [ ] Get commit hash: `git rev-parse HEAD`
 - [ ] Generate SHA-256 hash of the ZIP and use that same file for every step below. Do not download it again: GitHub states that the compression settings and byte layout of generated archives may change over time ([GitHub Docs](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives)), and OpenTimestamps verification requires the original stamped file, because the timestamp cannot be changed without invalidating it ([Redaelli, FOSDEM 2024](https://archive.fosdem.org/2024/events/attachments/fosdem-2024-3661-timestamping-with-opentimestamps/slides/22386/opentimestamps_J4Bncta.pdf); [Todd, 2016](https://petertodd.org/2016/opentimestamps-announcement))
 - [ ] Create Bitcoin timestamp via OpenTimestamps
+- [ ] Upgrade the `.ots` proof after Bitcoin confirmation and keep both the pending and upgraded files
+- [ ] Record Bitcoin block number and block hash: `___________________________`
 - [ ] Record Bitcoin transaction ID: `___________________________`
 - [ ] Upload ZIP to Arweave permanent storage
 - [ ] Record Arweave transaction ID: `___________________________`
 - [ ] Verify Arweave transaction is retrievable via public gateway (e.g., arweave.net), then download it and confirm its SHA-256 matches the ZIP, which proves the timestamped file and the archived file are identical
   - Note: a new upload can take days to become downloadable. This happened with 1.9.2 and 1.9.7. A 404 soon after upload does not mean it failed. Check the transaction on ViewBlock, try other gateways (turbo-gateway.com, ar-io.net), record it as confirmed with the download check pending, and try again later. ArDrive guidance: [cannot access or retrieve file](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-cannot-access-or-retrieve-file/) and [trouble accessing data through arweave.net](https://ardrive.io/help/faqs-help-and-troubleshooting-guides-trouble-accessing-data-through-arweave-net/).
+
+- [ ] Back up the ZIP, proofs and screenshots to a second location
 
 ### Documentation Updates:
 - [ ] Update blockchain verification README.md in `/blockchain-and-archival-verification/` folder

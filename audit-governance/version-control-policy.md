@@ -116,12 +116,13 @@ Following ISO 15489-1:2016 records management principles² and OSINT documentati
 6. Update version-history.md archive note: "Zenodo DOI current. Blockchain and Arweave verification pending."
 
 **Phase 3: Blockchain Verification**
-1. Generate cryptographic hash of released version
-2. Create Bitcoin blockchain timestamp via OpenTimestamps (OP_RETURN transaction)¹⁴,¹⁵
-3. Upload to Arweave permanent storage network¹⁶
-4. Record verification transaction IDs
-5. Update version-history.md with blockchain verification details and archive note: "Zenodo DOI current. Bitcoin timestamp: [tx]. Arweave: [ID]."
-6. Update GitHub Release notes with blockchain verification metadata
+1. Download the release ZIP once and record its SHA-256. Use that file for every step
+2. Create the Bitcoin timestamp with OpenTimestamps (OP_RETURN transaction)¹⁴,¹⁵ and keep the pending proof
+3. Upload the same ZIP to Arweave permanent storage¹⁶
+4. After Bitcoin confirmation, upgrade the proof²⁶ and record the block number, block hash and transaction ID
+5. Download the Arweave copy and confirm that its SHA-256 matches²³. Until it does, record the check as pending
+6. Keep the ZIP, proofs and screenshots in at least two separate locations²⁴,²⁵
+7. Update the verification records, version-history.md, the README archive note ("Zenodo DOI current. Bitcoin timestamp: [tx]. Arweave: [ID].") and the GitHub Release notes
 
 ### Rationale for Post-Release Verification
 
@@ -165,6 +166,9 @@ v1.X.X (Release and Academic Archival)
 v1.X.X (Blockchain Verification)
 ├─ Bitcoin timestamp recorded¹⁴,¹⁵ (tx: OP_RETURN abc123...)
 ├─ Arweave storage confirmed¹⁶ (tx: xyz789...)
+├─ Proof upgraded after Bitcoin confirmation²⁶
+├─ Arweave download-back SHA-256 matched²³
+├─ ZIP, proofs and screenshots backed up separately²⁴,²⁵
 ├─ version-history.md updated with verification details
 ├─ GitHub Release notes updated
 └─ Archive note updated to: "Zenodo DOI current. Bitcoin timestamp: [tx]. Arweave: [ID]."
@@ -250,6 +254,16 @@ Version history combined with OSINT documentation enables accountability infrast
 
 22. Munafò, M. R., et al. (2017). A manifesto for reproducible science. *Nature Human Behaviour*, 1(0021). <https://doi.org/10.1038/s41562-016-0021>
 
-**Last updated**: 15 October 2026
+**Release Verification:**
+
+23. Digital Preservation Coalition. (n.d.). *Digital Preservation Handbook: Fixity and checksums*. <https://dpconline.org/handbook/technical-solutions-and-tools/fixity-and-checksums>
+
+24. NDSA Levels of Preservation Revisions Working Group. (2019). *Levels of Digital Preservation Matrix V2.0*. <https://osf.io/2mkwx/>
+
+25. Guttman, B., White, D. R., & Walraven, T. (2022). *Digital evidence preservation: Considerations for evidence handlers* (NIST IR 8387). National Institute of Standards and Technology. <https://doi.org/10.6028/NIST.IR.8387>
+
+26. OpenTimestamps. (n.d.). *OpenTimestamps client* [README]. <https://github.com/opentimestamps/opentimestamps-client>
+
+**Last updated**: 5 December 2026
 
 [↑ Back to top](#table-of-contents)
