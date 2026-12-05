@@ -137,6 +137,13 @@ This workflow checklist aligns with the following frameworks:
 - Research Data Alliance: https://zenodo.org/records/3772870 (Data Versioning Principles)
 - Phase 3 blockchain verification supports cryptographic verification
 
+**Release Verification**
+- Digital Preservation Coalition, Digital Preservation Handbook, Fixity and checksums: https://dpconline.org/handbook/technical-solutions-and-tools/fixity-and-checksums
+- NDSA, Levels of Digital Preservation Matrix V2.0 (2019): https://osf.io/2mkwx/
+- NIST IR 8387, Digital Evidence Preservation (2022): https://doi.org/10.6028/NIST.IR.8387
+- OpenTimestamps client, README: https://github.com/opentimestamps/opentimestamps-client
+- Phase 3 uses these for proof upgrade, download-back hash checks and separate backups
+
 ---
 
-**Last Updated:** 4 December 2026
+**Last Updated:** 5 December 2026
