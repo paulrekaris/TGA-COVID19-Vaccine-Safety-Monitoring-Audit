@@ -671,7 +671,7 @@ https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
 - Mendeley Data: https://doi.org/10.17632/y5wmt6f8j9
 - SocArXiv: https://osf.io/preprints/socarxiv/sb4gz  
 - National Library of Australia – Legal Deposit: NED476889S65171 https://nla.gov.au/nla.obj-4238332288
-- Bitcoin timestamp: 29 March 2026
+- Bitcoin timestamp: 3 December 2026
 - Arweave (blockchain): [Permanent Storage](blockchain-and-archival-verification/)
 - Internet Archive: [Direct Upload](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.5) | [Wayback Machine](https://web.archive.org/web/*/github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit*)
 
@@ -778,7 +778,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 2 December 2026   
+**Last Updated:** 5 December 2026   
 **Licence:** CC BY 4.0
 
 

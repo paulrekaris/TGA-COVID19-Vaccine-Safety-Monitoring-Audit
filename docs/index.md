@@ -107,9 +107,9 @@ National edeposit (NLA) [NED476889S65171](https://nla.gov.au/nla.obj-4238332288)
 
 Australian Web Archive (NLA) [GitHub repository archive](https://webarchive.nla.gov.au/tep/221557)
 
-Permanent archive (Arweave) retrieve via [turbo](https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps) or [arweave.net](https://arweave.net/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps) · [verify on-chain](https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps)
+Permanent archive (Arweave) retrieve via [turbo](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) or [arweave.net](https://arweave.net/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) · [verify on-chain](https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc)
 
-Bitcoin timestamp point-in-time proof of the audit's existence and integrity · [Block 942725](https://mempool.space/block/00000000000000000001835be8e30d6d83c3b4296f06ee5d8fcdc9d0aafd3e4a) · 29 March 2026
+Bitcoin timestamp point-in-time proof of the audit's existence and integrity · [Block 978564](https://mempool.space/block/978564) · 3 December 2026
 
 ---
 

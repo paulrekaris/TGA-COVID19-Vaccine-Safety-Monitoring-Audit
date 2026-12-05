@@ -1066,9 +1066,9 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 4 December 2026  
+**Last Updated:** 5 December 2026  
 **First Published:** 27 November 2025  
-**Archive:** Zenodo DOI current. Blockchain and Arweave verification pending. 
+**Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 December 2026). 
 
 The live repository and website may include changes made since the latest release. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. Significant unreleased changes are listed in the [Version History](audit-governance/version-history.md).
 
@@ -1100,11 +1100,10 @@ This audit has been permanently archived and cryptographically timestamped:
 
 - **SocArXiv:** [10.31235/osf.io/sb4gz](https://osf.io/preprints/socarxiv/sb4gz) Social science preprint repository
 
-- **Bitcoin Timestamp:** 29 March 2026, 3:29 PM AEDT  
-  SHA-256: `eb0cbfc1b582f861b7c103120a491640ee3c1c4f1ac3606c80d0751564610347`    
-  Verification Screenshot: [View](blockchain-and-archival-verification/bitcoin-timestamp-verification-2026-03-29.png)
+- **Bitcoin Timestamp:** 3 December 2026 (release 1.9.7), [Block 978564](https://mempool.space/block/978564)  
+  SHA-256: `284a2bb9dd241a17f29540568b9281b022862d71bdbfe2b1cd6eac9d5a33172b`
 
-- **Arweave:** [Permanent Storage](https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps)
+- **Arweave:** [Permanent Storage](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc)
 
 - **Internet Archive:** [Full Repository (v1.9.5)](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.5) | [Audit Report PDF](https://archive.org/details/documentation-gap-analysis-audit-report_20260819) | [Web Snapshots](https://web.archive.org/web/*/github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit*) Complete archive and dated snapshots proving public web presence
 

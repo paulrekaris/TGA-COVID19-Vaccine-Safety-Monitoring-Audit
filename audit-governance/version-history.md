@@ -64,6 +64,7 @@
 - Changed the main audit report cover date and its README label to December 2026, and aligned the name of the SSRN verifiability paper across the overview pages.
 - README: changed the Zenodo citation to the version DOI for 1.9.7 and kept the all-versions DOI alongside it.
 - Release checklist: added a note, with ArDrive references, that recently uploaded Arweave files may take some days to become downloadable.
+- Archives: updated the Bitcoin timestamp and Arweave records on the overview pages, README and FAQ to the verified 1.9.7 records.
 - Refined the release verification steps (proof upgrade, download hash check and backups), added macOS instructions, and added notes distinguishing live files from fixed releases, with supporting references.
 
 # Version 1.9.7 (1 December 2026)
