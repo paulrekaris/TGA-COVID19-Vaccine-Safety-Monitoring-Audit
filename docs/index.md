@@ -131,3 +131,5 @@ Audit cited in the Australian Senate, [Hansard](https://www.aph.gov.au/Parliamen
 
 © 2026 Paul Rekaris · Independent policy researcher · ORCID [0009-0000-1338-9578](https://orcid.org/0009-0000-1338-9578)
 Licensed CC BY 4.0 · Version 1.9.7, December 2026 · [Project metadata](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/blob/main/docs/metadata.md)
+
+The live repository and website may include changes made since the latest release. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. Significant unreleased changes are listed in the [Version History](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/blob/main/audit-governance/version-history.md).

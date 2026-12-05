@@ -43,6 +43,8 @@ The repository is updated for material new evidence, significant corrections, su
 
 Best efforts are made to document substantive changes. The Version History log is maintained on a best-efforts basis and is not exhaustive. For a complete record of all changes, refer to the repository's commit history.
 
+**Live and fixed versions:** The live repository and website may include changes made since the latest release. Following Keep a Changelog principles¹¹, significant unreleased changes are recorded at the top of the Version History until the next release. Each tagged GitHub release¹² and its Zenodo version DOI¹⁸ is the fixed version for citation and checking.
+
 ## Guiding Standards
 
 **ISO 19011:2018 - Guidelines for Auditing Management Systems**

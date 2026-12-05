@@ -1070,6 +1070,8 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Blockchain and Arweave verification pending. 
 
+The live repository and website may include changes made since the latest release. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. Significant unreleased changes are listed in the [Version History](audit-governance/version-history.md).
+
 **Maintenance:** Updates are generally limited to material new evidence, significant corrections and other substantive developments. See the [Version Policy](audit-governance/version-control-policy.md) for further details.
 
 For detailed version history and changelog, see [Version History](audit-governance/version-history.md)
