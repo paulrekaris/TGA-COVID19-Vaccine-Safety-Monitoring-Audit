@@ -22,7 +22,15 @@ The OAIC accepted the Department's sample TRIM searches (September 2024, eight s
 
 The OAIC decision confirms at administrative law level that the implementation report requested under FOI 3643 cannot be found or does not exist. This is an independent government determination, not an audit conclusion. Independent legal analysis by [Sparke Helmore (11 May 2025)](../../../reference-documents/sparke-helmore-auq-dhac-foi-case-note.pdf)
 
+### The Department's September 2024 search tables
+
+The Department's submission to the OAIC (redacted copy linked above) records its sample searches in two sets of tables. Attachment B, Tables 3 and 4, set out the same eight TRIM search terms for the Plan as a whole. Table 3 is dated 21 August 2024 and was prepared by a Senior Medical Officer. Table 4 is dated 22 August 2024 and was prepared by an Assistant Director. Both record no relevant documents in scope.
+
+The two tables give different counts for some terms. "Implementation of COVID-19 Vaccine Safety Monitoring Plan" returned three documents in Table 3 and 12 in Table 4. "Implementation vaccine safety" returned 86 records, described as including containers, in Table 3 and none in Table 4. The submission does not explain the differences. None of the eight terms includes "AusVaxSafety". For Objective 5 (collaboration) the Department did not perform a sample search, citing the number of branches and third parties involved.
+
+Attachment B and parts of Attachment A are scanned images in the PDF.
+
 ---
 
-**Last Updated:** 14 October 2026  
+**Last Updated:** 6 December 2026  
 **Licence:** CC BY 4.0
