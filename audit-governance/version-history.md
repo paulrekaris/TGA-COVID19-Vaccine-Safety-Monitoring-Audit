@@ -4,7 +4,7 @@
 
 **Note:** This log records significant revisions only. Minor corrections, typographical fixes, and formatting changes are not individually listed but are preserved in the repository's commit history. Best efforts are made to document substantive changes; this log is not exhaustive.
 
-**Last updated:** 3 December 2026
+**Last updated:** 5 December 2026
 
 
 ---
@@ -62,6 +62,7 @@
 - Changed the main audit report cover date and its README label to December 2026, and aligned the name of the SSRN verifiability paper across the overview pages.
 - README: changed the Zenodo citation to the version DOI for 1.9.7 and kept the all-versions DOI alongside it.
 - Release checklist: added a note, with ArDrive references, that recently uploaded Arweave files may take some days to become downloadable.
+- Refined the release verification steps in the version control policy and release checklist, with supporting references.
 
 # Version 1.9.7 (1 December 2026)
 
