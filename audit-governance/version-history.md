@@ -52,7 +52,7 @@
 - README: refined the wording of the enhanced monitoring statement to specify enhanced monitoring.
 - OAIC folder README: added a description of the Department's September 2024 search tables, with the differences between the two tables.
 - Blockchain folder README: added the 1.9.7 Bitcoin and Arweave records, the 1.9.7 proof file and two verification screenshots.
-- Blockchain folder README: added references to the Berkeley Protocol, the Starling Framework and the ar.io verification documentation.
+- Blockchain folder README and release checklist: added references to the Berkeley Protocol, the Starling Framework and the ar.io verification documentation, and added Dataverse, Mendeley Data and Wayback Machine steps and a proof file note to the checklist.
 - FOI systematic review: added an addendum recording a further screening of the disclosure log on 6 December 2026 and clarified the method description, with no change to findings or ratings.
 
 ### Publications

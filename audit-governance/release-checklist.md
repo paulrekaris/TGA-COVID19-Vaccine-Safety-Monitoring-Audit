@@ -76,7 +76,7 @@ References: see "Release Verification" under References and Standards below.
 
 3. At https://opentimestamps.org, drop in the ZIP. Save the `.ots` file that downloads (the pending proof) in its own subfolder.
 4. After a few hours or more, drop in the `.ots` file first, then the ZIP. Dropping in only the ZIP creates a new stamp.
-5. When a Bitcoin block is shown, take a screenshot and save the upgraded `.ots` file in a second subfolder. Do not overwrite the pending proof.
+5. When a Bitcoin block is shown, take a screenshot and save the upgraded `.ots` file in a second subfolder. Do not overwrite the pending proof. Take the screenshot with the exact `.ots` file that will be committed to the repository, so the screenshot matches it.
 6. Record the earliest block number. Open `https://mempool.space/block/<number>` and record the block hash and time.
 7. For the transaction ID, install the client once:
    `python3 -m venv ~/ots-tool`
@@ -98,7 +98,7 @@ References: see "Release Verification" under References and Standards below.
 
 ### Documentation Updates:
 - [ ] Update blockchain verification README.md in `/blockchain-and-archival-verification/` folder
-- [ ] Upload Bitcoin timestamp verification PNG to `/blockchain-and-archival-verification/`
+- [ ] Upload the Bitcoin and Arweave verification PNGs and the upgraded `.ots` file to `/blockchain-and-archival-verification/`
 - [ ] Upload permanent archive records PDF to `/blockchain-and-archival-verification/`
 - [ ] Update version-history.md with blockchain details
 - [ ] Update the archive note in both version-history.md and the `README.md` "Archive:" line to: "Zenodo DOI current. Bitcoin timestamp: [tx]. Arweave: [ID]."
@@ -109,6 +109,8 @@ References: see "Release Verification" under References and Standards below.
 - [ ] Regenerate the permanent archive records PDF with the new NED ID, Zenodo version DOI and dates
 - [ ] Update the "Permanent record" entries on `docs/index.html` and `docs/index.md`
 - [ ] Re-capture the repo in Software Heritage
+- [ ] Save a new Wayback Machine capture of the repository and update the snapshot date in `blockchain-and-archival-verification/README.md`
+- [ ] Update Harvard Dataverse and Mendeley Data with the release ZIP. Use the same hashed file, check its SHA-256 matches step 2 before uploading, and record the new versions in `blockchain-and-archival-verification/README.md`
 - [ ] Update GitHub Release notes with blockchain verification metadata
 - [ ] Commit: `"vX.X.X: Add blockchain verification"`
 - [ ] Push blockchain verification updates
@@ -175,6 +177,12 @@ This workflow checklist aligns with the following frameworks:
 - NIST IR 8387, Digital Evidence Preservation (2022): https://doi.org/10.6028/NIST.IR.8387
 - OpenTimestamps client, README: https://github.com/opentimestamps/opentimestamps-client
 - Phase 3 uses these for proof upgrade, download-back hash checks and separate backups
+
+**Preservation and Verification Practice**
+- Berkeley Protocol on Digital Open Source Investigations (UN Office of the High Commissioner for Human Rights and UC Berkeley Human Rights Center, 2022): https://digitallibrary.un.org/record/3973652?ln=en
+- Starling Framework (Stanford University and USC Shoah Foundation): https://starling.stanford.edu/starling-framework/
+- ar.io, Verification and Accountability: https://docs.ar.io/learn/verification/
+- Phase 3 is consistent with these for chain of custody, storage and delivery integrity, and independent verification
 
 ---
 
