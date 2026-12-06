@@ -247,7 +247,7 @@ However, what those searches established, that the requested implementation repo
 
 Procedural correctness and technical compliance in FOI administration and substantive delivery of Cabinet-endorsed policy commitments are distinct accountability standards, both necessary for transparent governance.
 
-> In a cabinet-approved enhanced monitoring framework under provisional approval governing population-scale medical intervention, monitoring without defined metrics, tracking and records is indistinguishable from no monitoring at all. What cannot be verified cannot be proven to have existed—regardless of assurances provided to Australians by Cabinet and formal testimony given to the Senate by senior TGA officials four years later. 
+> In a cabinet-approved enhanced monitoring framework under provisional approval governing population-scale medical intervention, enhanced monitoring without defined metrics, tracking and records is indistinguishable from no enhanced monitoring at all. What cannot be verified cannot be proven to have existed, regardless of assurances provided to Australians by Cabinet and formal testimony given to the Senate by senior TGA officials four years later. 
 
 ## The Evidence Base
 
@@ -1066,7 +1066,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 5 December 2026  
+**Last Updated:** 6 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 December 2026). 
 
