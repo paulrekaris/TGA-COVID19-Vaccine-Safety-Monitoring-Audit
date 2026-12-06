@@ -8,7 +8,7 @@ This audit is protected by multiple verification and archival methods including 
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17731054-blue)](https://doi.org/10.5281/zenodo.17731054) [![Harvard Dataverse](https://img.shields.io/badge/Harvard%20Dataverse-10.7910%2FDVN%2FBDKZQJ-A51C30?labelColor=A51C30)](https://doi.org/10.7910/DVN/BDKZQJ) [![SSRN Author Page](https://img.shields.io/badge/SSRN-Author%20Page-0a4d8c?labelColor=0a4d8c)](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10574598) [![SocArXiv](https://img.shields.io/badge/SocArXiv-10.31235%2Fosf.io%2Fsb4gz-C0392B?labelColor=C0392B)](https://osf.io/preprints/socarxiv/sb4gz) [![Mendeley Data](https://img.shields.io/badge/Mendeley%20Data-10.17632%2Fy5wmt6f8j9-000000?labelColor=000000&color=000000)](https://doi.org/10.17632/y5wmt6f8j9) [![NIH National Library of Medicine](https://img.shields.io/badge/NIH%20National%20Library%20of%20Medicine-Dataset%20Catalog-6B6B6B?labelColor=6B6B6B)](https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Paul+Rekaris&page=1&size=10) 
 
-[![Bitcoin Timestamp](https://img.shields.io/badge/Bitcoin%20Timestamp-29%20Mar%202026-F7931A?labelColor=000000&logo=bitcoin)](bitcoin-timestamp-verification-2026-03-29.png) [![Bitcoin Block Explorer](https://img.shields.io/badge/Bitcoin-Block%20942725-F7931A?labelColor=000000&logo=bitcoin)](https://mempool.space/block/00000000000000000001835be8e30d6d83c3b4296f06ee5d8fcdc9d0aafd3e4a) [![Arweave verify](https://img.shields.io/badge/Arweave-Verify%20on--chain-FF4E42)](https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps) [![Arweave retrieve](https://img.shields.io/badge/Arweave-Retrieve%20files-000000)](https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps) [![Internet Archive](https://img.shields.io/badge/Internet%20Archive-Full%20Repository-black?logo=internetarchive&logoColor=white)](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.5) [![Software Heritage](https://img.shields.io/badge/Software%20Heritage-25%20Oct%202026-E20026?labelColor=E20026)](https://archive.softwareheritage.org/swh:1:dir:8d902489f77d57e956c4ff57f9f7841c9014c01d;origin=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit;visit=swh:1:snp:bb10a2a8bc810e93d84a82bf73c254de61c249f2;anchor=swh:1:rev:71f88b9791f44f15bff3b1b0b0f04351b9554fe8)
+[![Bitcoin Timestamp](https://img.shields.io/badge/Bitcoin%20Timestamp-3%20Dec%202026-F7931A?labelColor=000000&logo=bitcoin)](bitcoin-timestamp-verification-2026-12-05.png) [![Bitcoin Block Explorer](https://img.shields.io/badge/Bitcoin-Block%20978564-F7931A?labelColor=000000&logo=bitcoin)](https://mempool.space/block/00000000000000000000482f278dc3a237af2b2f50deb6705038626d1e79ce16) [![Arweave verify](https://img.shields.io/badge/Arweave-Verify%20on--chain-FF4E42)](https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) [![Arweave retrieve](https://img.shields.io/badge/Arweave-Retrieve%20files-000000)](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) [![Internet Archive](https://img.shields.io/badge/Internet%20Archive-Full%20Repository-black?logo=internetarchive&logoColor=white)](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.5) [![Software Heritage](https://img.shields.io/badge/Software%20Heritage-25%20Oct%202026-E20026?labelColor=E20026)](https://archive.softwareheritage.org/swh:1:dir:8d902489f77d57e956c4ff57f9f7841c9014c01d;origin=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit;visit=swh:1:snp:bb10a2a8bc810e93d84a82bf73c254de61c249f2;anchor=swh:1:rev:71f88b9791f44f15bff3b1b0b0f04351b9554fe8)
 
 ## Research Infrastructure Architecture
 
@@ -241,7 +241,16 @@ The catalogue holds metadata only and links to the host repository. The listing 
 
 ## Bitcoin Timestamp (OpenTimestamps)
 
-### Version 1.9.2
+### Version 1.9.7 (current)
+**Date:** 3 December 2026 AEDT  
+**Bitcoin Block:** 978564  
+**Block Hash:** [00000000000000000000482f278dc3a237af2b2f50deb6705038626d1e79ce16](https://mempool.space/block/00000000000000000000482f278dc3a237af2b2f50deb6705038626d1e79ce16)  
+**SHA-256:** `284a2bb9dd241a17f29540568b9281b022862d71bdbfe2b1cd6eac9d5a33172b`  
+**Status:** VERIFIED — Bitcoin Attestation Confirmed  
+**Proof File:** [TGA-COVID19-Vaccine-Safety-Monitoring-Audit-1.9.7.zip.ots](TGA-COVID19-Vaccine-Safety-Monitoring-Audit-1.9.7.zip.ots)  
+**Verification Screenshot:** [View](bitcoin-timestamp-verification-2026-12-05.png) (verified 5 December 2026)
+
+### Version 1.9.2 (previous)
 **Date:** 29 March 2026 AEDT  
 **Time:** 3:29 PM AEDT  
 **Bitcoin Block:** 942725  
@@ -255,6 +264,15 @@ The catalogue holds metadata only and links to the host repository. The listing 
 Bitcoin blockchain timestamps provide cryptographically immutable proof that this audit existed in its verified form at a specific point in time. Unlike institutional archives, the record can only be altered through consensus of the entire distributed network — making it particularly appropriate for regulatory accountability research where institutional pressure on evidence is a documented risk.
 
 ### Verification 
+**Version 1.9.7**
+1. Download the [.ots proof file](TGA-COVID19-Vaccine-Safety-Monitoring-Audit-1.9.7.zip.ots) above
+2. Download the matching ZIP from Arweave:  
+   https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc   
+3. Go to https://opentimestamps.org   
+4. First drop the `.ots` file, then drop the ZIP file   
+5. The tool will confirm: "Bitcoin block 978564 attests existence as of 2026-12-03 AEDT"   
+
+**Version 1.9.2**
 1. Download the [.ots proof file](TGA-COVID19-Vaccine-Safety-Monitoring-Audit%20v1.9.2.zip.ots) above
 2. Download the matching ZIP from Arweave:  
    https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps   
@@ -264,7 +282,20 @@ Bitcoin blockchain timestamps provide cryptographically immutable proof that thi
 
 ---
 ## Arweave Permanent Storage   
-### Deposited Version: v1.9.2   
+### Deposited Version: v1.9.7 (current)   
+**Upload / Confirmation Date:** 3 December 2026, 2:20:59 PM AEDT   
+**Transaction ID:** `0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc`   
+**File:** TGA-COVID19-Vaccine-Safety-Monitoring-Audit-1.9.7.zip   
+**Size:** 66.15 MiB (69.4 MB)   
+**Status:** CONFIRMED — permanent and publicly retrievable   
+
+Retrieve via [turbo-gateway](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) or [arweave.net](https://arweave.net/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc). 
+
+Verify on-chain: [ViewBlock](https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc)
+
+Transaction independently verified via ViewBlock explorer ([screenshot](arweave-transaction-verification-2026-12-06.png)) on 6 December 2026 (block 2,054,733; 1,908 confirmations as at that date). The file retrieved from Arweave on 5 December 2026 had the same SHA-256 as the release ZIP.
+
+### Deposited Version: v1.9.2 (previous)   
 **Upload / Confirmation Date:** 27 March 2026, 9:55 AM AEDT   
 **Transaction ID:** `TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps`   
 **File:** TGA-COVID19-Vaccine-Safety-Monitoring-Audit-v1.9.2.zip   
@@ -281,7 +312,11 @@ Transaction independently verified via ViewBlock explorer ([screenshot](arweave-
 Arweave provides permanent, immutable storage of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network.
 
 ### Access   
-**Current Version (v1.9.2)**      
+**Current Version (v1.9.7)**      
+**Direct Link:** https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc  
+**Status Verification:** https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc  
+
+**Previous Version (v1.9.2)**      
 **Direct Link:** https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps  
 **Status Verification:** https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps  
 
@@ -364,7 +399,7 @@ This audit is protected by multiple independent verification methods:
 - **Mendeley Data:** Companion dataset repository; Elsevier ecosystem; long-term archiving by DANS: https://data.mendeley.com/datasets/y5wmt6f8j9  
 - **SocArXiv – OSF Preprints (Social Sciences):** Social science preprint repository; registered by ORCID: https://doi.org/10.31235/osf.io/sb4gz_v4  
 - **NIH National Library of Medicine Dataset Catalog:** lists the Zenodo, Mendeley Data and Harvard Dataverse records of the audit (metadata only)
-- **Bitcoin:** Cryptographic timestamp proving existence on 29 March 2026 (block 942725)
+- **Bitcoin:** Cryptographic timestamp proving existence on 3 December 2026 (block 978564)
 - **Arweave:** Permanent storage ensuring file accessibility forever
 - **Internet Archive:** Web presence verification with dated snapshots
 - **Software Heritage:** holds a capture of the repository and its history at revision 71f88b9, taken 25 October 2026
@@ -390,4 +425,4 @@ Together, the technical preservation layers ensure the audit cannot be suppresse
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 28 November 2026
+**Last updated:** 6 December 2026

@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 5 December 2026
+**Last updated:** 6 December 2026
 
 
 ---
@@ -50,6 +50,7 @@
 - Main audit report: spelled out abbreviations at first use, added glossary entries for organisations and terms used in the report, and added the NCIRS source for AEFI-CAN.
 - README and timeline: aligned the signal-figure wording with the FAQ and ISO checklist.
 - OAIC folder README: added a description of the Department's September 2024 search tables, with the differences between the two tables.
+- Blockchain folder README: added the 1.9.7 Bitcoin and Arweave records, the 1.9.7 proof file and two verification screenshots.
 - FOI systematic review: added an addendum recording a further screening of the disclosure log on 6 December 2026 and clarified the method description, with no change to findings or ratings.
 
 ### Publications
