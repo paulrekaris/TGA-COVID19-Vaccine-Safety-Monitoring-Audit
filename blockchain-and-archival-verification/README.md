@@ -309,7 +309,7 @@ Verify on-chain: [ViewBlock](https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pB
 Transaction independently verified via ViewBlock explorer ([screenshot](arweave-transaction-verification-2026-03-29.png)) on 29 March 2026 (block 1,884,750; 1,468 confirmations as at that date).
 
 ### Significance   
-Arweave provides permanent, immutable storage of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network.
+Arweave provides permanent, immutable storage of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
 
 ### Access   
 **Current Version (v1.9.7)**      
@@ -416,6 +416,8 @@ Full deposit records are maintained in [permanent-archive-records](permanent-arc
 The multi-layer archival architecture aligns with ISO 14721:2025 — Open Archival Information System (OAIS) reference model, the international standard for long-term digital preservation. OAIS defines the framework for ingest, archival storage, data management, access, and preservation planning. The independent preservation layers documented above implement OAIS principles of multi-copy redundancy, designated-community access, and long-term availability independent of any single platform.
 
 https://www.iso.org/standard/87471.html
+
+The release procedure, a single hashed release file, a timestamp proof, an independently stored copy checked against the hash and published verification steps, is consistent with the preservation and chain-of-custody principles of the [Berkeley Protocol on Digital Open Source Investigations](https://digitallibrary.un.org/record/3973652?ln=en) (UN Office of the High Commissioner for Human Rights and UC Berkeley Human Rights Center, 2022) and with the store and verify stages of the [Starling Framework](https://starling.stanford.edu/starling-framework/) (Stanford University and USC Shoah Foundation).
 
 The repository supports long-term preservation and reproducibility consistent with the Australian Code for the Responsible Conduct of Research (2018). The evidence base draws together FOI materials, OAIC proceedings, parliamentary records, and related documentation accumulated over several years that would be difficult to reconstruct in equivalent form.
 
