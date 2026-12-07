@@ -4,7 +4,9 @@ Applicant lodges a request (16 September 2026) for documents from 1 February 202
 
 TGA advised in its request consultation notice of 12 October 2026 that processing would be a substantial and unreasonable diversion of resources, estimating 228 documents, approximately 4,986 pages and more than 300 hours. The applicant responded on 15 October 2026 proposing a narrower scope (six signal groups from the AusVaxSafety Annual Report 2022). The consultation period closes on 26 October 2026.
 
-**Evidentiary significance:** The request is unresolved, and no document has been released or examined. It relates to output 2.4 (active surveillance, AusVaxSafety), currently rated Partially documented, and to Finding 5 (AusVaxSafety signal pathways, a major non-conformity). The audit's current ratings do not depend on it. This entry records the request and consultation only. The folder and analysis will be updated after the conclusion of the FOI.
+The scope was subsequently clarified in correspondence as AusVaxSafety Reports 80 to 96 and 104, with one item withdrawn. On 7 December 2026 the TGA issued an estimate of charges of $1,416.92 (45 hours of search and retrieval, 42.1 hours of decision making) and a deposit request of $354.23. The estimate does not identify the number of documents located or the systems, registers and business areas searched. The applicant is considering a response.
 
-**Last revised:** 18 October 2026
+**Evidentiary significance:** The request is unresolved, and no document has been released or examined. It relates to output 2.4 (active surveillance, AusVaxSafety), currently rated Partially documented, and to Finding 5 (AusVaxSafety signal pathways, a major non-conformity). The audit's current ratings do not depend on it. This entry records the request, consultation and estimate of charges only. The folder and analysis will be updated after the conclusion of the FOI.
+
+**Last revised:** 7 December 2026
 

@@ -54,6 +54,7 @@
 - Main README, FAQ and blockchain folder README: added the 1.9.7 Bitcoin and Arweave records, the 1.9.7 proof file, two verification screenshots, the 7 December 2026 Software Heritage and Wayback Machine records, and updated the Internet Archive links to the 1.9.7 item (items updated 5 and 6 December 2026).
 - Blockchain folder README and release checklist: added references to the Berkeley Protocol, the Starling Framework, two Starling Lab case studies and the ar.io verification documentation, and added Dataverse, Mendeley Data and Wayback Machine steps and a proof file note to the checklist.
 - FOI systematic review: added an addendum recording a further screening of the disclosure log on 6 December 2026 and clarified the method description, with no change to findings or ratings.
+- NEWS and FOI 27-3717 folder: added the TGA's 7 December 2026 estimate of charges.
 
 ### Publications
 
