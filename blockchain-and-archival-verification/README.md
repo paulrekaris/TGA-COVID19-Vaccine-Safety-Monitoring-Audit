@@ -8,7 +8,7 @@ This audit is protected by multiple verification and archival methods including 
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17731054-blue)](https://doi.org/10.5281/zenodo.17731054) [![Harvard Dataverse](https://img.shields.io/badge/Harvard%20Dataverse-10.7910%2FDVN%2FBDKZQJ-A51C30?labelColor=A51C30)](https://doi.org/10.7910/DVN/BDKZQJ) [![SSRN Author Page](https://img.shields.io/badge/SSRN-Author%20Page-0a4d8c?labelColor=0a4d8c)](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10574598) [![SocArXiv](https://img.shields.io/badge/SocArXiv-10.31235%2Fosf.io%2Fsb4gz-C0392B?labelColor=C0392B)](https://osf.io/preprints/socarxiv/sb4gz) [![Mendeley Data](https://img.shields.io/badge/Mendeley%20Data-10.17632%2Fy5wmt6f8j9-000000?labelColor=000000&color=000000)](https://doi.org/10.17632/y5wmt6f8j9) [![NIH National Library of Medicine](https://img.shields.io/badge/NIH%20National%20Library%20of%20Medicine-Dataset%20Catalog-6B6B6B?labelColor=6B6B6B)](https://datasetcatalog.nlm.nih.gov/searchResults?filters=&sort=rel&query=Paul+Rekaris&page=1&size=10) 
 
-[![Bitcoin Timestamp](https://img.shields.io/badge/Bitcoin%20Timestamp-3%20Dec%202026-F7931A?labelColor=000000&logo=bitcoin)](bitcoin-timestamp-verification-2026-12-05.png) [![Bitcoin Block Explorer](https://img.shields.io/badge/Bitcoin-Block%20978564-F7931A?labelColor=000000&logo=bitcoin)](https://mempool.space/block/00000000000000000000482f278dc3a237af2b2f50deb6705038626d1e79ce16) [![Arweave verify](https://img.shields.io/badge/Arweave-Verify%20on--chain-FF4E42)](https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) [![Arweave retrieve](https://img.shields.io/badge/Arweave-Retrieve%20files-000000)](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) [![Internet Archive](https://img.shields.io/badge/Internet%20Archive-Full%20Repository-black?logo=internetarchive&logoColor=white)](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7) [![Software Heritage](https://img.shields.io/badge/Software%20Heritage-7%20Dec%202026-E20026?labelColor=E20026)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit&timestamp=2026-12-07T01:10:56.720000%2B00:00)
+[![Bitcoin Timestamp](https://img.shields.io/badge/Bitcoin%20Timestamp-3%20Dec%202026-F7931A?labelColor=000000&logo=bitcoin)](bitcoin-timestamp-verification-2026-12-05.png) [![Bitcoin Block Explorer](https://img.shields.io/badge/Bitcoin-Block%20978564-F7931A?labelColor=000000&logo=bitcoin)](https://mempool.space/block/00000000000000000000482f278dc3a237af2b2f50deb6705038626d1e79ce16) [![Arweave verify](https://img.shields.io/badge/Arweave-Verify%20on--chain-FF4E42)](https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) [![Arweave retrieve](https://img.shields.io/badge/Arweave-Retrieve%20files-000000)](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) [![Internet Archive](https://img.shields.io/badge/Internet%20Archive-Full%20Repository-black?logo=internetarchive&logoColor=white)](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7) [![Software Heritage](https://img.shields.io/badge/Software%20Heritage-7%20Dec%202026-E20026?labelColor=E20026)](https://archive.softwareheritage.org/swh:1:dir:82c15e3922f79a70249ea4a74eb1d9aae64c8f7b;origin=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit;visit=swh:1:snp:4de19fddac18246e2be363ca30fc29757ed41e31;anchor=swh:1:rev:aeeb66fa42345954dbc639d49fdcdd0d8ccd5aef)
 
 ## Research Infrastructure Architecture
 
@@ -325,8 +325,8 @@ Arweave provides permanent, immutable storage of the complete audit archive. The
 ## Internet Archive (Wayback Machine)
 
 **Latest Snapshot:** 7 December 2026  
-**Archive URL (repository):** https://web.archive.org/web/20261207/https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit  
-**Archive URL (overview page):** https://web.archive.org/web/20261207/https://paulrekaris.github.io/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/
+**Archive URL (repository):** https://web.archive.org/web/20261207011332/https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit  
+**Archive URL (overview page):** https://web.archive.org/web/20261207011550/https://paulrekaris.github.io/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/
 
 ### Significance
 
@@ -394,6 +394,7 @@ To view historical snapshots:
 **Archived:** 7 December 2026, 01:10:56 UTC (12:10:56 AEDT)
 **Origin:** https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
 **Visit status:** full
+**Snapshot:** swh:1:snp:4de19fddac18246e2be363ca30fc29757ed41e31
 **Revision:** swh:1:rev:aeeb66fa42345954dbc639d49fdcdd0d8ccd5aef
 **Previous capture:** 25 October 2026, revision 71f88b9 (snapshot swh:1:snp:bb10a2a8bc810e93d84a82bf73c254de61c249f2)
 
@@ -403,7 +404,7 @@ Software Heritage is a non-profit archive of public source code, launched by Inr
 
 ### Access
 
-[Software Heritage capture of 7 December 2026](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit&timestamp=2026-12-07T01:10:56.720000%2B00:00)
+[Software Heritage capture of 7 December 2026](https://archive.softwareheritage.org/swh:1:dir:82c15e3922f79a70249ea4a74eb1d9aae64c8f7b;origin=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit;visit=swh:1:snp:4de19fddac18246e2be363ca30fc29757ed41e31;anchor=swh:1:rev:aeeb66fa42345954dbc639d49fdcdd0d8ccd5aef)
 
 ### Verification
 
