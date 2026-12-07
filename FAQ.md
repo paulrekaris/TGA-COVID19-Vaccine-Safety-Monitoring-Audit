@@ -679,7 +679,7 @@ https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
 [Blockchain and Archival Verification Records](blockchain-and-archival-verification/README.md)
 
 **Citation:**  
-Rekaris, P. (2026). Documentation Gap Analysis: Implementation Audit of TGA COVID-19 Vaccine Safety Monitoring Plan. Zenodo: https://doi.org/10.5281/zenodo.17731054
+Rekaris, P. (2026). Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan. Zenodo: https://doi.org/10.5281/zenodo.17731054
 
 -----
 
