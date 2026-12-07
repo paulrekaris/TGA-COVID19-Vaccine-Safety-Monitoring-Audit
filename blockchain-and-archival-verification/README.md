@@ -173,6 +173,8 @@ Harvard Dataverse is a major scholarly research data repository operated by Harv
 
 **Direct Link:** https://doi.org/10.7910/DVN/BDKZQJ
 
+**How to cite:** Give the version shown on the record and the DOI, following the [Dataverse data citation standard](https://dataverse.org/best-practices/data-citation/). The files on this record are updated between releases, and the version lets a reader confirm they hold the version cited.
+
 ----
 
 ## SSRN – Social Science Research Network

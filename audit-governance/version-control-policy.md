@@ -83,7 +83,7 @@ See also: [Open Access Framework](../README.md#open-access-framework)
 - **Replicability**: Evidence collection process structured to enable oversight bodies to independently verify findings using identical FOI/OAIC/Senate sources, following professional OSINT standards [OSINT Foundation, 2024](https://www.osintfoundation.com/osint/Standards.asp).
 
 **Research Integrity Standards**
-- **Reproducibility**: Detailed changelogs document how findings evolved as TGA responses contradicted earlier positions—enabling reviewers to trace analytical development.²¹
+- **Reproducibility**: Detailed changelogs document how findings evolved as TGA responses contradicted earlier positions—enabling reviewers to trace analytical development, and a citation that gives the version lets a reader confirm they hold the version cited.²¹,²⁷
 - **Falsifiability**: Version history creates an immutable record of claims at each point—TGA can disprove findings by producing contradicting documentation.²²
 - **Intellectual honesty**: Corrections openly acknowledged rather than silently fixed—arithmetic errors, citation corrections, and analytical refinements explicitly documented.
 
@@ -125,7 +125,7 @@ Following ISO 15489-1:2016 records management principles² and OSINT documentati
 1. Create Git tag (e.g., `v1.9.1`)
 2. Push to GitHub and create GitHub Release¹²
 3. Upload to Zenodo and obtain DOI
-4. Zenodo concept DOI automatically captures all versions¹⁸
+4. Zenodo concept DOI automatically captures all versions¹⁸; each version has its own DOI, and a citation gives the version so a reader can confirm they hold the version cited²⁷
 5. Update DOI badge in README
 6. Update version-history.md archive note: "Zenodo DOI current. Blockchain and Arweave verification pending."
 
@@ -277,6 +277,10 @@ Version history combined with OSINT documentation enables accountability infrast
 25. Guttman, B., White, D. R., & Walraven, T. (2022). *Digital evidence preservation: Considerations for evidence handlers* (NIST IR 8387). National Institute of Standards and Technology. <https://doi.org/10.6028/NIST.IR.8387>
 
 26. OpenTimestamps. (n.d.). *OpenTimestamps client* [README]. <https://github.com/opentimestamps/opentimestamps-client>
+
+**Data Citation:**
+
+27. Dataverse Project. (n.d.). *Data Citation Best Practices*. <https://dataverse.org/best-practices/data-citation/>
 
 **Last updated**: 7 December 2026
 
