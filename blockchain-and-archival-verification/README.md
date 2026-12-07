@@ -404,6 +404,8 @@ To view historical snapshots:
 
 Software Heritage is a non-profit archive of public source code, launched by Inria in 2016 and supported by UNESCO. This is the second capture of the repository's contents and commit history. It was made at the audit author's request through the "Save code now" service. Later commits are not included until a further visit.
 
+A SWHID is an intrinsic identifier: it is derived from the content it identifies, so it needs no register. This complements the DOIs, which are extrinsic identifiers that depend on a register. See [Saving Research Software: Supporting Open Science](https://www.softwareheritage.org/save-reference-research-software/).
+
 ### Access
 
 [Software Heritage capture of 7 December 2026](https://archive.softwareheritage.org/swh:1:dir:82c15e3922f79a70249ea4a74eb1d9aae64c8f7b;origin=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit;visit=swh:1:snp:4de19fddac18246e2be363ca30fc29757ed41e31;anchor=swh:1:rev:aeeb66fa42345954dbc639d49fdcdd0d8ccd5aef)
