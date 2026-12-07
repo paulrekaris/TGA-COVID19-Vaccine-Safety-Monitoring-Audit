@@ -76,6 +76,7 @@
 - Zenodo record for 1.9.7: changed the resource type from software to report.
 - Citations: the audit report and the dataset are treated as separate but related works, each with its own title, resource type and DOI. The report is cited for the audit's findings and the dataset for the evidence matrix and data. README and PUBLICATIONS: changed the report's BibTeX entry to a technical report and added a note on citing each separately.
 - README, FAQ, blockchain README and CITATION.cff: aligned the audit report's title to "Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan", matching the report and SSRN.
+- Search methodology comparison: changed the two citations of the audit report to its current title and to Appendix B, Section B.6.
 - Archives: updated the Bitcoin timestamp and Arweave records on the overview pages, README and FAQ to the verified 1.9.7 records.
 - Refined the release verification steps (proof upgrade, download hash check and backups), added macOS instructions, and added notes distinguishing live files from fixed releases, with supporting references.
 
