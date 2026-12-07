@@ -9,6 +9,7 @@
 - [Scope](#scope)
 - [Classification Rules](#classification-rules)
 - [Maintenance Policy](#maintenance-policy)
+- [Citation of the Report and the Dataset](#citation-of-the-report-and-the-dataset)
 - [Guiding Standards](#guiding-standards)
 - [Implementation](#implementation)
 - [Release Workflow](#release-workflow)
@@ -44,6 +45,17 @@ The repository is updated for material new evidence, significant corrections, su
 Best efforts are made to document substantive changes. The Version History log is maintained on a best-efforts basis and is not exhaustive. For a complete record of all changes, refer to the repository's commit history.
 
 **Live and fixed versions:** The live repository and website may include changes made since the latest release. Following Keep a Changelog principles¹¹, significant unreleased changes are recorded at the top of the Version History until the next release. Each tagged GitHub release¹² and its Zenodo version DOI¹⁸ is the fixed version for citation and checking.
+
+## Citation of the Report and the Dataset
+
+The audit has two related but separate outputs:
+
+- **The report**, *Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan*, sets out the audit's method, findings and conclusions. Its resource type is report.
+- **The dataset**, *A documentation dataset for the Australian COVID-19 Vaccine Safety Monitoring Plan*, holds the evidence matrix and data on which the findings rest. Its resource type is dataset.
+
+Each output keeps its own title and is cited for what it contains: the report for the audit's findings and conclusions, and the dataset for reuse of the evidence matrix and data. Where a platform allows, each record names the other as related work.
+
+The Zenodo record for each release is typed as a report, because the report is the principal output. The `CITATION.cff` file is typed as a dataset, because the Citation File Format allows only `software` or `dataset`.
 
 ## Guiding Standards
 
@@ -266,6 +278,6 @@ Version history combined with OSINT documentation enables accountability infrast
 
 26. OpenTimestamps. (n.d.). *OpenTimestamps client* [README]. <https://github.com/opentimestamps/opentimestamps-client>
 
-**Last updated**: 5 December 2026
+**Last updated**: 7 December 2026
 
 [↑ Back to top](#table-of-contents)

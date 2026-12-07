@@ -74,7 +74,7 @@
 - README: changed the Zenodo citation to the version DOI for 1.9.7 and kept the all-versions DOI alongside it.
 - Release checklist: added a note, with ArDrive references, that recently uploaded Arweave files may take some days to become downloadable.
 - Zenodo record for 1.9.7: changed the resource type from software to report.
-- README and PUBLICATIONS: changed the audit report's BibTeX entry to a technical report, and added a note on citing the report and the dataset separately.
+- Citations: the audit report and the dataset are treated as separate but related works, each with its own title, resource type and DOI. The report is cited for the audit's findings and the dataset for the evidence matrix and data. README and PUBLICATIONS: changed the report's BibTeX entry to a technical report and added a note on citing each separately.
 - Archives: updated the Bitcoin timestamp and Arweave records on the overview pages, README and FAQ to the verified 1.9.7 records.
 - Refined the release verification steps (proof upgrade, download hash check and backups), added macOS instructions, and added notes distinguishing live files from fixed releases, with supporting references.
 
