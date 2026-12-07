@@ -425,7 +425,7 @@ This audit is protected by multiple independent verification methods:
 - **NIH National Library of Medicine Dataset Catalog:** lists the Zenodo, Mendeley Data and Harvard Dataverse records of the audit (metadata only)
 - **Bitcoin:** Cryptographic timestamp proving existence on 3 December 2026 (block 978564)
 - **Arweave:** Permanent storage ensuring file accessibility forever
-- **Internet Archive:** Web presence verification with dated snapshots, and preservation copies of the repository (updated 6 December 2026) and audit report (updated 5 December 2026)
+- **Internet Archive:** Web presence verification with dated snapshots, and preservation copies of the repository and audit report (both updated 7 December 2026)
 - **Software Heritage:** holds a capture of the repository and its history at revision aeeb66f, taken 7 December 2026
 - **GitHub:** Public version control with complete history
 
