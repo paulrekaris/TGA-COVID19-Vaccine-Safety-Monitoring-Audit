@@ -48,7 +48,7 @@ For more information please see: [Open Review Architecture](audit-governance/ope
 - **Mendeley Data:** https://doi.org/10.17632/y5wmt6f8j9
 - **SocArXiv:** https://osf.io/preprints/socarxiv/sb4gz  
 - **National Library of Australia (AWA):** https://webarchive.nla.gov.au/awa/20260204014956/https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/
-- **Internet Archive:** https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.5
+- **Internet Archive:** https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7
 
 -----
 
@@ -673,7 +673,7 @@ https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
 - National Library of Australia – Legal Deposit: NED476889S65171 https://nla.gov.au/nla.obj-4238332288
 - Bitcoin timestamp: 3 December 2026
 - Arweave (blockchain): [Permanent Storage](blockchain-and-archival-verification/)
-- Internet Archive: [Direct Upload](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.5) | [Wayback Machine](https://web.archive.org/web/*/github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit*)
+- Internet Archive: [Direct Upload](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7) | [Wayback Machine](https://web.archive.org/web/*/github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit*)
 
 **Verification Documentation:**  
 [Blockchain and Archival Verification Records](blockchain-and-archival-verification/README.md)
@@ -778,7 +778,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 5 December 2026   
+**Last Updated:** 7 December 2026   
 **Licence:** CC BY 4.0
 
 
