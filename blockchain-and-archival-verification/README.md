@@ -158,7 +158,7 @@ Zenodo is a general-purpose open research repository operated by CERN and develo
 
 **DOI:** 10.7910/DVN/BDKZQJ  
 **Published:** 12 May 2026  
-**Title:** TGA COVID-19 Vaccine Safety Monitoring Plan — Implementation and Governance Evidence Dataset (2021–2026)  
+**Title:** TGA COVID-19 Vaccine Safety Monitoring Plan: Implementation and Governance Evidence Dataset (2021–2026)  
 **Author:** Paul Rekaris  
 **Licence:** CC BY 4.0  
 **Status:** PUBLISHED — Publicly Accessible  
