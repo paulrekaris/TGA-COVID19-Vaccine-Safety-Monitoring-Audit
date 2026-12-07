@@ -181,9 +181,11 @@ This workflow checklist aligns with the following frameworks:
 **Preservation and Verification Practice**
 - Berkeley Protocol on Digital Open Source Investigations (UN Office of the High Commissioner for Human Rights and UC Berkeley Human Rights Center, 2022): https://digitallibrary.un.org/record/3973652?ln=en
 - Starling Framework (Stanford University and USC Shoah Foundation): https://starling.stanford.edu/starling-framework/
+- Starling Lab, Beyond the Blackout (Tigray): https://starling.stanford.edu/case-studies/beyond-the-blackout-documenting-atrocities-in-tigrays-forgotten-war/
+- Starling Lab, Battling Link Rot: https://starling.stanford.edu/case-studies/battling-link-rot/
 - ar.io, Verification and Accountability: https://docs.ar.io/learn/verification/
 - Phase 3 is consistent with these for chain of custody, storage and delivery integrity, and independent verification
 
 ---
 
-**Last Updated:** 6 December 2026
+**Last Updated:** 7 December 2026

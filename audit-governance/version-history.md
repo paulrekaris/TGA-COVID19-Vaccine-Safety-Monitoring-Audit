@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 6 December 2026
+**Last updated:** 7 December 2026
 
 
 ---
@@ -52,7 +52,7 @@
 - README: refined the wording of the enhanced monitoring statement to specify enhanced monitoring.
 - OAIC folder README: added a description of the Department's September 2024 search tables, with the differences between the two tables.
 - Blockchain folder README: added the 1.9.7 Bitcoin and Arweave records, the 1.9.7 proof file and two verification screenshots.
-- Blockchain folder README and release checklist: added references to the Berkeley Protocol, the Starling Framework and the ar.io verification documentation, and added Dataverse, Mendeley Data and Wayback Machine steps and a proof file note to the checklist.
+- Blockchain folder README and release checklist: added references to the Berkeley Protocol, the Starling Framework, two Starling Lab case studies and the ar.io verification documentation, and added Dataverse, Mendeley Data and Wayback Machine steps and a proof file note to the checklist.
 - FOI systematic review: added an addendum recording a further screening of the disclosure log on 6 December 2026 and clarified the method description, with no change to findings or ratings.
 
 ### Publications

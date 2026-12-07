@@ -419,6 +419,8 @@ https://www.iso.org/standard/87471.html
 
 The release procedure, a single hashed release file, a timestamp proof, an independently stored copy checked against the hash and published verification steps, is consistent with the preservation and chain-of-custody principles of the [Berkeley Protocol on Digital Open Source Investigations](https://digitallibrary.un.org/record/3973652?ln=en) (UN Office of the High Commissioner for Human Rights and UC Berkeley Human Rights Center, 2022) and with the store and verify stages of the [Starling Framework](https://starling.stanford.edu/starling-framework/) (Stanford University and USC Shoah Foundation).
 
+Two Starling Lab case studies apply the same framework: [Beyond the Blackout](https://starling.stanford.edu/case-studies/beyond-the-blackout-documenting-atrocities-in-tigrays-forgotten-war/) (Tigray), which publishes a SHA-256 manifest with a PGP signature and an OpenTimestamps proof anchored to Bitcoin, and states that its cryptographic chain of custody begins at ingestion; and [Battling Link Rot](https://starling.stanford.edu/case-studies/battling-link-rot/), which preserves an independent journalist's websites using signed integrity records, blockchain registration and decentralised storage. The release procedure here is consistent with these practices, including the stated limit on what the chain of custody covers.
+
 The repository supports long-term preservation and reproducibility consistent with the Australian Code for the Responsible Conduct of Research (2018). The evidence base draws together FOI materials, OAIC proceedings, parliamentary records, and related documentation accumulated over several years that would be difficult to reconstruct in equivalent form.
 
 https://www.nhmrc.gov.au/about-us/publications/australian-code-responsible-conduct-research-2018
@@ -427,4 +429,4 @@ Together, the technical preservation layers ensure the audit cannot be suppresse
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 6 December 2026
+**Last updated:** 7 December 2026
