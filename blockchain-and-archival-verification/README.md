@@ -351,22 +351,22 @@ To view historical snapshots:
 ## Internet Archive – Direct Upload
 
 ### Current Version (v1.9.7) — Full Repository
-**Original Upload Date:** 2026-12-01 05:29 UTC
-**Updated:** 2026-12-06 (file replaced with an updated copy)
-**Identifier:** tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7
-**Archive ARK:** ark:/13960/s24cvzg11md
-**Licence:** CC BY 4.0
-**Status:** UPLOADED - Publicly Accessible
+**Original Upload Date:** 2026-12-01 05:29 UTC  
+**Updated:** 2026-12-06 (file replaced with an updated copy)  
+**Identifier:** tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7  
+**Archive ARK:** ark:/13960/s24cvzg11md  
+**Licence:** CC BY 4.0  
+**Status:** UPLOADED - Publicly Accessible  
 **Note:** Preservation copy. The file was updated after the original upload and is not the hash-verified file. The verified 1.9.7 file is the ZIP recorded in the Bitcoin and Arweave sections.
 
 **Direct Link:** https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7
 
 ### Current Audit Report PDF
-**Original Upload Date:** 2026-10-16 05:15 UTC
-**Updated:** 2026-12-05 (file replaced with an updated copy)
-**Identifier:** documentation-gap-analysis-audit-report_202610
-**Archive ARK:** ark:/13960/s2m5t6q9m91
-**Licence:** CC BY 4.0
+**Original Upload Date:** 2026-10-16 05:15 UTC  
+**Updated:** 2026-12-05 (file replaced with an updated copy)  
+**Identifier:** documentation-gap-analysis-audit-report_202610  
+**Archive ARK:** ark:/13960/s2m5t6q9m91  
+**Licence:** CC BY 4.0  
 **Status:** UPLOADED - Publicly Accessible
 
 **Direct Link:** https://archive.org/details/documentation-gap-analysis-audit-report_202610
