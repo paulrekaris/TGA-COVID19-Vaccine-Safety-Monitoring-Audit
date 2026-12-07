@@ -46,6 +46,8 @@ Best efforts are made to document substantive changes. The Version History log i
 
 **Live and fixed versions:** The live repository and website may include changes made since the latest release. Following Keep a Changelog principles¹¹, significant unreleased changes are recorded at the top of the Version History until the next release. Each tagged GitHub release¹² and its Zenodo version DOI¹⁸ is the fixed version for citation and checking.
 
+**Archive records:** Each platform record (Zenodo, Harvard Dataverse, Mendeley Data and the Internet Archive) is a snapshot as at the release it was made for, and the repository is the live version. The aim is to refresh these records with the release ZIP at each release, not for each wording change in between.²⁸,²⁹ This is an aim, not a fixed rule. A record may be updated between releases where there is good reason, such as an error, a platform requirement or a new related publication. Metadata can be edited without a new version, but a change to the files calls for one.²⁸ The Bitcoin and Arweave records identify the release ZIP by its SHA-256 hash and do not change.
+
 ## Citation of the Report and the Dataset
 
 The audit has two related but separate outputs:
@@ -278,9 +280,13 @@ Version history combined with OSINT documentation enables accountability infrast
 
 26. OpenTimestamps. (n.d.). *OpenTimestamps client* [README]. <https://github.com/opentimestamps/opentimestamps-client>
 
-**Data Citation:**
+**Data Citation and Versioning:**
 
 27. Dataverse Project. (n.d.). *Data Citation Best Practices*. <https://dataverse.org/best-practices/data-citation/>
+
+28. Zenodo. (n.d.). *Manage versions*. <https://help.zenodo.org/docs/deposit/manage-versions>
+
+29. The Turing Way Community. (n.d.). *Citable versioning*. <https://book.the-turing-way.org/communication/citable/citable-versioning>
 
 **Last updated**: 7 December 2026
 

@@ -110,7 +110,7 @@ References: see "Release Verification" under References and Standards below.
 - [ ] Update the "Permanent record" entries on `docs/index.html` and `docs/index.md`
 - [ ] Re-capture the repo in Software Heritage
 - [ ] Save a new Wayback Machine capture of the repository and update the snapshot date in `blockchain-and-archival-verification/README.md`
-- [ ] Update Harvard Dataverse and Mendeley Data with the release ZIP. Use the same hashed file, check its SHA-256 matches step 2 before uploading, and record the new versions in `blockchain-and-archival-verification/README.md`
+- [ ] Update Harvard Dataverse and Mendeley Data with the release ZIP. Use the same hashed file, check its SHA-256 matches step 2 before uploading, and record the new versions in `blockchain-and-archival-verification/README.md`. These platforms are normally updated at a release, not between releases
 - [ ] Update GitHub Release notes with blockchain verification metadata
 - [ ] Commit: `"vX.X.X: Add blockchain verification"`
 - [ ] Push blockchain verification updates
