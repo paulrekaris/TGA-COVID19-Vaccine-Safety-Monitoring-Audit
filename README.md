@@ -946,16 +946,19 @@ Rekaris, P. (2026). Documentation Gap Analysis: Implementation Audit of TGA COVI
 Rekaris, Paul, Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan (January 12, 2026). Available at SSRN: https://ssrn.com/abstract=6333058 or http://dx.doi.org/10.2139/ssrn.6333058
 
 
+**Which to cite:** cite the audit report above for the audit's findings and conclusions. Cite the dataset ([A documentation dataset for the Australian COVID-19 Vaccine Safety Monitoring Plan](PUBLICATIONS.md)) when reusing the evidence matrix and data. The two are related but separate works.
+
 **BibTeX:**
 ```bibtex
-@misc{rekaris2026tga,
+@techreport{rekaris2026tga,
   author = {Rekaris, Paul},
   orcid = {0009-0000-1338-9578},
   title = {Documentation Gap Analysis: Implementation Audit of TGA COVID-19 Vaccine Safety Monitoring Plan},
   month = {December},
   year = {2026},
   version = {1.9.7},
-  publisher = {Zenodo},
+  institution = {Independent researcher},
+  type = {Audit report},
   doi = {10.5281/zenodo.24706077},
   url = {https://doi.org/10.5281/zenodo.24706077}
 }

@@ -25,14 +25,15 @@ Comprehensive independent audit assessing implementation of the TGA's February 2
 
 **BibTeX:**
 ```bibtex
-@misc{rekaris2026tga,
+@techreport{rekaris2026tga,
   author = {Rekaris, Paul},
   orcid = {0009-0000-1338-9578},
   title = {Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan},
   month = {December},
   year = {2026},
   version = {1.9.7},
-  publisher = {Zenodo},
+  institution = {Independent researcher},
+  type = {Audit report},
   doi = {10.5281/zenodo.17731054},
   url = {https://doi.org/10.5281/zenodo.17731054}
 }
