@@ -350,6 +350,8 @@ To view historical snapshots:
 
 ## Internet Archive – Direct Upload
 
+Internet Archive dates are shown in Pacific Time, as recorded by the Archive.
+
 ### Current Version (v1.9.7) — Full Repository
 **Original Upload Date:** 2026-12-01 05:29 UTC  
 **Updated:** 2026-12-06 (file replaced with an updated copy)  
@@ -457,4 +459,4 @@ Together, the technical preservation layers ensure the audit cannot be suppresse
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 7 December 2026
+**Last updated:** 8 December 2026
