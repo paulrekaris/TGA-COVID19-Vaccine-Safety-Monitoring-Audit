@@ -6,7 +6,7 @@ This file provides replication code for all summary statistics reported in the d
 
 ## Quick Start
 
-Download the evidence matrix from [Harvard Dataverse](https://doi.org/10.7910/DVN/BDKZQJ) or [Zenodo](https://doi.org/10.5281/zenodo.20175557), then run:
+Download the evidence matrix from [GitHub](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/blob/main/analysis/output-assessment-evidence-matrix.xlsx), then run:
 
 ```python
 import pandas as pd
