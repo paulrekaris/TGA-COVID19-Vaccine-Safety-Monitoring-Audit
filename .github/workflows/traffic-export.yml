@@ -258,10 +258,16 @@ jobs:
 
         # GitHub's lists have ended at the previous UTC day in every earlier run
         _expected_last = (now - timedelta(days=1)).strftime('%Y-%m-%d')
+        _ends = {}
         for _name, _entries in (('clones', clones_data.get('clones', [])), ('views', views_data.get('views', []))):
             _last = _entries[-1].get('timestamp', '')[:10] if _entries else ''
             if _last != _expected_last:
-                report_warnings.append(f"WARNING: {_name} list ends {_last or 'empty'}, expected {_expected_last}")
+                _ends.setdefault(_last or 'empty', []).append(_name)
+        if len(_ends) == 1:
+            report_warnings.append(f"WARNING: traffic data ends {next(iter(_ends))}, expected {_expected_last}")
+        elif _ends:
+            _detail = ', '.join(f"{'/'.join(_n)} {_d}" for _d, _n in _ends.items())
+            report_warnings.append(f"WARNING: traffic data ends {_detail}, expected {_expected_last}")
 
         # Capture previous peaks BEFORE appending today's row
         prev_peak_clones = int(clones_df['daily_clones'].max()) if len(clones_df) > 0 else 0
