@@ -12,7 +12,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 - **RSS feed:** add the [releases feed](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases.atom) to a feed reader.
 - **Email alerts:** Watch this repository, choose Custom, then tick Releases.
 
-**Last updated:** 11 December 2026, 9:29 am AEDT
+**Last updated:** 11 December 2026, 9:45 am AEDT
 
 ---
 
@@ -21,7 +21,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 | Matter | Status | Latest development |
 |---|---|---|
 | OAIC review [MR25/01153](primary-sources/oaic/MR25-01153/README.md)<br>Review of the TGA's refusal of FOI 25-0166, a request for documents showing how the TGA's COVID-19 Vaccine Safety Monitoring Plan was implemented. | [![OAIC review status: pending](https://img.shields.io/static/v1?label=Status&message=Pending&color=orange)](primary-sources/oaic/MR25-01153/README.md) | 6 July 2026: the OAIC advised that the review is awaiting allocation to a review adviser for case management. |
-| Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: pending](https://img.shields.io/static/v1?label=Status&message=Pending&color=orange)](primary-sources/ombudsman/README.md) | 20 November 2026: the Ombudsman made enquiries with the OAIC and expects its response in early December 2026. |
+| Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: reconsideration requested](https://img.shields.io/static/v1?label=Status&message=Reconsideration%20requested&color=orange)](primary-sources/ombudsman/README.md) | 10 December 2026: the applicant asked the Ombudsman to reconsider its 9 December decision to finalise the complaint without investigation. |
 | FOI [27-3717](primary-sources/foi/foi-27-3717/README.md)<br>FOI request to the TGA for documents on AusVaxSafety COVID-19 vaccine safety signals. | [![FOI 27-3717 status: estimate of charges](https://img.shields.io/static/v1?label=Status&message=Estimate%20of%20charges&color=orange)](primary-sources/foi/foi-27-3717/README.md) | 7 December 2026: the TGA issued an estimate of charges of $1,416.92 and a deposit request of $354.23. The applicant is considering a response. |
 
 ---
@@ -35,6 +35,10 @@ Published on Harvard Dataverse, the audit's consolidated Excel workbook brings t
 Following discussions with Harvard Dataverse data curation staff, it was agreed that the files in the existing record would be replaced by this single workbook to address the repository's concerns about duplication across repositories. The DOI and licence (CC BY 4.0) are unchanged.
 
 Harvard Dataverse is an established scholarly research data repository, providing persistent DOI-based identification, citation, discovery and preservation infrastructure. Publication there gives the workbook a citable and independently accessible location beyond the project's own repository.
+
+### 9 December 2026: Ombudsman finalises complaint without investigation
+
+Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). The Ombudsman advised that it had finalised complaint 2025-806374 and decided that an investigation was not warranted, because the OAIC's actions were consistent with the relevant procedure and policy. On 10 December 2026, the applicant asked the Ombudsman to reconsider that decision, on the grounds that the assessment did not address the three matters the complaint raised (the OAIC's examination of the Department's searches, its progress of the review and its case management over three years), and that it contained errors and oversights. The applicant asked that the request be referred to a more senior officer for review. See the [Ombudsman folder](primary-sources/ombudsman/README.md).
 
 ### 7 December 2026: FOI 27-3717, TGA issues estimate of charges
 

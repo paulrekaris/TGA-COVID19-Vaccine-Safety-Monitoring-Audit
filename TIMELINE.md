@@ -132,6 +132,8 @@ IC review MR25/01153 (lodged June 2025) — pending. Based on the precedent of M
 | 1 September 2026 | Supporting material reconstructed and resubmitted to Commonwealth Ombudsman (2025-806374) |
 | 18 September 2026 | Commonwealth Ombudsman advised that complaint 2025-806374 had been referred for further consideration within the Office and would be allocated for further assessment |
 | 20 November 2026 | Commonwealth Ombudsman made enquiries with the OAIC about complaint 2025-806374; response expected early December 2026 |
+| 9 December 2026 | Commonwealth Ombudsman finalised complaint 2025-806374, deciding that an investigation was not warranted |
+| 10 December 2026 | Applicant asked the Ombudsman to reconsider its decision and refer the request to a more senior officer for review |
 | Mid-2027 (est.) | OAIC MR25/01153 determination anticipated |
 
 ---
