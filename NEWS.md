@@ -38,7 +38,7 @@ Harvard Dataverse is an established scholarly research data repository, providin
 
 ### 9 December 2026: Ombudsman finalises complaint without investigation
 
-Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). The Ombudsman advised that it had finalised complaint 2025-806374 and decided that an investigation was not warranted, because the OAIC's actions were consistent with the relevant procedure and policy. On 10 December 2026, the applicant asked the Ombudsman to reconsider that decision, on the grounds that the assessment did not address the three matters the complaint raised (the OAIC's examination of the Department's searches, its progress of the review and its case management over three years), and that it contained errors and oversights. The applicant asked that the request be referred to a more senior officer for review. See the [Ombudsman folder](primary-sources/ombudsman/README.md).
+Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). The Ombudsman finalised complaint 2025-806374 without investigation, on the basis that the OAIC's actions were consistent with the relevant procedure and policy. The decision assessed the Department's provision of documents, which was not the subject of the complaint, and gave a different date for the IC review application from the one in the applicant's documents. The applicant had reconstructed the supporting material after the original attachments were recorded as corrupted. On 10 December 2026 the applicant asked the Ombudsman to reconsider and to refer the request to a more senior officer. See the [Ombudsman folder](primary-sources/ombudsman/README.md).
 
 ### 7 December 2026: FOI 27-3717, TGA issues estimate of charges
 

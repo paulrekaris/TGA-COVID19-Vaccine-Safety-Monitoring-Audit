@@ -20,4 +20,17 @@ On 9 December 2026, the Ombudsman advised that it had finalised the complaint an
 
 On 10 December 2026, the applicant asked the Ombudsman to reconsider that decision. The request said the assessment did not address the three matters the complaint raised: the OAIC's examination of the Department's searches, its progress of the review, and its case management over three years. It said the assessment contained errors and oversights, and asked the Ombudsman to examine whether the OAIC tested the Department's search position before forming its June 2024 view, whether it progressed the review reasonably, and whether the later delays, the change of officer and the gaps in communication reflect sound case management. It also asked the Ombudsman to confirm what material was before the decision-maker, to say whether the assessment relied on information supplied by the OAIC, and to refer the request to a more senior officer for review. This folder will be updated when the Ombudsman responds.
 
+## The complaint
+
+The complaint asked the Ombudsman to examine three things about the OAIC's administration of IC review MR22/00538, which concerned the Department's refusal of FOI 3643 under s24A (documents cannot be found or do not exist): how the OAIC examined the Department's searches, how it progressed the review, and how it managed the case over just over three years. It did not ask the Ombudsman to review the Department's decision or the Information Commissioner's decision.
+
+## Concerns about the Ombudsman's assessment
+
+- **It addressed a different question.** The decision assessed whether the Department took reasonable action in providing the requested documents. That was the question the OAIC decided. It was not the subject of the complaint.
+- **It did not address search adequacy.** The Department's 28 July 2022 submission states that no notes or other records of its searches were kept. The decision does not mention this or the OAIC's June 2024 view that all reasonable steps had been taken.
+- **It treated delay generically.** It relied on the OAIC's apology and its backlog measures, not on the record of this review.
+- **It gave a different date** for the IC review application from the one in the applicant's documents.
+- **It suggested remedies that had lapsed.** The 28-day period to apply to the Administrative Review Tribunal ended in April 2025, and a new FOI request (25-0166) had already been made.
+- **The supporting material had to be reconstructed.** The Ombudsman recorded the original attachments as corrupted on 26 August 2026, so the applicant resubmitted the material on 27 August and 1 September 2026. The complaint was 16 months old at that point.
+
 **Last updated**: 11 December 2026
