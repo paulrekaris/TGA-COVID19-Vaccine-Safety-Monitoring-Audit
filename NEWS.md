@@ -20,9 +20,9 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 
 | Matter | Status | Latest development |
 |---|---|---|
-| OAIC review [MR25/01153](primary-sources/oaic/MR25-01153/README.md)<br>Review of the TGA's refusal of FOI 25-0166, a request for documents showing how the TGA's COVID-19 Vaccine Safety Monitoring Plan was implemented. | [![OAIC review status: pending](https://img.shields.io/static/v1?label=Status&message=Pending&color=orange)](primary-sources/oaic/MR25-01153/README.md) | 6 July 2026: the OAIC advised that the review is awaiting allocation to a review adviser for case management. |
 | Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: reconsideration requested](https://img.shields.io/static/v1?label=Status&message=Reconsideration%20requested&color=orange)](primary-sources/ombudsman/README.md) | 10 December 2026: the applicant asked the Ombudsman to reconsider its 9 December decision to finalise the complaint without investigation. |
 | FOI [27-3717](primary-sources/foi/foi-27-3717/README.md)<br>FOI request to the TGA for documents on AusVaxSafety COVID-19 vaccine safety signals. | [![FOI 27-3717 status: estimate of charges](https://img.shields.io/static/v1?label=Status&message=Estimate%20of%20charges&color=orange)](primary-sources/foi/foi-27-3717/README.md) | 7 December 2026: the TGA issued an estimate of charges of $1,416.92 and a deposit request of $354.23. The applicant is considering a response. |
+| OAIC review [MR25/01153](primary-sources/oaic/MR25-01153/README.md)<br>Review of the TGA's refusal of FOI 25-0166, a request for documents showing how the TGA's COVID-19 Vaccine Safety Monitoring Plan was implemented. | [![OAIC review status: pending](https://img.shields.io/static/v1?label=Status&message=Pending&color=orange)](primary-sources/oaic/MR25-01153/README.md) | 6 July 2026: the OAIC advised that the review is awaiting allocation to a review adviser for case management. |
 
 ---
 

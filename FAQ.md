@@ -595,7 +595,7 @@ This pattern indicates not poor record-keeping, but an absence of the systematic
 **Commonwealth Ombudsman:**
 
 - Complaint submitted in April 2025 (Ref: 2025‑806374) regarding the OAIC’s administrative handling of IC review MR22/00538 (FOI 3643)
-- On 18 September 2026 the Ombudsman advised that the complaint had been referred for further consideration
+- On 9 December 2026 the Ombudsman finalised the complaint without investigation, and on 10 December 2026 the applicant asked it to reconsider
 
 **Australian National Audit Office:**
 
