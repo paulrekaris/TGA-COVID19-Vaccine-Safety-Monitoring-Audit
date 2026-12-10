@@ -157,8 +157,8 @@ Zenodo is a general-purpose open research repository operated by CERN and develo
 ## Harvard Dataverse – Harvard University Research Data Repository
 
 **DOI:** 10.7910/DVN/BDKZQJ  
-**Published:** 12 May 2026  
-**Title:** TGA COVID-19 Vaccine Safety Monitoring Plan: Implementation and Governance Evidence Dataset (2021–2026)  
+**Published:** 11 May 2026  
+**Title:** TGA COVID-19 Vaccine Safety Monitoring Plan: Implementation and Governance Evidence Register and Coded Findings (2021–2026)  
 **Author:** Paul Rekaris  
 **Licence:** CC BY 4.0  
 **Status:** PUBLISHED — Publicly Accessible  
@@ -173,7 +173,7 @@ Harvard Dataverse is a major scholarly research data repository operated by Harv
 
 **Direct Link:** https://doi.org/10.7910/DVN/BDKZQJ
 
-**How to cite:** Give the version shown on the record and the DOI, following the [Dataverse data citation standard](https://dataverse.org/best-practices/data-citation/). The files on this record are updated between releases, and the version lets a reader confirm they hold the version cited.
+**How to cite:** Give the version shown on the record and the DOI, following the [Dataverse data citation standard](https://dataverse.org/best-practices/data-citation/). The record holds one workbook, held on Harvard Dataverse only, and the version lets a reader confirm they hold the version cited.
 
 ----
 
