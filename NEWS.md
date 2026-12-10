@@ -12,7 +12,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 - **RSS feed:** add the [releases feed](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases.atom) to a feed reader.
 - **Email alerts:** Watch this repository, choose Custom, then tick Releases.
 
-**Last updated:** 7 December 2026, 3:21 pm AEDT
+**Last updated:** 11 December 2026, 9:30 am AEDT
 
 ---
 
@@ -27,6 +27,14 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 ---
 
 ## Updates
+
+### 10 December 2026: Harvard Dataverse publishes audit workbook making every status, rating and gap checkable
+
+Published on Harvard Dataverse, the audit's consolidated Excel workbook brings together its evidence register and coded findings. Version 12 of the record ([doi.org/10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ)) contains the 19 Plan outputs, 38 commitments, 38 documentary gaps and 66 source documents, with formulas that reproduce the headline figures: 3 outputs fully documented, 13 partially documented and 3 not documented, with a mean rating of 3.26. Select an output in the Explorer sheet to see its commitments, gaps and documents on one screen. Replication code in Python and R produces the same figures. The classifications are the audit's own and can be challenged with contradictory documentary evidence.
+
+Following discussions with Harvard Dataverse data curation staff, it was agreed that the files in the existing record would be replaced by this single workbook to address the repository's concerns about duplication across repositories. The DOI and licence (CC BY 4.0) are unchanged.
+
+Harvard Dataverse is an established scholarly research data repository, providing persistent DOI-based identification, citation, discovery and preservation infrastructure. Publication there gives the workbook a citable and independently accessible location beyond the project's own repository.
 
 ### 7 December 2026: FOI 27-3717, TGA issues estimate of charges
 
