@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 7 December 2026
+**Last updated:** 12 December 2026
 
 
 ---
@@ -47,6 +47,7 @@
 - Main audit report: added the TGA's Senate statement that there is ample information in the public domain showing compliance to Finding 2, with the audit's finding that it could not be verified, and added the Documentary verifiability paper and the Trial Site News article to the publications and public interest reporting lists.
 - Black-box governance page: changed the Hayek section to use his argument on dispersed knowledge only, not his views on state intervention, added Polanyi, Nonaka and Lam on tacit knowledge, refined the attribution of the definition to Hood and Power, scoped the Arrow and O'Neill citations, and linked the page to the Documentary verifiability paper.
 - Overview page (docs/index.html and docs/index.md): added the TGA's Senate statement that there is ample information in the public domain showing compliance, with the audit's finding that it could not be verified.
+- Overview page (docs/index.html and docs/index.md): changed the labels and order of the publication and repository links to describe each record, informed by DataCite guidance on citing research outputs, and aligned the SocArXiv link with its DOI.
 - Main audit report: spelled out abbreviations at first use, added glossary entries for organisations and terms used in the report, and added the NCIRS source for AEFI-CAN.
 - Main audit report PDF: refined reference links, headings and document properties, and added an abbreviations list.
 - README and timeline: aligned the signal-figure wording with the FAQ and ISO checklist.

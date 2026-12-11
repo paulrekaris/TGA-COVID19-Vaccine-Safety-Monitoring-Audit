@@ -89,25 +89,25 @@ Further questions on scope, methodology, limitations and how to verify or challe
 
 ## Permanent record
 
-Audit report (SSRN) [10.2139/ssrn.6333058](https://doi.org/10.2139/ssrn.6333058)
+Main audit report (SSRN) [10.2139/ssrn.6333058](https://doi.org/10.2139/ssrn.6333058)
 
-Dataset and methodology paper (SSRN) [10.2139/ssrn.6610438](https://doi.org/10.2139/ssrn.6610438)
+Main audit report preprint (SocArXiv) [10.31235/osf.io/sb4gz](https://doi.org/10.31235/osf.io/sb4gz)
 
 Documentary verifiability paper (SSRN) [10.2139/ssrn.7762439](https://doi.org/10.2139/ssrn.7762439)
 
-Preprint (SocArXiv) [10.31235/osf.io/sb4gz](https://osf.io/preprints/socarxiv/sb4gz)
-
 Archive (Zenodo) [10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054)
 
-Dataset (Harvard Dataverse) [10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ)
+Dataset and methodology description (SSRN) [10.2139/ssrn.6610438](https://doi.org/10.2139/ssrn.6610438)
 
-Dataset (Mendeley Data) [10.17632/y5wmt6f8j9](https://doi.org/10.17632/y5wmt6f8j9)
+Dataset and reproducibility steps (Mendeley Data) [10.17632/y5wmt6f8j9](https://doi.org/10.17632/y5wmt6f8j9)
+
+Evidence register and coded findings (Harvard Dataverse) [10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ)
 
 National edeposit (NLA) [NED476889S65171](https://nla.gov.au/nla.obj-4238332288)
 
 Australian Web Archive (NLA) [GitHub repository archive](https://webarchive.nla.gov.au/tep/221557)
 
-Permanent archive (Arweave) retrieve via [turbo](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) or [arweave.net](https://arweave.net/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) · [verify on-chain](https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc)
+Permanent storage (Arweave) retrieve via [turbo](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) or [arweave.net](https://arweave.net/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) · [verify on-chain](https://viewblock.io/arweave/tx/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc)
 
 Bitcoin timestamp point-in-time proof of the audit's existence and integrity · [Block 978564](https://mempool.space/block/978564) · 3 December 2026
 
