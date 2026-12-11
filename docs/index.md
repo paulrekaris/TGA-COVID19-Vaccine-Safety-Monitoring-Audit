@@ -97,7 +97,7 @@ Documentary verifiability paper (SSRN) [10.2139/ssrn.7762439](https://doi.org/10
 
 Archive (Zenodo) [10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054)
 
-Dataset and methodology description (SSRN) [10.2139/ssrn.6610438](https://doi.org/10.2139/ssrn.6610438)
+Dataset and methodology paper (SSRN) [10.2139/ssrn.6610438](https://doi.org/10.2139/ssrn.6610438)
 
 Dataset and reproducibility steps (Mendeley Data) [10.17632/y5wmt6f8j9](https://doi.org/10.17632/y5wmt6f8j9)
 
