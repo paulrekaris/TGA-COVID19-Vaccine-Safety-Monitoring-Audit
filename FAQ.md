@@ -216,7 +216,7 @@ This audit assesses whether Australia’s Therapeutic Goods Administration (TGA)
 
 ### Q2: What did I find?
 
-Only 16% of the 19 audited outputs are fully documented after four years. The Australian Information Commissioner found that the implementation report requested under FOI 3643 cannot be found or does not exist. The TGA told a Senate committee that the Plan’s themes “essentially describe our day-to-day processes”. The audit concludes that monitoring was not systematically tracked against Plan objectives.
+Only 16% of the 19 audited outputs are fully documented, after investigation since February 2022. The Australian Information Commissioner found that the implementation report requested under FOI 3643 cannot be found or does not exist. The TGA told a Senate committee that the Plan’s themes “essentially describe our day-to-day processes”. The audit concludes that monitoring was not systematically tracked against Plan objectives.
 
 ### Q3: Why does this matter?
 
@@ -540,7 +540,7 @@ Of the 19 audited outputs assessed:
 
 **Not documented (16%):** 3 outputs
 
-- No evidence located after four years
+- No evidence located since February 2022
 - Include clinical-study processes and both governance outputs
 - Systematic verification impossible
 

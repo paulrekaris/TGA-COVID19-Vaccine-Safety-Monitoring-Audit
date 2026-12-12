@@ -205,7 +205,7 @@ The audit finds a systematic failure to demonstrate implementation of the enhanc
 
 Only 3 of 19 audited outputs (16%) are fully documented. The remaining 16 outputs (84%) are partially implemented or not documented.
 
-Across four years of investigation, the audit did not identify documentary evidence demonstrating systematic implementation of the enhanced monitoring framework against the Plan's specified commitments.
+In the investigation since February 2022, the audit did not identify documentary evidence demonstrating systematic implementation of the enhanced monitoring framework against the Plan's specified commitments.
 
 Extensive evidence demonstrates that pharmacovigilance and vaccine safety monitoring activity occurred. The documentary gap concerns whether that activity can be linked to, and demonstrates implementation of, the specific enhanced-monitoring commitments contained in the Plan.
 
