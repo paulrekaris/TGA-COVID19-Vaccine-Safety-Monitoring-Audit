@@ -46,6 +46,8 @@ Best efforts are made to document substantive changes. The Version History log i
 
 **Live and fixed versions:** The live repository and website may include changes made since the latest release. Following Keep a Changelog principles¹¹, significant unreleased changes are recorded at the top of the Version History until the next release. Each tagged GitHub release¹² and its Zenodo version DOI¹⁸ is the fixed version for citation and checking.
 
+**Review and improvement:** The Version History records every change. Changes that affect ratings or how evidence is described are also reviewed against the audit criteria, and the decision is recorded in the [Audit Review and Improvement Log](audit-review-and-improvement-log.md). This follows the monitoring and improvement guidance in ISO 19011:2018 (5.6 and 5.7).
+
 **Archive records:** Each platform record (Zenodo, Mendeley Data and the Internet Archive) is a snapshot as at the release it was made for, and the repository is the live version. The aim is to refresh these records with the release ZIP at each release, not for each wording change in between.²⁸,²⁹ This is an aim, not a fixed rule. A record may be updated between releases where there is good reason, such as an error, a platform requirement or a new related publication. Metadata can be edited without a new version, but a change to the files calls for one.²⁸ The Harvard Dataverse record is the exception: it holds a single workbook, held on Harvard Dataverse only, and is not refreshed with the release ZIP. The Bitcoin and Arweave records identify the release ZIP by its SHA-256 hash and do not change.
 
 ## Citation of the Report and the Dataset
