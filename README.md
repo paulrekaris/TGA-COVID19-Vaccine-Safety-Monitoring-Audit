@@ -66,7 +66,7 @@ This repository has been accepted for preservation by the National Library of Au
 - [The Accountability Standard](#the-accountability-standard)
   - [FOI Compliance vs Governance Requirements](#foi-compliance-vs-governance-requirements)
 - [The Evidence Base](#the-evidence-base)
-- [The Investigation: Four Years of FOI Requests](#the-investigation-four-years-of-foi-requests)
+- [The Investigation: FOI Requests Since February 2022](#the-investigation-foi-requests-since-february-2022)
   - [Timeline of Contradictions](#timeline-of-contradictions)
 - [The Critical Question](#the-critical-question)
 - [What This Audit Found](#what-this-audit-found)
@@ -196,7 +196,7 @@ Between February 2021 and 23 July 2023, more than 68.4 million COVID‑19 vaccin
 
 Provisional approval under the Therapeutic Goods Act 1989 permits time-limited registration on the basis of preliminary clinical data while further evidence is generated. TGA guidance provides for enhanced post-market surveillance of provisionally registered medicines, alongside sponsor obligations including additional pharmacovigilance and evidence-generation requirements. In the COVID-19 vaccine context, the TGA’s enhanced monitoring approach was set out in its February 2021 COVID-19 Vaccine Safety Monitoring Plan.
 
-This independent audit provides a systematic assessment of whether the Plan's 17 numbered strategies were implemented as distinct, documentable processes that can be verified through records. After four years of Freedom of Information (FOI) requests and structured evidence review, the findings reveal major documentation gaps that prevent verification of enhanced‑monitoring implementation and of delivery of the Plan's enhanced-monitoring commitments.
+This independent audit provides a systematic assessment of whether the Plan's 17 numbered strategies were implemented as distinct, documentable processes that can be verified through records. After Freedom of Information (FOI) requests and structured evidence review since February 2022, the findings reveal major documentation gaps that prevent verification of enhanced‑monitoring implementation and of delivery of the Plan's enhanced-monitoring commitments.
 
 National Cabinet endorsed the *Australian COVID-19 Vaccination Policy* in November 2020, which established enhanced monitoring commitments as a key safeguard accompanying Australia's COVID-19 vaccine rollout. The central accountability question is whether the TGA can demonstrate, through available documentation, systematic implementation of the enhanced, TGA-led safety monitoring framework. The policy is available here: [Australian COVID-19 Vaccination Policy](https://www.health.gov.au/sites/default/files/documents/2020/12/covid-19-vaccination-australian-covid-19-vaccination-policy.pdf).
 
@@ -205,7 +205,7 @@ National Cabinet endorsed the *Australian COVID-19 Vaccination Policy* in Novemb
 
 ## Key Findings
 
-> ### After four years of systematic investigation, this audit finds:
+> ### After systematic investigation since February 2022, this audit finds:
 > 
 > #### 1. No systematic implementation documentation  
 > TGA's OAIC-directed sample searches in September 2024, one term of which returned more than 531 TRIM containers, identified no implementation records for the February 2021 COVID-19 Vaccine Safety Monitoring Plan. The Commissioner then accepted, in [2025] AICmr 54, that the implementation report requested under FOI 3643 cannot be found or does not exist.
@@ -220,7 +220,7 @@ National Cabinet endorsed the *Australian COVID-19 Vaccination Policy* in Novemb
 > TGA reported 150 safety signals investigated and 57 regulatory actions taken. QON 559 listed the 57 actions, but did not provide a signal-level audit trail linking individual signals to their assessment, disposition and resulting action.
 >  
 > #### 5. AusVaxSafety integration cannot be demonstrated
-> Strategy 2.4 of the Plan explicitly committed to AusVaxSafety active surveillance integration. AusVaxSafety had completed more than 6.8 million SMS surveys by April 2025 capturing approximately 3 million adverse events and described its program as operating "as part of" the TGA-led national pharmacovigilance plan. No coordination protocols, data integration frameworks, or audit trails showing how these active surveillance findings informed TGA signal detection or regulatory decisions have been located through four years of FOI requests, OAIC-directed searches, or systematic review of published TGA material. TGA's OAIC-directed searches omitted "AusVaxSafety" as a search term entirely — a significant methodological gap given its explicit role in the Plan.
+> Strategy 2.4 of the Plan explicitly committed to AusVaxSafety active surveillance integration. AusVaxSafety had completed more than 6.8 million SMS surveys by April 2025 capturing approximately 3 million adverse events and described its program as operating "as part of" the TGA-led national pharmacovigilance plan. No coordination protocols, data integration frameworks, or audit trails showing how these active surveillance findings informed TGA signal detection or regulatory decisions have been located through FOI requests since February 2022, OAIC-directed searches, or systematic review of published TGA material. TGA's OAIC-directed searches omitted "AusVaxSafety" as a search term entirely — a significant methodological gap given its explicit role in the Plan.
 >
 > #### 6. Provisional approval verification gap  
 > No documentation demonstrates that the Safety Monitoring Plan's enhanced monitoring commitments were verified before provisionally approved COVID-19 vaccines transitioned to full registration, leaving the evidentiary basis for those transitions impossible to independently verify.
@@ -269,7 +269,7 @@ The documentation gap is established as a matter of official record, confirmed t
 
 Detailed methodology, evidence hierarchies, and output-by-output assessments are in the [Main Audit Report](analysis/documentation-gap-analysis-audit-report.pdf) and [Evidence Matrix](analysis/output-assessment-evidence-matrix.xlsx).
 
-## The Investigation: Four Years of FOI Requests
+## The Investigation: FOI Requests Since February 2022
 
 This audit emerged from a four‑year FOI‑based investigation into TGA’s implementation of its published safety‑monitoring commitments. The investigation revealed a troubling pattern of changing institutional positions.
 
@@ -308,7 +308,7 @@ All key documentation and evidence is provided in the [primary sources](primary-
 
 ## The Critical Question
 
-If TGA's own searches estimated 2,218+ pages of potentially relevant material across the Plan's objectives, why can it not produce documentation demonstrating the Plan was implemented, after four years of requests?
+If TGA's own searches estimated 2,218+ pages of potentially relevant material across the Plan's objectives, why can it not produce documentation demonstrating the Plan was implemented, despite requests since February 2022?
 
 Each plausible explanation points to a serious failure in implementation, documentation, or both:
 
@@ -486,7 +486,7 @@ The motion is significant to this audit because it independently identified the 
 
 Senate testimony said the Plan's themes “essentially describe our day-to-day processes”, and that there is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”. This raises a material question as to how the enhanced features of the Plan were distinguished from routine pharmacovigilance and independently verified. The characterisation is significant because the Plan established an enhanced monitoring framework for COVID-19 vaccines during the provisional approval pathway.
 
-Four years of inquiries produced a consistent pattern: assertions of enhancement without documentation of what made the monitoring operationally distinct.
+Inquiries since February 2022 produced a consistent pattern: assertions of enhancement without documentation of what made the monitoring operationally distinct.
 
 [Full Senate testimony analysis](primary-sources/senate-community-affairs-legislation-committee/README.md)
 
@@ -661,7 +661,7 @@ For the full chronology of FOI requests, OAIC proceedings, Senate engagement, an
 
 Australia administered 68.4 million COVID‑19 vaccine doses under provisional approval – the country’s largest deployment of provisionally approved medicines. Provisional approval was justified on the basis that **enhanced, documented post‑market monitoring** would compensate for limited pre‑market data.
 
-After four years of systematic FOI requests and documentary review, TGA has not demonstrated that:
+After systematic FOI requests since February 2022 and documentary review, TGA has not demonstrated that:
 
 - It systematically implemented the enhanced monitoring framework described in the February 2021 Plan.  
 - Enhanced monitoring was distinct from routine “day‑to‑day processes”, as committed under the provisional approval arrangements for COVID-19 vaccines.  
@@ -827,7 +827,7 @@ The probability that comprehensive implementation documentation exists but could
 
 1. TGA's OAIC‑directed searches surfaced 2,218+ pages of potentially relevant material yet identified none as Plan implementation documentation (MR22/00538, September 2024).
 2. Senate testimony, describing monitoring as "day‑to‑day processes", indicated that Plan implementation was not systematically tracked.
-3. Multiple FOI requests over four years (FOI 3643, FOI 25‑0166) targeted the same implementation evidence.  
+3. Multiple FOI requests since February 2022 (FOI 3643, FOI 25‑0166) targeted the same implementation evidence.  
 4. Systematic review of publicly available TGA databases, websites, annual reports and AusPARs found no Plan‑level implementation or verification trail.
 
 ## Falsifiability
@@ -872,7 +872,7 @@ The comprehensive audit report includes:
 
 - [Compensation Analysis](analysis/compensation-analysis.md) – Analysis of TGA's FOI refusals for signal investigation documentation and implications for Vaccine Claims Scheme causation assessments.
 
-- [FOI Systematic Review](analysis/foi-systematic-review.md) – Systematic review of FOI request patterns, TGA response inconsistencies, and documentary evidence gaps across four years.
+- [FOI Systematic Review](analysis/foi-systematic-review.md) – Systematic review of FOI request patterns, TGA response inconsistencies, and documentary evidence gaps across requests made since February 2022.
 
 - [ISO 19011 Management Systems Audit](analysis/ISO-19011-conformity-assessment-checklist.md) – 
   Independent conformity assessment using ISO 19011:2018 guidelines. Documents 7 major non-conformities and overall NON-CONFORMING rating. Includes [View detailed output-by-output assessment](analysis/ISO-19011-conformity-assessment-checklist.md#output-by-output-assessment) with 16% conformity rate across 19 Plan outputs, Objective 2 (Signal Detection) at 0% fully implemented and Governance at 0% documented. Complete evidence matrix with methodology and rating criteria available in [Excel format](analysis/output-assessment-evidence-matrix.xlsx).
