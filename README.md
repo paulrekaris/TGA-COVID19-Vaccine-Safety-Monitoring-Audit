@@ -28,6 +28,8 @@
 
 - [Open Review Architecture](audit-governance/open-review-architecture.md) — How this audit achieves accountability through public, forkable, permanently archived methodology in place of traditional closed peer review.
 
+- [Audit Review and Improvement Log](audit-governance/audit-review-and-improvement-log.md) — Review decisions made after publication that affected ratings, with the evidence behind each and what stayed unchanged.
+
 - [Audit Summary Presentation](analysis/tga-safety-plan-audit.pdf) – Slide-style overview of key findings and documentation gaps.
 
 - [Main Audit Report](analysis/documentation-gap-analysis-audit-report.pdf) – Primary, self-contained report with fully cited references, primary source 
@@ -893,6 +895,8 @@ The comprehensive audit report includes:
 
 - [Open Review Architecture](audit-governance/open-review-architecture.md) – Documents how the audit's public, forkable GitHub architecture functions as a continuous open review mechanism in place of traditional closed peer review.
 
+- [Audit Review and Improvement Log](audit-governance/audit-review-and-improvement-log.md) – Records the review decisions made after publication that affected ratings, including the 1.9.6 revision, with the evidence behind each and what did not change.
+
 - [Media Coverage](media-coverage/) – Articles on the audit, including investigative journalism co‑authored by Paul Rekaris and Dr Julie Sladden on Maryanne Demasi's Substack, and an article by Paul Rekaris on Trial Site News:  
   - "TGA's vaccine safety black hole: A concerned citizen's four‑year quest for answers"  
     <https://blog.maryannedemasi.com/p/tgas-vaccine-safety-black-hole-a>  
@@ -1069,7 +1073,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 7 December 2026  
+**Last Updated:** 12 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 December 2026). 
 

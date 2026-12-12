@@ -81,7 +81,7 @@
 - Search methodology comparison: changed the two citations of the audit report to its current title and to Appendix B, Section B.6.
 - Archives: updated the Bitcoin timestamp and Arweave records on the overview pages, README and FAQ to the verified 1.9.7 records.
 - Refined the release verification steps (proof upgrade, download hash check and backups), added macOS instructions, and added notes distinguishing live files from fixed releases, with supporting references.
-- Audit governance: added an audit review and improvement log recording the 1.9.6 ratings revision, linked it from the governance README, version control policy and FAQ Q35, and changed the FAQ and governance last-updated dates.
+- Audit governance: added an audit review and improvement log recording the 1.9.6 ratings revision, linked it from the main README, governance README, version control policy and FAQ Q35, and changed the README, FAQ and governance last-updated dates.
 
 # Version 1.9.7 (1 December 2026)
 
