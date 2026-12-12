@@ -16,6 +16,7 @@ These governance documents record the standards, methodologies and governance pr
 - [Open Review Architecture](open-review-architecture.md) - Documents how the audit's public, forkable GitHub architecture functions as a continuous open review mechanism, with comparison to traditional peer review and standards alignment to ISO 19011:2018, ISO 15489-1:2016, and ANAO Performance Audit Practice
 - [Version Control Policy](version-control-policy.md) - Version control principles following ISO 19011:2018 (audit standards), ISO 15489-1:2016 (records management), OSINT methodology, and research integrity standards
 - [Version History](version-history.md) - Complete changelog documenting all versions, evidence additions, methodology refinements, and corrections with rationale
+- [Audit Review and Improvement Log](audit-review-and-improvement-log.md) - Review decisions made after publication that affected ratings, with the evidence behind each and what stayed unchanged
 - [Permanent Archive Records](/blockchain-and-archival-verification) - Documentation of permanent archiving through National Library of Australia (Legal deposit + Australian Web Archive), Zenodo DOI, Harvard Dataverse DOI, Mendeley Data DOI, SSRN DOI, SocArXiv DOI, Bitcoin blockchain timestamping, Arweave permanent storage, and Internet Archive web snapshots
 - [Release Workflow](release-checklist.md) - Four-phase release process (content finalisation → release and academic archival → blockchain verification → post-release quality assurance and verification) ensuring cryptographic verification of published DOI-stable versions. Includes practical checklist for workflow execution.
 
@@ -36,4 +37,4 @@ These documents demonstrate the audit's commitment to:
 - [FAQ](../FAQ.md) - Frequently asked questions
 - [Main Audit Report](../analysis/documentation-gap-analysis-audit-report.pdf) - Complete audit with findings and evidence
 
-**Last updated**: 11 September 2026
+**Last updated**: 12 December 2026

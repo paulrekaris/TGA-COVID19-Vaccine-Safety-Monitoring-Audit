@@ -100,7 +100,7 @@ This audit employs comprehensive version control combining records management st
 - **Permanent archiving**: Zenodo DOI, Mendeley Data DOI, Harvard Dataverse DOI, SSRN and SocArXiv preprint deposits, blockchain timestamping (Bitcoin, Arweave), National Library of Australia and Internet Archive web snapshots ensure version history survives potential GitHub removal or institutional pressure.¹⁷
 - **Version-agnostic filenames**: Documents use stable filenames with version control through Git tags—enabling persistent citation in OAIC submissions, Ombudsman complaints, and Senate references.
   
-**See:** [Complete Version History](version-history.md)
+**See:** [Complete Version History](version-history.md) and [Audit Review and Improvement Log](audit-review-and-improvement-log.md)
 
 ## Release Workflow
 
@@ -288,6 +288,6 @@ Version history combined with OSINT documentation enables accountability infrast
 
 29. The Turing Way Community. (n.d.). *Citable versioning*. <https://book.the-turing-way.org/communication/citable/citable-versioning>
 
-**Last updated**: 7 December 2026
+**Last updated**: 12 December 2026
 
 [↑ Back to top](#table-of-contents)

@@ -721,7 +721,7 @@ This audit embodies the transparency it demands.
 
 Yes, absolutely. I’ve published this investigation openly specifically to invite scrutiny and correction. GitHub issues are open for feedback and correction.
 
-If errors are identified in my analysis, I will correct them and document the corrections in the repository. If TGA or others can provide evidence that implementation records exist, or that my interpretation of the documentary record is flawed, I welcome that information and will subsequently amend my findings.
+If errors are identified in my analysis, I will correct them and document the corrections in the repository. When new evidence arrived in October 2026, three ratings were revised, and the change is recorded in the [audit review and improvement log](audit-governance/audit-review-and-improvement-log.md). If TGA or others can provide evidence that implementation records exist, or that my interpretation of the documentary record is flawed, I welcome that information and will subsequently amend my findings.
 
 The research is archived permanently [DOI: 10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054), but the [GitHub repository](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit) remains open for updates and corrections based on new evidence or valid criticism. See [Q32](#q32-how-can-people-access-the-evidence).
 
@@ -778,7 +778,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 7 December 2026   
+**Last Updated:** 12 December 2026   
 **Licence:** CC BY 4.0
 
 
