@@ -1064,7 +1064,7 @@ For enquiries regarding peer review, methodology, evidence corrections, collabor
 
 ## Acknowledgements
 
-This work builds on four years of systematic FOI requests, Information Commissioner reviews and engagement with parliamentary oversight processes. Thanks are due to those who provided guidance on FOI procedures, regulatory frameworks and academic standards for transparency research.
+This work builds on systematic FOI requests, Information Commissioner reviews and engagement with parliamentary oversight processes since February 2022. Thanks are due to those who provided guidance on FOI procedures, regulatory frameworks and academic standards for transparency research.
 
 Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaboration on investigative reporting that brought these issues to wider public attention.
 
