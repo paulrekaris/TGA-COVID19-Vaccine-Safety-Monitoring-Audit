@@ -73,6 +73,7 @@
 
 - Changed the Release Notes and Commits links in the 1.9.7 entry to point to its own tag.
 - Changed the main audit report cover date and its README label to December 2026, and aligned the name of the SSRN verifiability paper across the overview pages.
+- README, FAQ, ISO checklist, QoN gap analysis and metadata page: changed "four years" to "since February 2022" where it describes the FOI timeline, and updated the README investigation heading and its contents link to match.
 - README: changed the Zenodo citation to the version DOI for 1.9.7 and kept the all-versions DOI alongside it.
 - Release checklist: added a note, with ArDrive references, that recently uploaded Arweave files may take some days to become downloadable.
 - Zenodo record for 1.9.7: changed the title to "Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan" and the resource type from software to report.
