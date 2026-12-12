@@ -8,7 +8,7 @@ This log records changes made to the audit after publication, and why. The revie
 
 ## Version 1.9.6, 16 October 2026
 
-In July 2024 the TGA released documents under FOI request 5082. They include two plans from 2021 for reviewing vaccine safety data over time, dated 19 July and 24 August. No results were located in the released material.
+In July 2024 the TGA released documents under FOI request 5082. They include two 2021 documents on methods for reviewing vaccine safety data over time: a sequential monitoring plan dated 19 July and a comparison dated 24 August. No results were located in the released material.
 
 A Not Documented rating means no relevant evidence was located. These documents are relevant because they record planned review activities, so three outputs no longer fitted that rating. Their release by the TGA establishes where they came from (ISO 19011:2018, 6.4.7). They do not show that the reviews were carried out, which is why the outputs moved to Partially Implemented and not to Fully Implemented.
 
