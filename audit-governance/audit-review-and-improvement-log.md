@@ -8,15 +8,15 @@ This log records changes made to the audit after publication, and why. The revie
 
 ## Version 1.9.6, 16 October 2026
 
-In July 2024 the TGA released documents under FOI request 5082. They include two 2021 documents on methods for reviewing vaccine safety data over time: a sequential monitoring plan dated 19 July and a comparison dated 24 August. No results were located in the released material.
+In July 2024 the TGA released documents under FOI request 5082. They contain draft and working documents on how vaccine safety signals are investigated, reviewed and scanned for.
 
-A Not Documented rating means no relevant evidence was located. These documents are relevant because they record planned review activities, so three outputs no longer fitted that rating. Their release by the TGA establishes where they came from (ISO 19011:2018, 6.4.7). They do not show that the reviews were carried out, which is why the outputs moved to Partially Implemented and not to Fully Implemented.
+A Not Documented rating means no relevant evidence was located. These documents are relevant, so three outputs no longer fitted that rating. Their release by the TGA establishes where they came from (ISO 19011:2018, 6.4.7). They do not show finished COVID-specific protocols or routine review outputs, which is why the outputs moved to Partially Implemented and not to Fully Implemented.
 
-| Output | Before | After | Severity before | Severity after |
-| --- | --- | --- | --- | --- |
-| 2.2 | Not Documented | Partially Implemented | 5 | 4 |
-| 2.3 | Not Documented | Partially Implemented | 5 | 4 |
-| 2.6 | Not Documented | Partially Implemented | 5 | 3 |
+| Output | Before | After | Severity before | Severity after | Evidence in FOI 5082 |
+| --- | --- | --- | --- | --- | --- |
+| 2.2 | Not Documented | Partially Implemented | 5 | 4 | Working draft COVID-19 framework; general vaccine work instruction with a COVID-19 referral branch |
+| 2.3 | Not Documented | Partially Implemented | 5 | 4 | 2021 MaxSPRT plan; weekly cumulative review; August 2021 DPAR and chi-squared comparison |
+| 2.6 | Not Documented | Partially Implemented | 5 | 3 | Working draft listing scanning sources |
 
 Outputs 2.5, GOV.1 and GOV.2 stay Not Documented.
 
