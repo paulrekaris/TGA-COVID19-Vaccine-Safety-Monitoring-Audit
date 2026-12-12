@@ -133,7 +133,7 @@ This repository has been accepted for preservation by the National Library of Au
 
 ## Purpose
 
-This repository documents an independent audit of the TGA's COVID-19 Vaccine Safety Monitoring Plan (February 2021), assessing evidence for 19 specified enhanced-pharmacovigilance outputs — 17 enhanced-pharmacovigilance strategies plus two governance outputs — over four years (2021-2026). 
+This repository documents an independent audit of the TGA's COVID-19 Vaccine Safety Monitoring Plan (February 2021), assessing evidence for 19 specified enhanced-pharmacovigilance outputs — 17 enhanced-pharmacovigilance strategies plus two governance outputs — from 2021 to 2026. 
 
 During Australia's largest medical intervention in history, 68.4 million COVID-19 vaccine doses were administered under provisional approval. This analysis addresses a single question: whether the implementation of the COVID-19 Vaccine Safety Monitoring Plan can now be independently verified through records, as required for an enhanced monitoring framework relied upon for provisional approval.
 

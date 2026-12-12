@@ -270,7 +270,7 @@ TGA's characterisation of the Plan elements as describing "internationally agree
 No governance documentation produced across any of the five strategy answers. No output tracking, no performance measurement, no Plan-referenced reporting framework.
 
 **Overall audit rating: NON-CONFORMING confirmed**
-TGA's formal written answer to the most direct question put to it about Plan compliance does not produce documentary evidence of systematic Plan implementation mapped to the Plan's stated outputs. The documentation gap identified across four years of investigation is confirmed in TGA's own parliamentary record.
+TGA's formal written answer to the most direct question put to it about Plan compliance does not produce documentary evidence of systematic Plan implementation mapped to the Plan's stated outputs. The documentation gap identified in the investigation since February 2022 is confirmed in TGA's own parliamentary record.
 
 ---
 
@@ -313,7 +313,7 @@ TGA's formal written answer to the most direct question put to it about Plan com
 
 The signal-to-action traceability gap is quantifiable from TGA's own figures: 150 signals investigated and 57 regulatory actions reported—a numerical gap of 93—but no public signal-by-signal mapping establishes how the 57 actions relate to individual signals or the disposition of the remaining investigations. It is not speculative. It directly supports the surveillance data analysis finding that systematic signal investigation audit trails are absent from the public record.
 
-The QON confirms the pattern documented across four years of investigation: monitoring activities occurred, but the Plan did not function as a systematic accountability framework with verifiable outputs mapped to stated commitments.
+The QON confirms the pattern documented in the investigation since February 2022: monitoring activities occurred, but the Plan did not function as a systematic accountability framework with verifiable outputs mapped to stated commitments.
 
 The documentation gap cannot be closed by describing activities. It can only be closed by producing the documentation. TGA's QON answer does not do this.
 

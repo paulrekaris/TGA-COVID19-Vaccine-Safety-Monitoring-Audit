@@ -63,7 +63,7 @@ Independent audit of the TGA's COVID-19 Vaccine Safety Monitoring Plan implement
 1. No systematic tracking mechanism. TGA's description of monitoring as "day-to-day processes" indicates it was not systematically tracked against the Plan.
 2. Coordination protocols between surveillance systems not documented.
 3. Data-linkage capability gap identified by experts in 2020 not demonstrably addressed.
-4. Contradictory FOI positions on document existence across four years.
+4. Contradictory FOI positions on document existence since February 2022.
 5. AusVaxSafety signal pathways to regulatory action not evidenced.
 6. Public messaging ("no different") cannot be reconciled with the formal commitment to "enhanced" monitoring.
 7. Expert warnings (2020) not demonstrably addressed.
@@ -216,7 +216,7 @@ These constraints are stated openly.
 
 **Scope.** Documentation focus only; assesses documented evidence of implementation, not internal tacit knowledge or undocumented practice; primarily Commonwealth-level, with limited visibility of state and territory implementation.
 
-**Auditee interaction could not be obtained.** ISO 19011:2018, 6.4.8, contemplates that nonconformities are reviewed with the auditee to obtain acknowledgement that the evidence is accurate, and 6.4.3 and 6.4.10 contemplate opening and closing meetings. As a citizen audit, none of these interactive steps was available. The nearest functional substitute is used in their place: the TGA has, on the record and repeatedly, been asked whether Plan-implementation evidence exists, through four years of FOI requests, OAIC-directed searches, Senate questioning, and Senate QON 559, and has answered. Those formal answers are treated as the auditee's response to the matters raised, with the limitation that formal 6.4.8 acknowledgement of these specific findings was not obtained.
+**Auditee interaction could not be obtained.** ISO 19011:2018, 6.4.8, contemplates that nonconformities are reviewed with the auditee to obtain acknowledgement that the evidence is accurate, and 6.4.3 and 6.4.10 contemplate opening and closing meetings. As a citizen audit, none of these interactive steps was available. The nearest functional substitute is used in their place: the TGA has, on the record and repeatedly, been asked whether Plan-implementation evidence exists, through FOI requests since February 2022, OAIC-directed searches, Senate questioning, and Senate QON 559, and has answered. Those formal answers are treated as the auditee's response to the matters raised, with the limitation that formal 6.4.8 acknowledgement of these specific findings was not obtained.
 
 **Assurance level.** This audit provides reasonable assurance, not absolute certainty, consistent with ISO 19011, ANAO performance-audit methodology, and open-source practice. Per ISO 19011:2018, 6.4.9.1 b), conclusions are reached taking into account the uncertainty inherent in the audit process; per 6.4.10 a) and 6.5.1 k), audit evidence is based on a sample of available information, with a residual risk that the sample is not fully representative.
 
@@ -267,7 +267,7 @@ This section records the ISO 19011 programme-management steps and their status.
 
 **Extent and scope.** Subject: implementation of the Plan (February 2021). Outputs: the 17 strategies plus two governance outputs, 19 in total. Evidence base: FOI responses (OAIC submission: the Department's estimate of 2,218+ relevant pages; one term returned 531+ containers), TGA publications, Senate evidence, relevant academic literature. Time period: February 2021 to January 2026. Geographic scope: national, focused on Commonwealth TGA responsibilities and inter-jurisdictional coordination. The two governance outputs reflect standard public-administration obligations applying to the Department of Health and Aged Care (PGPA Act 2013 s 37 (records), s 38 (measure and assess performance), s 39 (annual performance statements); PGPA Rule s 16F(2)).
 
-**Resources.** Four years of investigation; personal funding only; a single experienced researcher; FOI and OAIC review processes; a GitHub repository; Zenodo archiving. Resources were appropriate to the scope and objectives.
+**Resources.** Investigation since February 2022; personal funding only; a single experienced researcher; FOI and OAIC review processes; a GitHub repository; Zenodo archiving. Resources were appropriate to the scope and objectives.
 
 **Monitoring, review and improvement.** ISO 19011:2018, 5.6 and 5.7, expect an audit programme to be monitored, reviewed and improved. This audit is reviewed in the open. The version history records every change since publication, and the [audit review and improvement log](../audit-governance/audit-review-and-improvement-log.md) records the review decisions that affected ratings. Release 1.9.6 revised three ratings after new FOI evidence. The audit invites independent re-rating against the published codebook.
 
@@ -378,7 +378,7 @@ TGA’s formal OAIC submission (20 September 2024, MR22/00538, paragraph 15) sta
 
 **Evidence.** Feb 2022 (FOI 3643): the requested implementation report "does not exist," yet TGA states it holds "ample documentation demonstrating compliance" with the Plan's objectives, identifying no Plan-specific implementation record. 2024 (MR22/00538): OAIC-directed sample searches (one term returning 531+ containers) identified no documents in scope. June 2025 (FOI 25-0166): TGA declines on practical-refusal grounds, stating that classifying documents by Plan objective would require "subjective interpretation" because they "have not been previously identified or related to that objective."
 
-**Finding.** Major non-conformity. Materially inconsistent positions on the existence and retrievability of implementation documentation across four years.
+**Finding.** Major non-conformity. Materially inconsistent positions on the existence and retrievability of implementation documentation since February 2022.
 
 **Impact.** Undermines the ability to assess implementation from the documentary record, and indicates documentation practices inadequate for audit purposes. The audit records the documentary inconsistency as the finding; whether it reflects absent procedures or institutional defensiveness is a question for a body with internal access, and no motive is attributed.
 
@@ -428,7 +428,7 @@ TGA’s formal OAIC submission (20 September 2024, MR22/00538, paragraph 15) sta
 
 **Applied to this audit.** The TGA published the Plan as the operational framework for enhanced monitoring under provisional approval. The burden rests with the TGA to demonstrate systematic implementation of the specified outputs, governance tracking progress, performance measurement of delivery, and documentation enabling independent verification. The burden does not rest with this audit to prove that monitoring never occurred, that officials did not work diligently, or that undocumented processes do not exist somewhere.
 
-**Evidence of systematic absence.** Across four years: the TGA's own OAIC-directed sample searches (one term returned 531+ containers) found no implementation-tracking documents; the TGA's own statements (no implementation report exists, February 2022; the Plan's five key themes "essentially describe our day-to-day processes", October 2025); independent oversight (AICmr 54 accepting that the report requested under FOI 3643 cannot be found or does not exist); keyword review of 500+ FOI disclosure log entries with no further Plan-framework references beyond FOI 4029 and FOI 5082; and multiple FOI processes (FOI 3643, 25-0166) that produced no Plan implementation report.
+**Evidence of systematic absence.** Since February 2022: the TGA's own OAIC-directed sample searches (one term returned 531+ containers) found no implementation-tracking documents; the TGA's own statements (no implementation report exists, February 2022; the Plan's five key themes "essentially describe our day-to-day processes", October 2025); independent oversight (AICmr 54 accepting that the report requested under FOI 3643 cannot be found or does not exist); keyword review of 500+ FOI disclosure log entries with no further Plan-framework references beyond FOI 4029 and FOI 5082; and multiple FOI processes (FOI 3643, 25-0166) that produced no Plan implementation report.
 
 **The accountability gap.** Not that monitoring did not occur (activity clearly happened), but that the Plan's enhanced framework cannot be verified through documentation accessible within Commonwealth accountability mechanisms.
 
