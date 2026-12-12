@@ -269,6 +269,8 @@ This section records the ISO 19011 programme-management steps and their status.
 
 **Resources.** Four years of investigation; personal funding only; a single experienced researcher; FOI and OAIC review processes; a GitHub repository; Zenodo archiving. Resources were appropriate to the scope and objectives.
 
+**Monitoring, review and improvement.** ISO 19011:2018, 5.6 and 5.7, expect an audit programme to be monitored, reviewed and improved. This audit is reviewed in the open. The version history records every change since publication, and the [audit review and improvement log](../audit-governance/audit-review-and-improvement-log.md) records the review decisions that affected ratings. Release 1.9.6 revised three ratings after new FOI evidence. The audit invites independent re-rating against the published codebook.
+
 ---
 
 ## Audit Evidence Collection and Analysis
@@ -856,7 +858,7 @@ A four-year investigation (2022 to 2026) through escalating formal processes: in
 
 This audit used ISO 19011:2018 as its method to provide a systematic, independent and documented assessment of the implementation of the TGA's COVID-19 Vaccine Safety Monitoring Plan. It is not an ISO certification audit. All evidence, methods and findings are public, for verification and critique.
 
-**Last updated:** 2 December 2026
+**Last updated:** 12 December 2026
 
 [Back to top](#table-of-contents)
 

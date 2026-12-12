@@ -82,6 +82,7 @@
 - Archives: updated the Bitcoin timestamp and Arweave records on the overview pages, README and FAQ to the verified 1.9.7 records.
 - Refined the release verification steps (proof upgrade, download hash check and backups), added macOS instructions, and added notes distinguishing live files from fixed releases, with supporting references.
 - Audit governance: added an audit review and improvement log recording the 1.9.6 ratings revision, linked it from the main README, governance README, version control policy and FAQ Q35, and changed the README, FAQ and governance last-updated dates.
+- ISO checklist: added a paragraph on monitoring, review and improvement, linked to the audit review and improvement log, and changed the last-updated date.
 
 # Version 1.9.7 (1 December 2026)
 
