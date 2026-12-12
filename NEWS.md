@@ -34,7 +34,7 @@ Published on Harvard Dataverse, the audit's consolidated Excel workbook brings t
 
 Following discussions with Harvard Dataverse curation staff, it was agreed that the files in the existing record would be replaced by this single workbook to address the repository's concerns about duplication across repositories. The DOI and licence (CC BY 4.0) are unchanged.
 
-Harvard Dataverse is an established scholarly research data repository, providing persistent DOI-based identification, citation, discovery and preservation infrastructure. Publication there gives the workbook a citable and independently accessible location beyond the project's own repository.
+Harvard Dataverse is a research data repository run by Harvard University's Institute for Quantitative Social Science and open to researchers worldwide. It provides persistent DOI-based identification, citation, discovery and preservation infrastructure. Publication there gives the workbook a citable and independently accessible location beyond the project's own repository.
 
 ### 9 December 2026: Ombudsman finalises complaint without investigation
 
