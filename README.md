@@ -1031,7 +1031,7 @@ The author has no financial interests to declare. The author was the applicant i
 
 ## Use of AI Tools
 
-Claude (Anthropic) is used for editing, document formatting and checking that changes are carried consistently through the repository's 130,000+ words. It does not replace human judgement, decision making, thinking or analysis. Since October 2026, it has also committed changes at the author's direction, each proposed and approved by the author before it was made. Claude is not an author or co-author. The research, analysis, ideas, findings, ratings and conclusions are the author's. The author reviews the content and takes full responsibility for the work.
+Claude (Anthropic) is used for editing, document formatting and checking that changes are carried consistently through the repository's 130,000+ words. It does not replace human judgement, decision making, thinking or analysis. Since October 2026, it has also committed changes at the author's direction, each proposed and approved by the author before it was made. Git records may therefore name Claude as committer or co-author. Claude is not an author of the work. The research, analysis, ideas, findings, ratings and conclusions are the author's. The author reviews the content and takes full responsibility for the work.
 
 Two GitHub Actions workflows update the NEWS.md timestamp (as `github-actions[bot]`) and export traffic statistics to a separate repository. Neither makes editorial or analytical changes.
 
