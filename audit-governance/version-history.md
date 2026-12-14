@@ -49,7 +49,7 @@
 - Overview page (docs/index.html and docs/index.md): added the TGA's Senate statement that there is ample information in the public domain showing compliance, with the audit's finding that it could not be verified.
 - Overview page (docs/index.html and docs/index.md): changed the labels and order of the publication and repository links to describe each record, informed by DataCite guidance on citing research outputs, and aligned the SocArXiv link with its DOI.
 - Main audit report: spelled out abbreviations at first use, added glossary entries for organisations and terms used in the report, and added the NCIRS source for AEFI-CAN.
-- Main audit report PDF: refined reference links, headings and document properties, and added an abbreviations list.
+- Main audit report PDF: refined reference links, headings, table layout and document properties, and added an abbreviations list.
 - README and timeline: aligned the signal-figure wording with the FAQ and ISO checklist.
 - README: refined the wording of the enhanced monitoring statement to specify enhanced monitoring.
 - OAIC folder README: added a description of the Department's September 2024 search tables, with the differences between the two tables.
