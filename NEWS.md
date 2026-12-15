@@ -12,7 +12,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 - **RSS feed:** add the [releases feed](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases.atom) to a feed reader.
 - **Email alerts:** Watch this repository, choose Custom, then tick Releases.
 
-**Last updated:** 12 December 2026, 9:35 pm AEDT
+**Last updated:** 15 December 2026, 1:28 pm AEDT
 
 ---
 
@@ -27,6 +27,10 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 ---
 
 ## Updates
+
+### 15 December 2026: Harvard Dataverse record updated to version 13 with checked source links
+
+Version 13 of the workbook ([doi.org/10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ)) makes the register easier to verify. Fourteen source links were rechecked and confirmed on 12 December 2026, and the 28 original source URLs on the Sources sheet are now live links, each opened and checked on 13 December 2026. Eight source dates were changed to match their documents. The Explorer sheet was renamed Output Lookup. Ratings, findings, the DOI and the licence (CC BY 4.0) are unchanged.
 
 ### 10 December 2026: Harvard Dataverse publishes audit workbook making every status, rating and gap checkable
 

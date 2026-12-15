@@ -62,6 +62,7 @@
 
 - Added the new SSRN preprint "Documentary verifiability of Australia's COVID-19 vaccine safety monitoring plan" (10.2139/ssrn.7762439, posted 28 November 2026) to the publications list, overview page, llms.txt, NEWS and the README permanent archive list, and aligned its description of the findings across those pages.
 - Harvard Dataverse record, version 12 (10 December 2026): the dataset title was refined from *TGA COVID-19 Vaccine Safety Monitoring Plan: Implementation and Governance Evidence Dataset (2021–2026)* to *TGA COVID-19 Vaccine Safety Monitoring Plan: Implementation and Governance Evidence Register and Coded Findings (2021–2026)* to better describe the contents of the consolidated workbook. The four previously deposited files (repository snapshot, data article, codebook and evidence matrix) were replaced by a single Excel workbook, held on Harvard Dataverse only. The dataset DOI remains unchanged: [10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ).
+- Harvard Dataverse record, version 13 (15 December 2026): rechecked 14 source links, made the original source URLs live links and checked them, changed eight source dates to match their documents and renamed the Explorer sheet Output Lookup, with no change to findings or ratings. The DOI remains unchanged.
 
 ### Declarations
 

@@ -157,7 +157,7 @@ Zenodo is a general-purpose open research repository operated by CERN and develo
 ## Harvard Dataverse – Harvard University Research Data Repository
 
 **DOI:** 10.7910/DVN/BDKZQJ  
-**Published:** 11 May 2026  
+**Published:** 11 May 2026 (version 13, 15 December 2026)  
 **Title:** TGA COVID-19 Vaccine Safety Monitoring Plan: Implementation and Governance Evidence Register and Coded Findings (2021–2026)  
 **Author:** Paul Rekaris  
 **Licence:** CC BY 4.0  
