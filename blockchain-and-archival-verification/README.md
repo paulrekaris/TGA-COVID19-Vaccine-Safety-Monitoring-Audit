@@ -39,6 +39,7 @@ This audit is protected by multiple verification and archival methods including 
 - [Internet Archive – Direct Upload](#internet-archive--direct-upload)
 - [Software Heritage Archive](#software-heritage-archive)
 - [Combined Verification](#combined-verification)
+- [Update Policy](#update-policy)
 
 
 ## Rationale for Platform Selection
@@ -457,6 +458,10 @@ https://www.nhmrc.gov.au/about-us/publications/australian-code-responsible-condu
 
 Together, the technical preservation layers ensure the audit cannot be suppressed, altered, backdated, or disappeared.
 
+## Update Policy
+
+The archival records in this folder and the [Permanent Archive Records PDF](permanent-archive-records-2026-09-15.pdf) are snapshots. The project strives to refresh them at major releases, or sooner if a record is materially inaccurate. Between refreshes, the repository and its version history are the current record. This is consistent with ISO 14721:2025 (OAIS), which treats archived content as fixed, identified versions. A blockchain timestamp covers one release only. The records document where the audit is preserved and do not guarantee future availability.
+
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 8 December 2026
+**Last updated:** 18 December 2026

@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 17 December 2026
+**Last updated:** 18 December 2026
 
 
 ---
@@ -88,6 +88,7 @@
 - Audit governance: added an audit review and improvement log recording the 1.9.6 ratings revision, linked it from the main README, governance README, version control policy and FAQ Q35, added a review and improvement paragraph to the version control policy, and changed the README, FAQ and governance last-updated dates.
 - ISO checklist: added a paragraph on monitoring, review and improvement, linked to the audit review and improvement log, and changed the last-updated date.
 - README: refined the Use of AI Tools statement to note that git records may name Claude as committer or co-author.
+- README and blockchain and archival verification records: added an update policy describing how the archival records are refreshed.
 
 # Version 1.9.7 (1 December 2026)
 
