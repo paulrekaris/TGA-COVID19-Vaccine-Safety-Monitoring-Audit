@@ -12,7 +12,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 - **RSS feed:** add the [releases feed](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases.atom) to a feed reader.
 - **Email alerts:** Watch this repository, choose Custom, then tick Releases.
 
-**Last updated:** 15 December 2026, 1:28 pm AEDT
+**Last updated:** 17 December 2026, 4:20 pm AEDT
 
 ---
 
@@ -20,13 +20,17 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 
 | Matter | Status | Latest development |
 |---|---|---|
-| Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: reconsideration requested](https://img.shields.io/static/v1?label=Status&message=Reconsideration%20requested&color=orange)](primary-sources/ombudsman/README.md) | 10 December 2026: the applicant asked the Ombudsman to reconsider its 9 December decision to finalise the complaint without investigation. |
+| Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: reconsideration declined](https://img.shields.io/static/v1?label=Status&message=Reconsideration%20declined&color=lightgrey)](primary-sources/ombudsman/README.md) | 17 December 2026: the Ombudsman reconsidered and did not change its decision, and finalised the matter. A review of the decision can be requested until 17 March 2027. The applicant is considering the options. |
 | FOI [27-3717](primary-sources/foi/foi-27-3717/README.md)<br>FOI request to the TGA for documents on AusVaxSafety COVID-19 vaccine safety signals. | [![FOI 27-3717 status: estimate of charges](https://img.shields.io/static/v1?label=Status&message=Estimate%20of%20charges&color=orange)](primary-sources/foi/foi-27-3717/README.md) | 7 December 2026: the TGA issued an estimate of charges of $1,416.92 and a deposit request of $354.23. The applicant is considering a response. |
 | OAIC review [MR25/01153](primary-sources/oaic/MR25-01153/README.md)<br>Review of the TGA's refusal of FOI 25-0166, a request for documents showing how the TGA's COVID-19 Vaccine Safety Monitoring Plan was implemented. | [![OAIC review status: pending](https://img.shields.io/static/v1?label=Status&message=Pending&color=orange)](primary-sources/oaic/MR25-01153/README.md) | 6 July 2026: the OAIC advised that the review is awaiting allocation to a review adviser for case management. |
 
 ---
 
 ## Updates
+
+### 17 December 2026: Ombudsman declines to reopen complaint after reconsideration
+
+Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). On reconsideration, requested on 10 December 2026, the Ombudsman did not change its decision and finalised complaint 2025-806374. The letter says its role was to consider whether the OAIC treated the application fairly and reasonably under the FOI Act and its policies, from 2022 to the decision of 26 March 2025, and that the OAIC's actions were consistent with them. It sets out the OAIC's timeline, including the June 2024 notice of intention to decline, the August 2024 notice to the Department to undertake further searches, and the OAIC's finding that it was reasonably open for the Department to have searched as it did. On delay, it refers to the OAIC's apology and its high volume of applications. It does not mention that the Department's 28 July 2022 submission states that no records of its searches were kept. It did not provide the material it received from the OAIC, and referred the applicant to the FOI Act. It describes the new FOI request and the renewed approach to the OAIC as appropriate steps, and refers to the Administrative Review Tribunal as the next step if the applicant remains dissatisfied with the OAIC's decision. The applicant may ask the Ombudsman's Review Manager to review the decision within three months of the letter, on the ground of an error or failure to consider important information. The applicant is considering the options. The audit's findings rest on the documentary record and are unchanged. See the [Ombudsman folder](primary-sources/ombudsman/README.md).
 
 ### 15 December 2026: Harvard Dataverse record updated to version 13 with checked source links
 

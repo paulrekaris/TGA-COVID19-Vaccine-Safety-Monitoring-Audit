@@ -110,7 +110,7 @@ This timeline documents the full chronology of FOI requests, Information Commiss
 IC review MR25/01153 (lodged June 2025) — pending. Based on the precedent of MR22/00538 (March 2022 → March 2025, approximately three years), a determination is not anticipated before mid-2027 at the earliest. This review challenges TGA's practical refusal under FOI 25-0166 of a request seeking documents demonstrating implementation of each Plan objective.
 - [OAIC MR25/01153 primary sources](primary-sources/oaic/MR25-01153/README.md)
 
-**Commonwealth Ombudsman** (complaint 2025-806374, lodged 1 April 2025) — supporting material resubmitted on 1 September 2026; further resubmission requested after documents returned through the Ombudsman complaint portal were found to be zero KB. On 20 November 2026 the Ombudsman made enquiries with the OAIC.
+**Commonwealth Ombudsman** (complaint 2025-806374, lodged 1 April 2025) — finalised on 9 December 2026. On reconsideration, the Ombudsman did not change its decision on 17 December 2026. A review of the decision can be requested until 17 March 2027.
 - [Commonwealth Ombudsman](https://www.ombudsman.gov.au) | [Ombudsman primary sources](primary-sources/ombudsman/README.md)
 
 
@@ -134,6 +134,7 @@ IC review MR25/01153 (lodged June 2025) — pending. Based on the precedent of M
 | 20 November 2026 | Commonwealth Ombudsman made enquiries with the OAIC about complaint 2025-806374; response expected early December 2026 |
 | 9 December 2026 | Commonwealth Ombudsman finalised complaint 2025-806374, deciding that an investigation was not warranted |
 | 10 December 2026 | Applicant asked the Ombudsman to reconsider its decision and refer the request to a more senior officer for review |
+| 17 December 2026 | Commonwealth Ombudsman reconsidered and did not change its decision on complaint 2025-806374; matter finalised |
 | Mid-2027 (est.) | OAIC MR25/01153 determination anticipated |
 
 ---
