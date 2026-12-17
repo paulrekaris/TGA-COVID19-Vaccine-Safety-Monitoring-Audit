@@ -115,7 +115,7 @@ TGA advised that preliminary estimates for the original request identified more 
 
 ## FOI 27-3717 – AusVaxSafety COVID-19 Vaccine Safety Signals (September 2026, in progress)
 
-Applicant lodges a request (16 September 2026) for documents from 1 February 2021 to 31 December 2023 concerning the TGA's receipt, assessment, investigation and regulatory consideration of COVID-19 vaccine safety signals derived from or informed by AusVaxSafety active surveillance. The TGA advised in its request consultation notice of 12 October 2026 that processing would be a substantial and unreasonable diversion of resources, and the applicant responded on 15 October 2026 with a narrower scope. On 7 December 2026 the TGA issued an estimate of charges of $1,416.92 and a deposit request of $354.23. The request is unresolved and no document has been released or examined.
+Applicant lodges a request (16 September 2026) for documents from 1 February 2021 to 31 December 2023 concerning the TGA's receipt, assessment, investigation and regulatory consideration of COVID-19 vaccine safety signals derived from or informed by AusVaxSafety active surveillance. The TGA advised in its request consultation notice of 12 October 2026 that processing would be a substantial and unreasonable diversion of resources, and the applicant responded on 15 October 2026 with a narrower scope. On 7 December 2026 the TGA issued an estimate of charges of $1,416.92 and a deposit request of $354.23. On 17 December 2026 the applicant notified the TGA that the charge should be reduced or not imposed in the general public interest and asked for an itemised breakdown of the estimate. The request has not been withdrawn and the deposit has not been paid. The request is unresolved and no document has been released or examined.
 
 **Folder:** [foi-27-3717/](foi-27-3717/)
 
@@ -133,5 +133,5 @@ TGA document describing the preliminary assessment of fatal adverse event report
 
 ---
 
-**Last Updated:** 7 December 2026  
+**Last Updated:** 18 December 2026  
 **Licence:** CC BY 4.0
