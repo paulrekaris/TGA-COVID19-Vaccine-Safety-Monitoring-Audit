@@ -36,4 +36,15 @@ The complaint asked the Ombudsman to examine three things about the OAIC's admin
 - **The reconsideration did not address the points raised.** The letter restates the OAIC's timeline and its finding that the Department's searches were reasonably open. It does not mention the Department's statement that no records of its searches were kept, or say what the OAIC tested before its June 2024 view. It declined the request for the OAIC material.
 - **The supporting material had to be reconstructed.** The Ombudsman recorded the original attachments as corrupted on 26 August 2026, so the applicant resubmitted the material on 27 August and 1 September 2026. The complaint was 16 months old at that point.
 
+## Reconsideration decision (17 December 2026)
+
+The Ombudsman's letter of 17 December 2026 responds to the four points in the applicant's request of 10 December 2026.
+
+- **Search adequacy.** The letter describes the OAIC's August 2024 notice to the Department under s55V of the FOI Act and the OAIC's finding that it was reasonably open for the Department to have searched as it did. It does not mention the Department's statement that no records of its searches were kept.
+- **Timeliness.** The letter refers to the OAIC's apology of 1 June 2024 and its high volume of applications.
+- **Use of the applicant's information.** The letter says the OAIC's actions were consistent with the FOI Act and its policies in considering the applicant's information and the Department's.
+- **The OAIC material.** The letter did not provide the material it received from the OAIC. It said the applicant may request it under the FOI Act.
+
+The letter states that the concerns raised did not provide information that changed the decision, that the matter is finalised, and that the applicant may ask the Review Manager to review the decision within three months. It also refers to the Administrative Review Tribunal as the next step if the applicant remains dissatisfied with the OAIC's decision.
+
 **Last updated**: 17 December 2026
