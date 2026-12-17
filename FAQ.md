@@ -472,17 +472,19 @@ In decision [2025] AICmr 54 (March 2025), the Australian Information Commissione
 
 ### Q18: What did TGA tell the Senate?
 
-In testimony to the Senate Community Affairs Legislation Committee on 9 October 2025, TGA told the Senate:
+In testimony to the Senate Community Affairs Legislation Committee on 9 October 2025, the TGA told the Senate:
 
-- The Plan's themes “essentially describe our day-to-day processes”
-- A "vast volume" of documents would be involved in producing records by Plan objective
-- They are “very happy to receive FOI requests” whilst simultaneously defending refusal to release implementation documentation
-- Producing organised documentation would be difficult because activities were not tracked by Plan objectives
-- There is “ample information in the public domain which provides evidence of compliance with the plan”, citing 148 safety signals investigated, 57 updates to product information and consumer medicine information, the adverse event notification database and documents released under FOI
+- It has “ample documentation demonstrating compliance with the principles and objectives of that COVID vaccine safety monitoring plan”.
+- There is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”.
+- There is “ample information in the public domain which provides evidence of compliance with the plan”, citing 148 safety signals investigated, 57 updates to product information and consumer medicine information, the adverse event notification database and documents released under FOI.
+- Asked whether the documents associated with the Plan could be produced: “There would be some difficulty in doing that. … the five key themes outlined in that report essentially describe our day-to-day processes. This is our standard sort of process in terms of post market surveillance and pharmacovigilance. There would be a vast volume of documents that would relate to our day-to-day work since February 2021.”
+- On FOI, Professor Lawler said: “We’re very happy to receive any requests for freedom of information.”
 
 The audit concludes that monitoring was not systematically tracked against Plan objectives, indicated by the TGA’s evidence that there is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”.
 
 **What did the audit find on the “ample public information” claim?** The audit tests that statement against the public record and finds it does not support it. Three of the Plan’s 19 outputs are rated Fully, 13 Partially and 3 Not Documented. The TGA’s examples describe activity, not delivery against the Plan. A count of signals and actions does not show how any signal was assessed or what followed from it, and no public record links the two. The adverse event database records reports received, not the assessment of signals. The audit tests the public record only. It does not conclude that the TGA holds no other documents, or that the monitoring did not occur.
+
+If the Plan’s commitments were absorbed into routine operations, how can the TGA show which were delivered, how they were delivered, and whether the intended enhancements were achieved?
 
 ### Q19: Has this been independently verified by others?
 
@@ -778,7 +780,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 12 December 2026   
+**Last Updated:** 17 December 2026   
 **Licence:** CC BY 4.0
 
 

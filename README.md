@@ -259,7 +259,7 @@ This finding is based on official determinations, not interpretation:
 
 **Office of the Australian Information Commissioner (OAIC) Decision [2025] AICmr 54** reviewed this evidence and found the Department took "all reasonable steps" under s24A of the FOI Act, concluding "documents cannot be found or do not exist." Independent legal analysis by Sparke Helmore (11 May 2025) ([case note](reference-documents/sparke-helmore-auq-dhac-foi-case-note.pdf)) confirmed the administrative law finding.
 
- **Senate testimony (9 October 2025):** A senior TGA official told a Senate committee that the Plan's five key themes "essentially describe our day-to-day processes", its "standard sort of process in terms of post market surveillance and pharmacovigilance" ([Hansard](https://www.aph.gov.au/Parliamentary_Business/Hansard/Hansard_Display?bid=committees/estimate/29000/&sid=0003)).
+ **Senate testimony (9 October 2025):** A senior TGA official told a Senate committee that the Plan's five key themes "essentially describe our day-to-day processes", its "standard sort of process in terms of post market surveillance and pharmacovigilance", and that producing the documents sought would involve "some difficulty" and "a vast volume of documents that would relate to our day-to-day work since February 2021" ([Hansard](https://www.aph.gov.au/Parliamentary_Business/Hansard/Hansard_Display?bid=committees/estimate/29000/&sid=0003)).
 
 **Senate QON 559 (SQ25-001584) — TGA's Formal Answer to Plan Compliance**: TGA's written answer to the direct question "How has the TGA complied with the COVID-19 Vaccine Safety Monitoring Plan?" — submitted on the parliamentary record in response to follow-up questions arising from the [9 October 2025 Senate hearing](https://www.aph.gov.au/Parliamentary_Business/Hansard/Hansard_Display?bid=committees/estimate/29000/&sid=0003) — describes activities against all five Plan strategies but produces no documentary evidence of systematic implementation. The audit calculates that 93 of the 150 investigated signals reported in the Senate QON (150 less 57 actions) have no publicly documented decision rationale. See [QON 559 Gap Analysis](analysis/tga-senate-qon-559-gap-analysis-2026.md).
 
@@ -293,7 +293,7 @@ The TGA told the Senate that:
 
   - The Plan's five themes "essentially describe our day-to-day processes".
   - There is "no single specific evaluation report outlining or benchmarking us against the elements of that plan".
-  - Producing the documents sought would involve “some difficulty” and a “vast volume of documents”.
+  - Producing the documents sought would involve “some difficulty” and “a vast volume of documents that would relate to our day-to-day work since February 2021”.
   - It investigated 148 safety signals (150 in the answer to QON 559).
 
 The audit concludes that:
@@ -484,7 +484,7 @@ The motion is significant to this audit because it independently identified the 
 
 **Senate testimony (9 October 2025)**
 
-Senate testimony said the Plan's themes “essentially describe our day-to-day processes”, and that there is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”. This raises a material question as to how the enhanced features of the Plan were distinguished from routine pharmacovigilance and independently verified. The characterisation is significant because the Plan established an enhanced monitoring framework for COVID-19 vaccines during the provisional approval pathway.
+Senate testimony said the Plan's themes “essentially describe our day-to-day processes”, and that there is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”. If the Plan's commitments were absorbed into routine operations, how can the TGA show which were delivered, how they were delivered, and whether the intended enhancements were achieved? The characterisation is significant because the Plan established an enhanced monitoring framework for COVID-19 vaccines during the provisional approval pathway.
 
 Inquiries since February 2022 produced a consistent pattern: assertions of enhancement without documentation of what made the monitoring operationally distinct.
 
@@ -1073,7 +1073,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 12 December 2026  
+**Last Updated:** 17 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 December 2026). 
 
