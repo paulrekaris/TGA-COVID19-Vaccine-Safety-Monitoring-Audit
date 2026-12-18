@@ -118,4 +118,6 @@ Review of the TGA's refusal of FOI 25-0166, a request for documents on implement
 
 A manuscript on regulatory compliance and documentary accountability, drawing on this audit, was submitted to a peer-reviewed journal and is under review.
 
+**Last updated:** 19 December 2026, 12:08 am AEDT
+
 [← Back to main README](README.md)
