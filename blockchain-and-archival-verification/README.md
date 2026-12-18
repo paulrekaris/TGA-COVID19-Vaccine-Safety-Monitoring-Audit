@@ -501,8 +501,8 @@ Together, the technical preservation layers ensure the audit cannot be suppresse
 
 ## Update Policy
 
-The archival records in this folder and the [Permanent Archive Records PDF](permanent-archive-records-2026-12-18.pdf) are snapshots. The project strives to refresh them at major releases, or sooner if a record is materially inaccurate. Between refreshes, the repository and its version history are the current record. This is consistent with ISO 14721:2025 (OAIS), which treats archived content as fixed, identified versions. A blockchain timestamp covers one release only. The records document where the audit is preserved and do not guarantee future availability.
+The archival records in this folder and the [Permanent Archive Records PDF](permanent-archive-records-2026-12-18.pdf) are snapshots. The project strives to refresh them at major releases, or sooner if a record is materially inaccurate. A change to any rating is treated as a major release. All records are updated as soon as practicable after the release, and the repository and version history show the current ratings in the meantime. Between refreshes, the repository and its version history are the current record. This is consistent with ISO 14721:2025 (OAIS), which treats archived content as fixed, identified versions. A blockchain timestamp covers one release only. The records document where the audit is preserved and do not guarantee future availability.
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 18 December 2026
+**Last updated:** 19 December 2026

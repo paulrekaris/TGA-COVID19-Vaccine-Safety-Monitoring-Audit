@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 18 December 2026
+**Last updated:** 19 December 2026
 
 
 ---
@@ -61,6 +61,7 @@
 - NEWS, FOI index and FOI 27-3717 folder: added the applicant's 17 December 2026 response to the TGA's estimate of charges.
 - NEWS and FOI 27-3717 folder: added the TGA's 18 December 2026 reply to the applicant's response on the estimate of charges.
 - NEWS and Ombudsman folder: added the applicant's 18 December 2026 request for review of the Ombudsman's reconsideration decision.
+- Release checklist and blockchain and archival verification records: stated that a change to any rating triggers an update of all records as soon as practicable.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 
 ### Publications

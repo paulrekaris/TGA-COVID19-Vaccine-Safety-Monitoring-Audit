@@ -36,6 +36,7 @@
 - [ ] Verify new version appears under Concept DOI on Zenodo: `10.5281/zenodo.17731054`
 - [ ] In `version-history.md`, change the compare link to `previous...new` now that the tag exists
 - [ ] Record the version-specific Zenodo DOI
+- [ ] If the release changes any rating, update every record listed in `blockchain-and-archival-verification/README.md` as soon as practicable, so all copies show the same ratings
 
 ---
 
@@ -188,4 +189,4 @@ This workflow checklist aligns with the following frameworks:
 
 ---
 
-**Last Updated:** 7 December 2026
+**Last Updated:** 19 December 2026
