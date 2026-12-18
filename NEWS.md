@@ -12,7 +12,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 - **RSS feed:** add the [releases feed](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases.atom) to a feed reader.
 - **Email alerts:** Watch this repository, choose Custom, then tick Releases.
 
-**Last updated:** 18 December 2026, 3:45 pm AEDT
+**Last updated:** 18 December 2026, 11:59 pm AEDT
 
 ---
 
@@ -20,13 +20,17 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 
 | Matter | Status | Latest development |
 |---|---|---|
-| Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: reconsideration declined](https://img.shields.io/static/v1?label=Status&message=Reconsideration%20declined&color=lightgrey)](primary-sources/ombudsman/README.md) | 17 December 2026: the Ombudsman reconsidered and did not change its decision, and finalised the matter. A review of the decision can be requested until 17 March 2027. The applicant is considering the options. |
+| Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: review requested](https://img.shields.io/static/v1?label=Status&message=Review%20requested&color=lightgrey)](primary-sources/ombudsman/README.md) | 18 December 2026: the applicant lodged a request for review of the decision with the Ombudsman. The outcome is awaited. |
 | FOI [27-3717](primary-sources/foi/foi-27-3717/README.md)<br>FOI request to the TGA for documents on AusVaxSafety COVID-19 vaccine safety signals. | [![FOI 27-3717 status: charges contested](https://img.shields.io/static/v1?label=Status&message=Charges%20contested&color=orange)](primary-sources/foi/foi-27-3717/README.md) | 18 December 2026: the TGA said a decision on the contention is due by 18 January 2027 and offered an explanation of the AusVaxSafety signals if the request is withdrawn. The applicant replied that the request is not withdrawn. |
 | OAIC review [MR25/01153](primary-sources/oaic/MR25-01153/README.md)<br>Review of the TGA's refusal of FOI 25-0166, a request for documents showing how the TGA's COVID-19 Vaccine Safety Monitoring Plan was implemented. | [![OAIC review status: pending](https://img.shields.io/static/v1?label=Status&message=Pending&color=orange)](primary-sources/oaic/MR25-01153/README.md) | 6 July 2026: the OAIC advised that the review is awaiting allocation to a review adviser for case management. |
 
 ---
 
 ## Updates
+
+### 18 December 2026: Request for review lodged with the Ombudsman
+
+Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). The applicant lodged a request for review of the Ombudsman's reconsideration decision of 17 December 2026 on complaint 2025-806374, using the Ombudsman's online form. The request sets out the grounds for the review and attaches supporting documents. The outcome is awaited. See the [Ombudsman folder](primary-sources/ombudsman/README.md).
 
 ### 17 December 2026: Ombudsman declines to reopen complaint after reconsideration
 

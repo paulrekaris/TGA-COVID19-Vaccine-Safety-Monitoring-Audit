@@ -12,7 +12,7 @@ This complaint concerns the OAIC's administrative handling of IC review MR22/005
 
 ## Status
 
-Finalised. A review of the decision can be requested until 17 March 2027. On 26 August 2026, the Commonwealth Ombudsman contacted the applicant regarding complaint 2025-806374 and advised that the attachments originally submitted with the complaint were recorded as 0 KB/corrupted. The Ombudsman requested that the relevant material be resubmitted. The applicant provided the original complaint and the OAIC’s decision ([2025] AICmr 54) on 27 August 2026, and the reconstructed principal supporting material on 1 September 2026.
+Review requested on 18 December 2026. On 26 August 2026, the Commonwealth Ombudsman contacted the applicant regarding complaint 2025-806374 and advised that the attachments originally submitted with the complaint were recorded as 0 KB/corrupted. The Ombudsman requested that the relevant material be resubmitted. The applicant provided the original complaint and the OAIC’s decision ([2025] AICmr 54) on 27 August 2026, and the reconstructed principal supporting material on 1 September 2026.
 
 On 18 September 2026, the Ombudsman advised that the complaint had been considered and referred for further consideration within the Office. On 20 November 2026, the Ombudsman advised that the complaint had been allocated for assessment and that enquiries had been made with the OAIC.
 
@@ -21,6 +21,8 @@ On 9 December 2026, the Ombudsman advised that it had finalised the complaint an
 On 10 December 2026, the applicant asked the Ombudsman to reconsider that decision. The request said the assessment did not address the three matters the complaint raised: the OAIC's examination of the Department's searches, its progress of the review, and its case management over three years. It said the assessment contained errors and oversights, and asked the Ombudsman to examine whether the OAIC tested the Department's search position before forming its June 2024 view, whether it progressed the review reasonably, and whether the later delays, the change of officer and the gaps in communication reflect sound case management. It also asked the Ombudsman to confirm what material was before the decision-maker, to say whether the assessment relied on information supplied by the OAIC, and to refer the request to a more senior officer for review. The request said the complaint concerns action relating to a matter of administration taken by the OAIC (*Ombudsman Act 1976*, s 5(1)(a)), and asked that it be considered against the Ombudsman's published review standards: whether the original decision-maker adequately addressed all the complaint issues raised, whether the decision was reasonable, and whether it was properly explained. 
 
 On 17 December 2026, the Ombudsman advised that it had reconsidered its decision and would not reopen the complaint. It described the matter as finalised, and set out how to request a review by the Review Manager within three months.
+
+On 18 December 2026, the applicant lodged a request for review of that decision with the Ombudsman, using its online form. The request sets out the grounds and attaches supporting documents. The outcome is awaited.
 
 ## The complaint
 
@@ -47,4 +49,4 @@ The Ombudsman's letter of 17 December 2026 responds to the four points in the ap
 
 The letter states that the concerns raised did not provide information that changed the decision, that the matter is finalised, and that the applicant may ask the Review Manager to review the decision within three months. It also refers to the Administrative Review Tribunal as the next step if the applicant remains dissatisfied with the OAIC's decision.
 
-**Last updated**: 17 December 2026
+**Last updated**: 18 December 2026
