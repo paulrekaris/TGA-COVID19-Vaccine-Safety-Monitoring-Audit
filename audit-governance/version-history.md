@@ -59,6 +59,8 @@
 - FOI systematic review: added an addendum recording a further screening of the disclosure log on 6 December 2026 and clarified the method description, with no change to findings or ratings.
 - NEWS and FOI 27-3717 folder: added the TGA's 7 December 2026 estimate of charges.
 - NEWS, FOI index and FOI 27-3717 folder: added the applicant's 17 December 2026 response to the TGA's estimate of charges.
+- NEWS and FOI 27-3717 folder: added the TGA's 18 December 2026 reply to the applicant's response on the estimate of charges.
+- NEWS and Ombudsman folder: added the applicant's 18 December 2026 request for review of the Ombudsman's reconsideration decision.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 
 ### Publications
