@@ -12,7 +12,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 - **RSS feed:** add the [releases feed](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases.atom) to a feed reader.
 - **Email alerts:** Watch this repository, choose Custom, then tick Releases.
 
-**Last updated:** 18 December 2026, 9:32 am AEDT
+**Last updated:** 18 December 2026, 3:50 pm AEDT
 
 ---
 
@@ -21,7 +21,7 @@ Latest updates on the OAIC review, the Commonwealth Ombudsman complaint, FOI req
 | Matter | Status | Latest development |
 |---|---|---|
 | Commonwealth Ombudsman complaint [2025-806374](primary-sources/ombudsman/README.md)<br>Complaint about the OAIC's administrative handling of IC review MR22/00538 (FOI 3643). | [![Ombudsman complaint status: reconsideration declined](https://img.shields.io/static/v1?label=Status&message=Reconsideration%20declined&color=lightgrey)](primary-sources/ombudsman/README.md) | 17 December 2026: the Ombudsman reconsidered and did not change its decision, and finalised the matter. A review of the decision can be requested until 17 March 2027. The applicant is considering the options. |
-| FOI [27-3717](primary-sources/foi/foi-27-3717/README.md)<br>FOI request to the TGA for documents on AusVaxSafety COVID-19 vaccine safety signals. | [![FOI 27-3717 status: charges contested](https://img.shields.io/static/v1?label=Status&message=Charges%20contested&color=orange)](primary-sources/foi/foi-27-3717/README.md) | 17 December 2026: the applicant notified the TGA that the charge should be reduced or not imposed, and asked for an itemised breakdown of the estimate. The request is not withdrawn and the deposit has not been paid. |
+| FOI [27-3717](primary-sources/foi/foi-27-3717/README.md)<br>FOI request to the TGA for documents on AusVaxSafety COVID-19 vaccine safety signals. | [![FOI 27-3717 status: charges contested](https://img.shields.io/static/v1?label=Status&message=Charges%20contested&color=orange)](primary-sources/foi/foi-27-3717/README.md) | 18 December 2026: the TGA said a decision on the contention is due by 18 January 2027 and offered an explanation of the AusVaxSafety signals if the request is withdrawn. The applicant replied that the request is not withdrawn. |
 | OAIC review [MR25/01153](primary-sources/oaic/MR25-01153/README.md)<br>Review of the TGA's refusal of FOI 25-0166, a request for documents showing how the TGA's COVID-19 Vaccine Safety Monitoring Plan was implemented. | [![OAIC review status: pending](https://img.shields.io/static/v1?label=Status&message=Pending&color=orange)](primary-sources/oaic/MR25-01153/README.md) | 6 July 2026: the OAIC advised that the review is awaiting allocation to a review adviser for case management. |
 
 ---
@@ -43,6 +43,10 @@ Published on Harvard Dataverse, the audit's consolidated Excel workbook brings t
 Following discussions with Harvard Dataverse curation staff, it was agreed that the files in the existing record would be replaced by this single workbook to address the repository's concerns about duplication across repositories. The DOI and licence (CC BY 4.0) are unchanged.
 
 Harvard Dataverse is a research data repository run by Harvard University's Institute for Quantitative Social Science and open to researchers worldwide. It provides persistent DOI-based identification, citation, discovery and preservation infrastructure. Publication there gives the workbook a citable and independently accessible location beyond the project's own repository.
+
+### 18 December 2026: FOI 27-3717, TGA replies to the contention of the charge
+
+FOI request to the TGA for documents on AusVaxSafety COVID-19 vaccine safety signals. The TGA said a decision on the applicant's contention is due by 16 January 2027, or the next business day, 18 January 2027. It explained that the charges include the searches for the two earlier request consultations, that 18 reports are sought, and that ten parties or jurisdictions must be consulted. It also said it could explain the AusVaxSafety signals if the request is withdrawn. The applicant replied that the request is not withdrawn, asked the delegate to decide the contention, and asked again for an itemised breakdown of the estimate. See [foi-27-3717](primary-sources/foi/foi-27-3717/README.md).
 
 ### 17 December 2026: FOI 27-3717, applicant contends the charge
 
