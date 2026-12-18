@@ -62,6 +62,7 @@
 - NEWS and FOI 27-3717 folder: added the TGA's 18 December 2026 reply to the applicant's response on the estimate of charges.
 - NEWS and Ombudsman folder: added the applicant's 18 December 2026 request for review of the Ombudsman's reconsideration decision.
 - Release checklist and blockchain and archival verification records: stated that a change to any rating triggers an update of all records as soon as practicable.
+- README: added the TGA's Senate assurance of compliance documentation to Key Finding 2, with the audit's finding that it could not be verified.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 
 ### Publications

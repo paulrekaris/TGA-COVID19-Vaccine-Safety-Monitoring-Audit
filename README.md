@@ -211,7 +211,7 @@ National Cabinet endorsed the *Australian COVID-19 Vaccination Policy* in Novemb
 > TGA's OAIC-directed sample searches in September 2024, one term of which returned more than 531 TRIM containers, identified no implementation records for the February 2021 COVID-19 Vaccine Safety Monitoring Plan. The Commissioner then accepted, in [2025] AICmr 54, that the implementation report requested under FOI 3643 cannot be found or does not exist.
 > 
 > #### 2. "Day-to-day processes" instead of enhanced monitoring  
-> A senior TGA official told a Senate committee in October 2025 that the Plan's five key themes "essentially describe our day-to-day processes", a "standard sort of process" for post-market surveillance. The audit located no records showing the Plan was tracked against its objectives as a distinct framework. Describing enhanced monitoring as business as usual does not readily reconcile with the commitment in the Cabinet-endorsed policy and the February 2021 Plan for 68.4 million doses.
+> A senior TGA official told a Senate committee in October 2025 that the Plan's five key themes "essentially describe our day-to-day processes", a "standard sort of process" for post-market surveillance. The TGA also told the Senate it has "**ample documentation demonstrating compliance with the principles and objectives of that COVID vaccine safety monitoring plan**"; the audit could not verify that assertion from the records reviewed. The audit located no records showing the Plan was tracked against its objectives as a distinct framework. Describing enhanced monitoring as business as usual does not readily reconcile with the commitment in the Cabinet-endorsed policy and the February 2021 Plan for 68.4 million doses.
 > 
 > #### 3. Only 16% of Plan outputs have complete implementation documentation  
 > Only 3 of 19 audited Plan outputs (16%) have complete implementation documentation. The other 16 (84%) do not: 13 have process documents but limited or no records of results, and 3 have no documentation identified.  
@@ -1073,7 +1073,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 18 December 2026  
+**Last Updated:** 19 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 December 2026). 
 
