@@ -693,7 +693,7 @@ Rekaris, P. (2026). Documentation Gap Analysis: Independent Audit of TGA COVID-1
 Several important limitations:
 
 1. **Not yet peer-reviewed**: This work has not yet completed formal peer review. The audit's open review architecture — public version control, forkability, and permanent archiving — functions as a continuous public scrutiny mechanism. See [Open Review Architecture](audit-governance/open-review-architecture.md) for detail.
-2. **Individual researcher**: Conducted in my personal capacity, not institutional research
+2. **Individual researcher**: Conducted in my personal capacity, not institutional research. Self-funded, applying ISO 19011:2018 as a method. It is not an accredited or statutory audit.
 3. **Document-dependent**: Analysis based on publicly available documents and materials TGA released (or confirmed don’t exist) through FOI
 4. **Cannot assess undocumented activity**: My findings address what can be demonstrated through documentation, not what may have occurred without records
 5. **Alternative explanations for absent records**: Three possible explanations exist: records never existed because enhanced monitoring was not systematically implemented; records existed but were not retained in accordance with Commonwealth obligations; or records exist but have not been located or disclosed. All three represent significant accountability failures, and the audit’s findings apply regardless of which explanation proves correct.
@@ -781,7 +781,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 17 December 2026   
+**Last Updated:** 18 December 2026   
 **Licence:** CC BY 4.0
 
 
