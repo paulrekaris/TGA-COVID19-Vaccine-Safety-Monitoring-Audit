@@ -70,6 +70,23 @@ The blockchain and decentralised storage layers provide tamper-proof verificatio
 
 ## National Library of Australia – National edeposit (NED)
 
+**Deposit ID:** NED508051  
+**NLA Reference ID:** NED508051P1195319  
+**Deposit Date:** 15 December 2026, 9:58 PM AEDT  
+**Version:** v1.9.7 (November 2026, updated 14 December 2026)  
+**Publisher:** Paul Rekaris  
+**Access conditions:** Openly on the internet  
+
+**Previous deposit**  
+**Deposit ID:** NED504774  
+**NLA Reference ID:** NED504774P1191058  
+**Deposit Date:** 1 December 2026, 4:39 PM AEDT  
+**Version:** v1.9.7  
+**File:** TGA COVID 19 Vaccine Safety Monitoring Audit V 1.9.7  
+**Publisher:** Paul Rekaris  
+**Access conditions:** Openly on the internet  
+
+**Previous deposit**  
 **Deposit ID:** NED489686  
 **NLA Reference ID:** NED489686P1157886  
 **Deposit Date:** 15 September 2026, 5:14 PM AEST  
@@ -85,7 +102,7 @@ The blockchain and decentralised storage layers provide tamper-proof verificatio
 
 **Previous deposit**  
 **Deposit ID:** NED484448        
-**NLA Reference ID:** NED476889S65171                
+**NLA Reference ID:** NED484448P1148567                
 **Deposit Date:** 19 August 2026, 1:49 PM AEST  
 **Title:** Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan – August 2026, v1.9.4  
 **Version:** v1.9.4  
@@ -204,9 +221,11 @@ SSRN is the world's largest preprint repository for social science, law, economi
 
 ## SocArXiv – OSF Preprints (Social Sciences)
 
-**Submission Date:** 16 March 2026              
-**Accepted Date:** 17 March 2026              
-**Preprint DOI:** 10.31235/osf.io/sb4gz_v12          
+**First submitted:** 16 March 2026              
+**First accepted:** 17 March 2026              
+**Version 13 submitted:** 17 December 2026              
+**Version 13 accepted:** 17 December 2026              
+**Preprint DOI:** 10.31235/osf.io/sb4gz_v13          
 **Direct Link:** https://doi.org/10.31235/osf.io/sb4gz             
 **Title:** Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan                   
 **Author:** Paul Rekaris            
@@ -216,11 +235,11 @@ SSRN is the world's largest preprint repository for social science, law, economi
 
 ### Significance
 
-SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science and hosted at the University of Maryland. Pre-moderation by academic volunteers ensures minimum scholarly standards before acceptance. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026.
+SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science and hosted at the University of Maryland. Pre-moderation by academic volunteers ensures minimum scholarly standards before acceptance. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 13, which carries the revised ratings, was accepted on 17 December 2026.
 
 ### Access
 
-**Direct Link:** https://doi.org/10.31235/osf.io/sb4gz_v12            
+**Direct Link:** https://doi.org/10.31235/osf.io/sb4gz_v13            
 **Supplemental Materials:** https://osf.io/jvqyt            
 
 ---
@@ -428,7 +447,7 @@ This audit is protected by multiple independent verification methods:
 - **Harvard Dataverse:** Harvard University research data repository supporting long-term preservation, citation, and reproducibility: https://doi.org/10.7910/DVN/BDKZQJ  
 - **SSRN:** Academic preprint repository; registered by ORCID: https://ssrn.com/abstract=6333058  
 - **Mendeley Data:** Companion dataset repository; Elsevier ecosystem; long-term archiving by DANS: https://data.mendeley.com/datasets/y5wmt6f8j9  
-- **SocArXiv – OSF Preprints (Social Sciences):** Social science preprint repository; registered by ORCID: https://doi.org/10.31235/osf.io/sb4gz_v4  
+- **SocArXiv – OSF Preprints (Social Sciences):** Social science preprint repository; registered by ORCID: https://doi.org/10.31235/osf.io/sb4gz_v13  
 - **NIH National Library of Medicine Dataset Catalog:** lists the Zenodo, Mendeley Data and Harvard Dataverse records of the audit (metadata only)
 - **Bitcoin:** Cryptographic timestamp proving existence on 3 December 2026 (block 978564)
 - **Arweave:** Permanent storage ensuring file accessibility forever
