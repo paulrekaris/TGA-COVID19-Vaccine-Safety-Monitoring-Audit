@@ -32,6 +32,7 @@ This audit is protected by multiple verification and archival methods including 
 - [Harvard Dataverse – Harvard University Research Data Repository](#harvard-dataverse--harvard-university-research-data-repository)
 - [SSRN – Social Science Research Network](#ssrn--social-science-research-network)
 - [SocArXiv – OSF Preprints (Social Sciences)](#socarxiv--osf-preprints-social-sciences)
+- [Mendeley Data – Elsevier Dataset Repository](#mendeley-data--elsevier-dataset-repository)
 - [NIH National Library of Medicine – Dataset Catalog](#nih-national-library-of-medicine--dataset-catalog)
 - [Bitcoin Timestamp (OpenTimestamps)](#bitcoin-timestamp-opentimestamps)
 - [Arweave Permanent Storage](#arweave-permanent-storage)
@@ -241,6 +242,27 @@ SocArXiv is an open access preprint platform for the social sciences operated by
 
 **Direct Link:** https://doi.org/10.31235/osf.io/sb4gz_v13            
 **Supplemental Materials:** https://osf.io/jvqyt            
+
+---
+
+## Mendeley Data – Elsevier Dataset Repository
+
+**DOI:** 10.17632/y5wmt6f8j9 (all versions)  
+**Original deposit date:** 12 March 2026  
+**Title:** Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan  
+**Author:** Paul Rekaris  
+**Licence:** CC BY 4.0  
+**Status:** PUBLISHED – Publicly Accessible  
+**Archived by:** Data Archiving and Networked Services (DANS)  
+
+### Significance
+
+Mendeley Data is Elsevier's dataset repository. It holds the companion dataset to the SSRN preprint, is DOI-supported, and is archived in perpetuity by DANS.
+
+### Access
+
+**Direct Link:** https://data.mendeley.com/datasets/y5wmt6f8j9  
+**Companion preprint (SSRN):** 10.2139/ssrn.6333058  
 
 ---
 

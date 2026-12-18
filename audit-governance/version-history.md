@@ -91,6 +91,7 @@
 - README: refined the Use of AI Tools statement to note that git records may name Claude as committer or co-author.
 - README and blockchain and archival verification records: added an update policy describing how the archival records are refreshed.
 - Blockchain and archival verification records: updated the SocArXiv record for version 13 and the National Library deposits for 1.9.7, and replaced the permanent archive records PDF.
+- Blockchain and archival verification records: added a Mendeley Data section.
 
 # Version 1.9.7 (1 December 2026)
 
