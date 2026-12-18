@@ -92,6 +92,7 @@
 - README and blockchain and archival verification records: added an update policy describing how the archival records are refreshed.
 - Blockchain and archival verification records: updated the SocArXiv record for version 13 and the National Library deposits for 1.9.7, and replaced the permanent archive records PDF.
 - Blockchain and archival verification records: added a Mendeley Data section.
+- README and FAQ: stated that the audit is self-funded, applies ISO 19011:2018 as a method, and is not an accredited or statutory audit.
 
 # Version 1.9.7 (1 December 2026)
 
