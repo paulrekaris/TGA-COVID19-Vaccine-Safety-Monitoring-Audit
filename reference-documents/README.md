@@ -28,7 +28,7 @@ Published by Sparke Helmore Lawyers, 11 May 2025. After correspondence with the 
 
 States the finding that the Department took "all reasonable steps" under s24A of the FOI Act and lists the search records the Department supplied. The finding that the requested report "cannot be found or do not exist" is in the decision itself (paras 6 and 19). The note summarises the decision and does not test it.
 
-**File (updated version, captured 19 December 2026):** [sparke-helmore-auq-dhac-foi-case-note-updated-2026-12-19.pdf](sparke-helmore-auq-dhac-foi-case-note-updated-2026-12-19.pdf)
+**File (updated version, captured 19 December 2026):** [sparke-helmore-auq-dhac-foi-case-note.pdf](sparke-helmore-auq-dhac-foi-case-note.pdf)
 
 ---
 

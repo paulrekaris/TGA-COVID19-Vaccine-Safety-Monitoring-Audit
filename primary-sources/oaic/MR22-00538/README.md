@@ -26,7 +26,7 @@ The decision treats the request as one for a report involving commentary and ana
 
 ### Evidentiary Significance
 
-The OAIC decision confirms at administrative law level that the implementation report requested under FOI 3643 cannot be found or does not exist. This is an independent government determination, not an audit conclusion. Sparke Helmore published a case note on the decision ([11 May 2025](../../../reference-documents/sparke-helmore-auq-dhac-foi-case-note-updated-2026-12-19.pdf)), reporting the search evidence and the finding. The firm updated the note after correspondence with the audit author (11 and 12 December 2025) about its description of the request. The linked copy is the updated version, captured 19 December 2026.
+The OAIC decision confirms at administrative law level that the implementation report requested under FOI 3643 cannot be found or does not exist. This is an independent government determination, not an audit conclusion. Sparke Helmore published a case note on the decision ([11 May 2025](../../../reference-documents/sparke-helmore-auq-dhac-foi-case-note.pdf)), reporting the search evidence and the finding. The firm updated the note after correspondence with the audit author (11 and 12 December 2025) about its description of the request. The linked copy is the updated version, captured 19 December 2026.
 
 ### The Department's September 2024 search tables
 
