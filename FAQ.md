@@ -108,7 +108,7 @@ The Information Commissioner found that the implementation report requested unde
 The TGA told the Senate in October 2025 that the Plan's five key themes "essentially describe our day-to-day processes", its "standard sort of process in terms of post market surveillance and pharmacovigilance". The audit found no records tracking those processes against the Plan's objectives.
 
 **Legal Commentary**
-The original OAIC decision (MR22/00538) has been noted in independent legal commentary (Sparke Helmore).
+The original OAIC decision (MR22/00538) has been summarised in a published case note by Sparke Helmore Lawyers.
 
 -----
 
@@ -488,7 +488,7 @@ If the Plan’s commitments were absorbed into routine operations, how can the T
 
 ### Q19: Has this been independently verified by others?
 
-Partly. Sparke Helmore Lawyers published independent legal analysis of the OAIC decision (AUQ and Department of Health and Aged Care), not of this audit. The case has been cited in legal, parliamentary, and media contexts. The matter is currently before multiple oversight bodies: the Australian Information Commissioner (review MR25/01153), Commonwealth Ombudsman (complaint submitted in April 2025, Ref: 2025‑806374), Australian National Audit Office (audit requested), and Senate Community Affairs Legislation Committee (Senate Estimates).
+Partly. Sparke Helmore Lawyers published a case note on the OAIC decision (AUQ and Department of Health and Aged Care), not on this audit. The case has been cited in legal, parliamentary, and independent media contexts. The matter is currently before multiple oversight bodies: the Australian Information Commissioner (review MR25/01153), Commonwealth Ombudsman (complaint submitted in April 2025, Ref: 2025‑806374), Australian National Audit Office (audit requested), and Senate Community Affairs Legislation Committee (Senate Estimates).
 
 -----
 
@@ -781,7 +781,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 18 December 2026   
+**Last Updated:** 19 December 2026   
 **Licence:** CC BY 4.0
 
 
