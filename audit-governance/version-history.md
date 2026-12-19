@@ -63,6 +63,7 @@
 - NEWS and Ombudsman folder: added the applicant's 18 December 2026 request for review of the Ombudsman's reconsideration decision.
 - Release checklist and blockchain and archival verification records: stated that a change to any rating triggers an update of all records as soon as practicable.
 - README: added the TGA's Senate assurance of compliance documentation to Key Finding 2, with the audit's finding that it could not be verified.
+- README, TIMELINE, blockchain and archival verification records and the Senate 24 March 2026 folder: refined the wording on the National Library's selection of the audit and on its citation in the Senate to state what each records.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 
 ### Publications

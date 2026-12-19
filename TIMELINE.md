@@ -100,7 +100,7 @@ This timeline documents the full chronology of FOI requests, Information Commiss
 
 **24 March 2026**
 - **Australian Senate — Senator Malcolm Roberts cites the audit by name** in the adjournment debate, referencing key findings from the SSRN publication including absence of implementation records, OAIC confirmation, Senate testimony that indicated that monitoring was not systematically tracked, and the ISO 19011 conformity assessment results
-- The audit's findings are now part of the permanent official parliamentary record of Australia
+- The speech citing the audit's findings is part of the permanent official parliamentary record of Australia
 - [Hansard](https://www.aph.gov.au/Parliamentary_Business/Hansard/Hansard_Display?bid=chamber%2Fhansards%2F29212%2F&sid=0000) | [Watch the Senate speech](https://www.youtube.com/live/lXSeEoT-32g?t=30900) | [Senate 24 March 2026 primary sources](primary-sources/senate-2026-03-24/README.md)
 
 ---
@@ -141,4 +141,4 @@ IC review MR25/01153 (lodged June 2025) — pending. Based on the precedent of M
 
 *For detailed analysis of each Commonwealth process, see the [Main Audit Report](analysis/documentation-gap-analysis-audit-report.pdf) and [Supporting Documentation](README.md#supporting-documentation).*
 
-**Last updated:** 17 December 2026
+**Last updated:** 19 December 2026

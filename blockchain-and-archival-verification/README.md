@@ -143,7 +143,7 @@ National edeposit fulfils Commonwealth digital legal deposit requirements. Regis
 
 ### Significance
 
-AWA is a selective web archive operated by the National Library of Australia. The NLA selects content according to collection policies and priorities for material of national relevance and significance. Selection for AWA archiving represents an independent institutional assessment that this audit has ongoing research and documentary value as part of Australia's national information heritage. Archival capture ensures long-term public access to the evidence, methodology, and findings independent of third-party platforms.
+AWA is a selective web archive operated by the National Library of Australia. The NLA selects content according to collection policies and priorities for material of national relevance and significance. Selection for AWA archiving means the Library chose to preserve this audit as part of Australia's national information heritage. Archival capture ensures long-term public access to the evidence, methodology, and findings independent of third-party platforms.
 
 ### Access
 

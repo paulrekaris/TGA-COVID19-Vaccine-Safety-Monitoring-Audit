@@ -43,7 +43,7 @@ Senator Roberts cited the Documentation Gap Analysis: Independent Audit of TGA C
 
 ## Parliamentary Record
 
-Citation in the Australian Senate creates a permanent official record of the audit findings, independent of any platform or institution.
+Citation in the Australian Senate creates a permanent official record of the speech citing the audit findings, independent of any platform or institution.
 
-**Last Updated:** 12 November 2026  
+**Last Updated:** 19 December 2026  
 **Licence:** CC BY 4.0
