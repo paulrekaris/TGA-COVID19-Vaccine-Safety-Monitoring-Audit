@@ -176,7 +176,7 @@ References in this repository to enhanced monitoring requirements and commitment
 
 [![Hansard](https://img.shields.io/badge/Hansard-Senate%2024%2F03%2F2026-913831?labelColor=913831&style=flat-square)](https://www.aph.gov.au/Parliamentary_Business/Hansard/Hansard_Display?bid=chamber%2Fhansards%2F29212%2F&sid=0003)
 
-On 24 March 2026, Senator Malcolm Roberts cited this audit by name in the Senate, referencing key findings from the SSRN publication ([doi.org/10.2139/ssrn.6333058](https://doi.org/10.2139/ssrn.6333058)), including the absence of implementation records, OAIC confirmation, Senate testimony indicating that monitoring was not systematically tracked, and the ISO 19011 conformity assessment results. The speech citing the audit's findings is part of the permanent official parliamentary record of Australia (a citation is not an endorsement of the findings). 
+On 24 March 2026, Senator Malcolm Roberts cited this audit by name in the Senate, referencing key findings from the SSRN publication ([doi.org/10.2139/ssrn.6333058](https://doi.org/10.2139/ssrn.6333058)), including the absence of implementation records, OAIC confirmation, Senate testimony indicating that monitoring was not systematically tracked, and the ISO 19011 conformity assessment results. The speech citing the audit's findings is part of the permanent official parliamentary record of Australia (a citation is not an endorsement of the findings). The speech also contains the senator's own statements and characterisations, which are not findings of the audit. 
 
 [Watch the Australian Senate speech](https://www.youtube.com/live/lXSeEoT-32g?t=30900) | [Read the Senate Analysis](primary-sources/senate-2026-03-24/README.md)
 

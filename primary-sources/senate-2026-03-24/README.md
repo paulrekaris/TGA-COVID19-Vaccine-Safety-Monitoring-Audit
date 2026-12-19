@@ -41,6 +41,8 @@ Senator Roberts cited the Documentation Gap Analysis: Independent Audit of TGA C
 
 **Note on figures cited in the Senate (24 March 2026):** Senator Malcolm Roberts's statement in the Senate on 24 March 2026 cites the figures published at that time: 3 fully documented, 10 partially documented and 6 with no documentation. Version 1.9.6 (October 2026) revises these to 3, 13 and 3 on the basis of FOI 5082. The overall finding, that 3 of 19 outputs (16%) are fully documented, remains unchanged.
 
+**Note on statements in the speech:** The speech includes the senator's own statements and characterisations, including statements about intent and about the TGA's conduct, which are not findings of this audit. The audit tests the documentary record only. It makes no finding about intent, or about whether activities occurred without records. See [Limitations and Falsifiability](../../README.md#limitations-and-falsifiability).
+
 ## Parliamentary Record
 
 Citation in the Australian Senate creates a permanent official record of the speech citing the audit findings, independent of any platform or institution.
