@@ -59,7 +59,7 @@ This timeline documents the full chronology of FOI requests, Information Commiss
 - [FOI 25-0166 analysis](primary-sources/foi/foi-25-0166/foi-25-0166-analysis.md)
 
 **11 May 2025**
-- Sparke Helmore case note — case note on AICmr 54, reporting the Department's search records and the finding that the requested implementation report cannot be found or does not exist
+- Sparke Helmore case note on AICmr 54 published, reporting the Department's search records and the finding that the Department took all reasonable steps
 - [Sparke Helmore case note](https://www.sparke.com.au/insights/case-note-auq-and-department-of-health-and-aged-care-freedom-of-information/)
 
 **June 2025**

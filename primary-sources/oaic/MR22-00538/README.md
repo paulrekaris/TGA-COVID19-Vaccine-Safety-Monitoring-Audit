@@ -22,7 +22,7 @@ The decision was made by Rocelle Ago, General Manager FOI Case Management, as de
 
 ### Scope of the decision
 
-The decision treats the request as one for a report involving commentary and analysis against the Plan's five objectives, not incidental material (paras 17 and 18). The finding is that the Department took all reasonable steps to find documents within that scope (para 19). The decision records that the applicant's concerns about the Department's monitoring and oversight functions fall outside the scope of the IC review (footnote 6). It makes no finding on whether the Plan was implemented.
+The decision treats the request as one for a report involving commentary and analysis against the Plan's five objectives, not incidental material (paras 17 and 18). The finding is that the Department took all reasonable steps to locate other documents relevant to the request, and that documents cannot be found or do not exist (para 19). The decision records that the applicant's concerns about the Department's monitoring and oversight functions fall outside the scope of the IC review (footnote 6). It makes no finding on whether the Plan was implemented.
 
 ### Evidentiary Significance
 
