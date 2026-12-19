@@ -65,6 +65,7 @@
 - README: added the TGA's Senate assurance of compliance documentation to Key Finding 2, with the audit's finding that it could not be verified.
 - README, TIMELINE, blockchain and archival verification records and the Senate 24 March 2026 folder: refined the wording on the National Library's selection of the audit and on its citation in the Senate to state what each records.
 - README and the Senate 24 March 2026 folder: stated that the senator's own statements in the speech are not findings of the audit.
+- README and timeline: refined the description of the Sparke Helmore case note.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 
 ### Publications
