@@ -18,9 +18,15 @@ This folder contains decisions and material from the Office of the Australian In
 
 The OAIC accepted the Department's sample TRIM searches (September 2024, eight search terms, two senior TGA officers) and found the Department took "all reasonable steps" under s24A of the FOI Act, concluding that documents within the scope of the request "cannot be found or do not exist." [TGA submission to OAIC (MR22/00538, Sept 2024, redacted)](tga-submission-oaic-mr22-00538-sept-2024-redacted.pdf)
 
+The decision was made by Rocelle Ago, General Manager FOI Case Management, as delegate of the Information Commissioner under s 55K. During the review the OAIC issued a direction and notice to the Department requesting evidence of its searches and requiring further searches (para 14). The Department's response recorded the persons consulted, the dates, locations and terms searched, the outcomes, and the reasons no relevant documents were found (paras 15 and 16).
+
+### Scope of the decision
+
+The decision treats the request as one for a report involving commentary and analysis against the Plan's five objectives, not incidental material (paras 17 and 18). The finding is that the Department took all reasonable steps to find documents within that scope (para 19). The decision records that the applicant's concerns about the Department's monitoring and oversight functions fall outside the scope of the IC review (footnote 6). It makes no finding on whether the Plan was implemented.
+
 ### Evidentiary Significance
 
-The OAIC decision confirms at administrative law level that the implementation report requested under FOI 3643 cannot be found or does not exist. This is an independent government determination, not an audit conclusion. Independent legal analysis by [Sparke Helmore (11 May 2025)](../../../reference-documents/sparke-helmore-auq-dhac-foi-case-note.pdf)
+The OAIC decision confirms at administrative law level that the implementation report requested under FOI 3643 cannot be found or does not exist. This is an independent government determination, not an audit conclusion. Sparke Helmore published a case note on the decision ([11 May 2025](../../../reference-documents/sparke-helmore-auq-dhac-foi-case-note.pdf)), reporting the search evidence and the finding.
 
 ### The Department's September 2024 search tables
 
@@ -32,5 +38,5 @@ Attachment B and parts of Attachment A are scanned images in the PDF.
 
 ---
 
-**Last Updated:** 6 December 2026  
+**Last Updated:** 19 December 2026  
 **Licence:** CC BY 4.0
