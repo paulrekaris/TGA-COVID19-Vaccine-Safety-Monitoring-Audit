@@ -22,13 +22,14 @@ Peer-reviewed analysis of Australia's vaccine pharmacovigilance system from 2009
 
 ## Sparke Helmore Legal Case Note
 
-Independent legal analysis of OAIC Decision [2025] AICmr 54 ('AUQ' and Department of Health and Aged Care (Freedom of Information)).
+Case note on OAIC Decision [2025] AICmr 54 ('AUQ' and Department of Health and Aged Care (Freedom of Information)).
 
-Published by Sparke Helmore Lawyers, 11 May 2025.
+Published by Sparke Helmore Lawyers, 11 May 2025. After correspondence with the audit author on 11 and 12 December 2025 about its description of the request, the firm confirmed it was updating the note to better reflect the content of the request.
 
-Confirms the administrative law finding that TGA took "all reasonable steps" under s24A of the FOI Act and that the requested implementation documentation "cannot be found or [does] not exist." Provides independent legal validation of the OAIC decision cited throughout this audit.
+Reports the finding that the Department took "all reasonable steps" under s24A of the FOI Act, and the search records the Department supplied. The finding that the requested report "cannot be found or do not exist" is in the decision itself (paras 6 and 19). The note summarises the decision and does not test it.
 
-**File:** [sparke-helmore-auq-dhac-foi-case-note.pdf](sparke-helmore-auq-dhac-foi-case-note.pdf)
+**File (captured 11 December 2025, before the update):** [sparke-helmore-auq-dhac-foi-case-note.pdf](sparke-helmore-auq-dhac-foi-case-note.pdf)  
+**File (updated version, captured 19 December 2026):** [sparke-helmore-auq-dhac-foi-case-note-updated-2026-12-19.pdf](sparke-helmore-auq-dhac-foi-case-note-updated-2026-12-19.pdf)
 
 ---
 
@@ -64,5 +65,5 @@ Internal analytical document examining governance failure patterns relevant to t
 
 ---
 
-**Last Updated:** 19 November 2026  
+**Last Updated:** 19 December 2026  
 **Licence:** CC BY 4.0
