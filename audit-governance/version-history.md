@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 19 December 2026
+**Last updated:** 20 December 2026
 
 
 ---
@@ -68,6 +68,7 @@
 - README, FAQ and timeline: refined the description of the Sparke Helmore case note.
 - Reference documents and OAIC MR22/00538 folder: refined the description of the Sparke Helmore case note and recorded the firm's update to it.
 - OAIC MR22/00538 folder: added the OAIC's direction and notice, the scope of the request and the scope limit on oversight concerns, and refined the Sparke Helmore reference.
+- Reference documents: kept the updated Sparke Helmore case note and removed the superseded earlier copies.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 
 ### Publications
