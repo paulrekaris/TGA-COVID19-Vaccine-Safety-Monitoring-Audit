@@ -1028,7 +1028,7 @@ Updates occur as new official documents (e.g., FOI, OAIC material) or substantiv
 
 ## About the Author
 
-Paul Rekaris [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-green.svg)](https://orcid.org/0009-0000-1338-9578) is a policy and governance professional with over 30 years' experience across government, higher education and financial services. Based in Melbourne, Australia, he has worked in public policy, strategy, regulatory analysis, technology governance, financial risk and compliance.
+Paul Rekaris is a policy and governance professional with over 30 years' experience across government, higher education and financial services. Based in Melbourne, Australia, he has worked in public policy, strategy, regulatory analysis, technology governance, financial risk and compliance.
 
 His professional experience includes:
 
@@ -1039,6 +1039,8 @@ His professional experience includes:
 Since 2022, he has undertaken independent public-interest research into regulatory accountability. He developed the open-source Regulatory Accountability Audit Framework, drawing on ISO 19011 and Australian National Audit Office guidance, to assess whether public institutions deliver on their stated commitments and whether delivery can be independently verified from documentary evidence. He applied it in this self-funded, independent audit of the Therapeutic Goods Administration's enhanced monitoring of COVID-19 vaccine safety.
 
 He holds undergraduate and postgraduate qualifications in business and economics.
+
+**ORCID:** [https://orcid.org/0009-0000-1338-9578](https://orcid.org/0009-0000-1338-9578)
 
 ## Conflicts of Interest
 
