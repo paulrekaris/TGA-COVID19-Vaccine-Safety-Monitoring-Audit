@@ -1032,9 +1032,7 @@ Paul Rekaris [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578
 
 His professional experience includes preparing evidence-based submissions to state cabinet on infrastructure, energy, procurement, finance and regulation; developing procurement reform and eProcurement initiatives to increase competition in the government procurement market; authoring information security governance frameworks across 1,600 schools; designing a facilities maintenance monitoring system and its compliance framework; conducting sovereign and cross-border credit risk assessments for a major bank; and producing more than 100 independent policy costings for parliamentarians.
 
-Since 2022, he has undertaken independent public-interest research into regulatory accountability. He developed the open-source Regulatory Accountability Audit Framework, drawing on ISO 19011 and Australian National Audit Office guidance, to assess whether public institutions deliver on their stated commitments and whether delivery can be independently verified from documentary evidence.
-
-He applied the framework in a self-funded, independent documentary audit of the Therapeutic Goods Administration's COVID-19 Vaccine Safety Monitoring Plan. The audit assessed 19 planned outputs and has been cited in Australian Senate proceedings. The audit and its supporting evidence are openly available on SSRN and Harvard Dataverse.
+Since 2022, he has undertaken independent public-interest research into regulatory accountability. He developed the open-source Regulatory Accountability Audit Framework, drawing on ISO 19011 and Australian National Audit Office guidance, to assess whether public institutions deliver on their stated commitments and whether delivery can be independently verified from documentary evidence, and applied it in this self-funded, independent audit of the TGA's enhanced monitoring of COVID-19 vaccine safety.
 
 He holds postgraduate and undergraduate qualifications in business and economics.
 
