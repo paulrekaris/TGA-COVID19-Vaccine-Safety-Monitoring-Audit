@@ -31,7 +31,7 @@ Some documents serve both functions; classification reflects their primary role 
 All locally archived materials are additionally protected through:
 
 * Bitcoin timestamping (cryptographic proof of existence)
-* Arweave permanent storage (censorship-resistant archiving)
+* Arweave decentralised storage
 * Internet Archive snapshots (web presence verification)
 * Zenodo DOI archiving (persistent scholarly preservation)
 
@@ -93,6 +93,6 @@ Standard data management principles support the appropriate preservation and man
 ---
 
 **Document Version:** 1.0       
-**Last Updated:** 11 September 2026          
+**Last Updated:** 20 December 2026          
 
 **Licence:** CC BY 4.0

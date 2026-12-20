@@ -26,7 +26,7 @@
 
 - [Visual Summary: One-Page Audit Methodology Flowchart](analysis/tga-audit-one-page-flowchart.pdf) – Visual overview of the audit process, evidence hierarchy, and key findings.
 
-- [Open Review Architecture](audit-governance/open-review-architecture.md) — How this audit achieves accountability through public, forkable, permanently archived methodology in place of traditional closed peer review.
+- [Open Review Architecture](audit-governance/open-review-architecture.md) — How this audit achieves accountability through public, forkable, archived methodology in place of traditional closed peer review.
 
 - [Audit Review and Improvement Log](audit-governance/audit-review-and-improvement-log.md) — Review decisions made after publication that affected ratings, with the evidence behind each and what stayed unchanged.
 
@@ -153,7 +153,7 @@ Enhanced monitoring was presented in the relevant policy and regulatory material
 
 **OSINT Methodology** - Systematic evidence collection from publicly accessible sources following established open-source intelligence principles. 
 
-**Open Access** - CC BY 4.0 licence; permanent archives via Zenodo DOIs, Harvard Dataverse, Mendeley Data, GitHub, and Arweave.
+**Open Access** - CC BY 4.0 licence; long-term archives via Zenodo DOIs, Harvard Dataverse, Mendeley Data, GitHub, and Arweave.
 
 > **Provenance and Authenticity Statement**: This audit preserves a verifiable record of what could be independently established about the implementation of Australia's COVID-19 vaccine safety monitoring framework at a specific point in time, using only public accountability mechanisms. To ensure the integrity and historical persistence of that record, the audit's core artefacts and findings have been cryptographically timestamped and anchored to a public blockchain. This provides an immutable reference point, allowing future reviewers—including courts, inquiries, and researchers—to determine what evidence was publicly available, in what form, and at what time, independent of subsequent institutional reinterpretation, record reconstruction or changes to public accessibility.
 >
@@ -618,7 +618,7 @@ This audit begins with a gap that defines its entire scope: The TGA’s Plan set
 
 For private citizens with limited resources, funding, and investigative powers, this creates an impossible research challenge. Yet patterns emerge that demand explanation—even when definitive proof remains beyond citizen reach.
 
-This audit employs transparent methodology: open access, version control, responsiveness to correction, permanent archive, and explicit limitations. It acknowledges inherent uncertainties while demonstrating what can be verified from outside the black box. [Read more: Black Box Governance](reference-documents/black-box-governance.md)
+This audit employs transparent methodology: open access, version control, responsiveness to correction, long-term archive, and explicit limitations. It acknowledges inherent uncertainties while demonstrating what can be verified from outside the black box. [Read more: Black Box Governance](reference-documents/black-box-governance.md)
 
 ## ANAO Audit History and the Pharmacovigilance Gap
 
@@ -913,12 +913,12 @@ The audit is disseminated via a green open access pathway<sup>1</sup> with all m
 
 - Independent verification of all claims
 - Reproducible and inspectable research methods
-- Permanent public accessibility
+- Long-term public accessibility
 - No barriers to scrutiny or reuse
 
 This approach aligns regulatory accountability work with open science principles. All findings are transparent, reproducible, and falsifiable through independent verification.
 
-The audit's open review architecture — public version control, forkability, permanent archiving, and continuous public scrutiny — is documented in the [Open Review Architecture](audit-governance/open-review-architecture.md) page.
+The audit's open review architecture — public version control, forkability, long-term archiving, and continuous public scrutiny — is documented in the [Open Review Architecture](audit-governance/open-review-architecture.md) page.
 
 **References:**
 
@@ -1089,12 +1089,12 @@ For detailed version history and changelog, see [Version History](audit-governan
 
 **Full blockchain and archival verification documentation:** [Blockchain and Archival Verification Records](blockchain-and-archival-verification/README.md)
 
-This audit has been permanently archived and cryptographically timestamped:
+This audit has been archived on several platforms and cryptographically timestamped:
 
 - **National Library of Australia**: [NED476889S65171](https://nla.gov.au/nla.obj-4238332288) (Legal deposit, [AWA archived](https://webarchive.nla.gov.au/tep/221557), discoverable via [Trove](https://trove.nla.gov.au/))
 
 - **Zenodo Archive:** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17731054-blue)](https://doi.org/10.5281/zenodo.17731054)  
-  Permanent academic archive with CERN backing
+  Long-term academic archive with CERN backing
 
 - **Harvard Dataverse:** [10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ)  
   Harvard University research data repository; DOI-registered scholarly dataset archive  
@@ -1114,7 +1114,7 @@ This audit has been permanently archived and cryptographically timestamped:
 
 - **Internet Archive:** [Full Repository (v1.9.7)](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7) | [Audit Report PDF](https://archive.org/details/documentation-gap-analysis-audit-report_202610) | [Web Snapshots](https://web.archive.org/web/*/github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit*) Complete archive and dated snapshots proving public web presence
 
-The archival stack was designed to ensure dissemination, reproducibility, and national permanence. The rationale is documented in the [Permanent Archive README](blockchain-and-archival-verification/README.md#rationale-for-platform-selection).  
+The archival stack was designed to support dissemination, reproducibility and national long-term preservation. The rationale is documented in the [Permanent Archive README](blockchain-and-archival-verification/README.md#rationale-for-platform-selection).  
 
 These archival records are snapshots, refreshed at major releases where practicable. The repository and its version history are the current record. See the [update policy](blockchain-and-archival-verification/README.md#update-policy).
 

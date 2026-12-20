@@ -65,7 +65,7 @@ The design has limits:
 
 ## Rationale for Platform Selection
 
-Archival platforms were selected across three functional categories to prevent a single point of failure and to ensure dissemination, reproducibility, and national permanence. Together they form a multi-layer stack that meets academic standards while supporting verification of each release.
+Archival platforms were selected across three functional categories to prevent a single point of failure and to support dissemination, reproducibility, and national long-term preservation. Together they form a multi-layer stack that meets academic standards while supporting verification of each release.
 
 The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuff Safe")⁴, the long-established digital preservation practice of keeping many copies in separate places so that no single archive, platform or jurisdiction is a single point of failure for material of enduring public significance.
 
