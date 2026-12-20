@@ -6,7 +6,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17731054-blue)](https://doi.org/10.5281/zenodo.17731054) [![Harvard Dataverse](https://img.shields.io/badge/Harvard%20Dataverse-10.7910%2FDVN%2FBDKZQJ-A51C30?labelColor=A51C30)](https://doi.org/10.7910/DVN/BDKZQJ) [![SSRN Author Page](https://img.shields.io/badge/SSRN-Author%20Page-0a4d8c?labelColor=0a4d8c)](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=10574598) [![SocArXiv](https://img.shields.io/badge/SocArXiv-10.31235%2Fosf.io%2Fsb4gz-C0392B?labelColor=C0392B)](https://osf.io/preprints/socarxiv/sb4gz) [![Mendeley Data](https://img.shields.io/badge/Mendeley%20Data-10.17632%2Fy5wmt6f8j9-000000?labelColor=000000&color=000000)](https://doi.org/10.17632/y5wmt6f8j9) 
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-green.svg)](https://orcid.org/0009-0000-1338-9578) [![CC BY 4.0](https://i.creativecommons.org/l/by/4.0/80x15.png)](http://creativecommons.org/licenses/by/4.0/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-green.svg)](https://orcid.org/0009-0000-1338-9578) [![About the Author](https://img.shields.io/badge/About-the%20Author-green.svg)](#about-the-author) [![CC BY 4.0](https://i.creativecommons.org/l/by/4.0/80x15.png)](http://creativecommons.org/licenses/by/4.0/)
 
 [![Version](https://img.shields.io/static/v1?label=Version&message=v1.9.7&color=blue)](audit-governance/version-history.md) [![Download ZIP](https://img.shields.io/badge/⬇️%20Download%20Latest%20ZIP%20File-blue?style=flat)](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/archive/refs/heads/main.zip) [![GitHub last commit](https://img.shields.io/github/last-commit/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit)](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/commits/main)
 
@@ -122,6 +122,7 @@ This repository has been accepted for preservation by the National Library of Au
   - [Peer-Review Status](#peer-review-status)
   - [Accuracy and Good Faith](#accuracy-and-good-faith)
   - [Living Document](#living-document)
+  - [About the Author](#about-the-author)
   - [Conflicts of Interest](#conflicts-of-interest)
   - [Use of AI Tools](#use-of-ai-tools)
   - [Legal Disclaimer](#legal-disclaimer)
@@ -1024,6 +1025,18 @@ This analysis is accurate to the best of the author’s knowledge. Given the vol
 ## Living Document
 
 Updates occur as new official documents (e.g., FOI, OAIC material) or substantive feedback become available, with transparent version history via GitHub tags/releases.
+
+## About the Author
+
+Paul Rekaris [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-green.svg)](https://orcid.org/0009-0000-1338-9578) is a senior policy and governance professional with over 30 years' experience across government, higher education and financial services. Based in Melbourne, Australia, his career spans public policy, strategy, regulatory analysis, technology governance, financial risk and compliance. His work has focused on improving institutional performance, reducing organisational risk and addressing complex policy and governance challenges.
+
+His professional experience includes preparing evidence-based submissions to state cabinet on infrastructure, energy, procurement, finance and regulation; developing information security governance frameworks across 1,600 schools; conducting sovereign and cross-border credit risk assessments for a major bank; and preparing more than 100 independent policy costings for parliamentarians.
+
+Since 2022, he has undertaken independent public-interest research into regulatory accountability. He developed the open-source Regulatory Accountability Audit Framework, drawing on ISO 19011 and Australian National Audit Office guidance, to assess whether public institutions deliver on their stated commitments and whether delivery can be independently verified from documentary evidence.
+
+He applied the framework in a self-funded, independent documentary audit of the Therapeutic Goods Administration's COVID-19 Vaccine Safety Monitoring Plan. The audit assessed 19 planned outputs and has been cited in Australian Senate proceedings. The audit and its supporting evidence are openly available on SSRN and Harvard Dataverse.
+
+He holds postgraduate and undergraduate qualifications in business and economics.
 
 ## Conflicts of Interest
 
