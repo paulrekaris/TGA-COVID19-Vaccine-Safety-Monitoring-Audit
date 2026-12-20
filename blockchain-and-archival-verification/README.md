@@ -24,6 +24,7 @@ This audit is protected by multiple verification and archival methods including 
 
 ## Table of Contents
 
+- [Purpose and limits of the archival method](#purpose-and-limits-of-the-archival-method)
 - [Rationale for Platform Selection](#rationale-for-platform-selection)
 - [National Library of Australia – National edeposit (NED)](#national-library-of-australia--national-edeposit-ned)
 - [National Library of Australia – Australian Web Archive (AWA)](#national-library-of-australia--australian-web-archive-awa)
@@ -41,6 +42,25 @@ This audit is protected by multiple verification and archival methods including 
 - [Combined Verification](#combined-verification)
 - [Update Policy](#update-policy)
 
+
+## Purpose and limits of the archival method
+
+The method has no single point of failure, because each risk below is covered by more than one layer. This is consistent with ISO 15489-1:2016 (records that stay authentic, reliable, intact and usable) and the LOCKSS principle of keeping many copies. The audit makes findings about a public regulator, so a reader testing them needs to know which version said what and that it has not changed since. Checking a release needs only the release file and its timestamp proof.
+
+The archive addresses five risks:
+
+- **Platform failure.** The audit is held on independent platforms: GitHub, Zenodo, Harvard Dataverse, Mendeley Data, SSRN and SocArXiv.
+- **Loss in one country.** Copies sit in Australia (National Library of Australia), the United States (Harvard Dataverse, Internet Archive), Europe (Zenodo, Software Heritage) and the Netherlands (DANS, for Mendeley Data).
+- **Alteration or backdating, including by rewriting repository history.** Releases 1.9.2 and 1.9.7 carry SHA-256 hashes and Bitcoin OpenTimestamps proofs, with an Arweave copy of the archive.
+- **Disputes over which version said what.** Ratings changed between releases, so each release is dated and versioned.
+- **Loss of the evidence.** The repository holds the primary sources and Harvard Dataverse holds the coded register.
+
+The design has limits:
+
+- A timestamp shows that a file existed in a given form on a given date. It does not show that the ratings are correct.
+- Each timestamp covers one release only.
+- Records are snapshots with no guarantee of future availability. Several copies reduce the risk of loss without removing it.
+- Independent scrutiny comes from review, not from preservation.
 
 ## Rationale for Platform Selection
 

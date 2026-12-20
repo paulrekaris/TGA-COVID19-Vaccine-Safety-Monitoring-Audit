@@ -70,7 +70,7 @@
 - OAIC MR22/00538 folder: added the OAIC's direction and notice, the scope of the request and the scope limit on oversight concerns, and refined the Sparke Helmore reference.
 - Reference documents: kept the updated Sparke Helmore case note and removed the superseded earlier copies.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
-- Blockchain and archival verification records: refined wording on what the archive layers guarantee.
+- Blockchain and archival verification records: refined wording on what the archive layers guarantee and added a purpose and limits section.
 
 ### Publications
 
