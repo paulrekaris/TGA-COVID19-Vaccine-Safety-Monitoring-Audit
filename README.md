@@ -1028,7 +1028,7 @@ Updates occur as new official documents (e.g., FOI, OAIC material) or substantiv
 
 ## About the Author
 
-Paul Rekaris is a Melbourne-based policy and governance professional with over 30 years' experience across government, higher education and financial services, spanning public policy, regulatory analysis, technology governance, financial risk and compliance. Since 2022 he has undertaken independent public-interest research into regulatory accountability, developing the open-source Regulatory Accountability Audit Framework used in this audit. He holds qualifications in business and economics.
+Paul Rekaris is a Melbourne-based policy and governance professional with over 30 years' experience across government, higher education and financial services, spanning public policy, regulatory analysis, technology governance, financial risk and compliance. His work includes organisation-wide information security policy, compliance frameworks and risk management. Since 2022 he has undertaken independent public-interest research into regulatory accountability, developing the open-source Regulatory Accountability Audit Framework used in this audit. He holds qualifications in business and economics.
 
 **ORCID:** [https://orcid.org/0009-0000-1338-9578](https://orcid.org/0009-0000-1338-9578)
 
