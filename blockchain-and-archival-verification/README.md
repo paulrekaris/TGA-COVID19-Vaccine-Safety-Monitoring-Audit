@@ -25,7 +25,7 @@ This audit is protected by multiple verification and archival methods including 
 ## Table of Contents
 
 - [Purpose and limits of the archival method](#purpose-and-limits-of-the-archival-method)
-  - [Case study: repository policy as a risk to the record](#case-repository-policy-as-a-risk-to-the-record)
+- [Case study: repository policy as a risk to the record](#case-study-repository-policy-as-a-risk-to-the-record)
 - [Rationale for Platform Selection](#rationale-for-platform-selection)
 - [National Library of Australia – National edeposit (NED)](#national-library-of-australia--national-edeposit-ned)
 - [National Library of Australia – Australian Web Archive (AWA)](#national-library-of-australia--australian-web-archive-awa)
@@ -65,7 +65,7 @@ The design has limits:
 - Independent scrutiny comes from review, not from preservation.
 - Repository terms can reserve the right to remove deposited content at any time⁸, so a DOI on any one platform is not guaranteed. Each platform also applies its own rules on identifiers, duplicate deposits, licensing and metadata, and may apply them after a record is published.
 
-### Case study: repository policy as a risk to the record
+## Case study: repository policy as a risk to the record
 
 > In late 2026, a repository holding a research dataset notified this depositor that the record breached its terms and would be removed. The record had already been cited and indexed elsewhere, meaning its removal risked breaking established links. This depositor sought a review, and the record was retained following negotiation with repository staff and agreement on a practical solution.
 >
