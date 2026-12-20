@@ -20,7 +20,6 @@ This audit is protected by multiple verification and archival methods including 
 | Reproducibility and version control  | Transparency and independent replication, and version history | GitHub | Can the methodology be traced and replicated? |
 | Long-term preservation | Protection against loss or suppression | NLA, Internet Archive, Software Heritage | Will it survive platform failure? |
 | Cryptographic verification | Proof of existence and integrity | Bitcoin OpenTimestamps, Arweave | Did it exist at a specific point in time? |
-| Independent scholarly scrutiny | Evaluation by subject-matter experts | Journal peer review | Is the work sufficiently rigorous? |
 
 
 ## Table of Contents
@@ -45,7 +44,7 @@ This audit is protected by multiple verification and archival methods including 
 
 ## Rationale for Platform Selection
 
-Archival platforms were selected across three functional categories to prevent a single point of failure and to ensure dissemination, reproducibility, and national permanence. Together they form a multi-layer stack that meets academic standards while providing forensic-grade audit verification appropriate for critical regulatory accountability research — and maximum amplification of findings.
+Archival platforms were selected across three functional categories to prevent a single point of failure and to ensure dissemination, reproducibility, and national permanence. Together they form a multi-layer stack that meets academic standards while supporting verification of each release.
 
 The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuff Safe") — the established digital preservation standard that no single archive, platform, or jurisdiction should be a single point of failure for material of enduring public significance.
 
@@ -55,17 +54,17 @@ The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuf
 
 **Reproducibility and Archiving**
 - **GitHub**: Live repository hosting complete methodology, evidence, and data for independent replication
-- **Zenodo**: CERN-backed permanent archive; assigns versioned DOIs enabling precise academic citation; concept DOI captures all versions
+- **Zenodo**: CERN-backed long-term archive; assigns versioned DOIs enabling precise academic citation; concept DOI captures all versions
 - **Harvard Dataverse**: Harvard University research data repository; DOI-registered scholarly dataset archive supporting long-term preservation, discoverability, citation, and reproducibility
-- **Mendeley Data**: Elsevier dataset repository powered by Digital Commons Data; DOI-supported, archived in perpetuity by DANS (Dutch national research data repository, Royal Netherlands Academy of Arts and Sciences); FAIR data principles; companion dataset to SSRN preprint
+- **Mendeley Data**: Elsevier dataset repository powered by Digital Commons Data; DOI-supported, preserved long term by DANS (Dutch national research data repository, Royal Netherlands Academy of Arts and Sciences); FAIR data principles; companion dataset to SSRN preprint
 
 **National Permanence and Decentralised Verification**
 - **National Library of Australia (AWA)**: Legal deposit confirming heritage preservation as a significant Australian policy publication
 - **Internet Archive**: International web preservation via direct upload and Wayback Machine snapshots
-- **Arweave**: Permanent decentralised blockchain storage; cryptographically immutable
-- **Bitcoin timestamp**: OpenTimestamps OP_RETURN transaction; immutable proof-of-existence on the world's most secure blockchain
+- **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded
+- **Bitcoin timestamp**: OpenTimestamps OP_RETURN transaction; proof of existence recorded on the Bitcoin blockchain
 
-The blockchain and decentralised storage layers provide tamper-proof verification aligned with OSINT methodology, the ISO 19011 evidence-based approach, and ISO 15489-1:2016 records management principles — ensuring findings remain permanently accessible and independently verifiable regardless of institutional pressure or platform failure.
+The blockchain and decentralised storage layers provide tamper-evident verification aligned with OSINT methodology, the ISO 19011 evidence-based approach, and ISO 15489-1:2016 records management principles — so that each release can be independently verified and no single platform failure removes the record.
 
 ---
 
@@ -143,7 +142,7 @@ National edeposit fulfils Commonwealth digital legal deposit requirements. Regis
 
 ### Significance
 
-AWA is a selective web archive operated by the National Library of Australia. The NLA selects content according to collection policies and priorities for material of national relevance and significance. Selection for AWA archiving means the Library chose to preserve this audit as part of Australia's national information heritage. Archival capture ensures long-term public access to the evidence, methodology, and findings independent of third-party platforms.
+AWA is a selective web archive operated by the National Library of Australia. The NLA selects content according to collection policies and priorities for material of national relevance and significance. Selection for AWA archiving means the Library chose to preserve this audit as part of Australia's national information heritage. Archival capture supports long-term public access to the evidence, methodology, and findings independent of third-party platforms.
 
 ### Access
 
@@ -165,7 +164,7 @@ AWA is a selective web archive operated by the National Library of Australia. Th
 
 ### Significance
 
-Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed permanent archiving for research outputs of all kinds. The repository is linked directly to GitHub, enabling automatic archiving of each release with a versioned DOI. As the primary citable identifier for this audit, the Zenodo DOI ensures permanent, stable academic referencing independent of any single platform. CERN backing provides institutional credibility and long-term preservation guarantees. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a permanent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
+Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed long-term archiving for research outputs of all kinds. The repository is linked directly to GitHub, enabling automatic archiving of each release with a versioned DOI. As the primary citable identifier for this audit, the Zenodo DOI provides stable academic referencing independent of any single platform. CERN backing provides institutional credibility and a long-term preservation commitment. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a permanent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
 
 ### Access
 
@@ -186,7 +185,7 @@ Zenodo is a general-purpose open research repository operated by CERN and develo
 
 ### Significance
 
-Harvard Dataverse is a research data repository run by Harvard University’s Institute for Quantitative Social Science and open to researchers worldwide. It provides DOI-backed archival preservation, citation infrastructure, metadata indexing, and long-term public access for research datasets. Publication in Harvard Dataverse supports transparency, reproducibility, discoverability, and independent verification of the audit evidence base. The repository forms part of the project’s multi-layer preservation architecture built around the LOCKSS principle (“Lots of Copies Keep Stuff Safe”), ensuring that the underlying implementation and governance dataset remains permanently accessible independent of any single platform or jurisdiction.
+Harvard Dataverse is a research data repository run by Harvard University’s Institute for Quantitative Social Science and open to researchers worldwide. It provides DOI-backed archival preservation, citation infrastructure, metadata indexing, and long-term public access for research datasets. Publication in Harvard Dataverse supports transparency, reproducibility, discoverability, and independent verification of the audit evidence base. The repository forms part of the project’s multi-layer preservation architecture built around the LOCKSS principle (“Lots of Copies Keep Stuff Safe”), so that the evidence register and coded findings stay accessible if any single platform or jurisdiction fails.
 
 ### Access
 
@@ -257,7 +256,7 @@ SocArXiv is an open access preprint platform for the social sciences operated by
 
 ### Significance
 
-Mendeley Data is Elsevier's dataset repository. It holds the companion dataset to the SSRN preprint, is DOI-supported, and is archived in perpetuity by DANS.
+Mendeley Data is Elsevier's dataset repository. It holds the companion dataset to the SSRN preprint, is DOI-supported, and is preserved long term by DANS.
 
 ### Access
 
@@ -305,7 +304,7 @@ The catalogue holds metadata only and links to the host repository. The listing 
 **Verification Screenshot:** [View](bitcoin-timestamp-verification-2026-03-29.png)
 
 ### Significance
-Bitcoin blockchain timestamps provide cryptographically immutable proof that this audit existed in its verified form at a specific point in time. Unlike institutional archives, the record can only be altered through consensus of the entire distributed network — making it particularly appropriate for regulatory accountability research where institutional pressure on evidence is a documented risk.
+Bitcoin blockchain timestamps provide cryptographically immutable proof that this audit existed in its verified form at a specific point in time. Unlike institutional archives, a timestamp cannot practically be altered after the fact, because that would require rewriting the Bitcoin blockchain, which makes it suitable for proving that a release existed in a given form on a given date.
 
 ### Verification 
 **Version 1.9.7**
@@ -331,7 +330,7 @@ Bitcoin blockchain timestamps provide cryptographically immutable proof that thi
 **Transaction ID:** `0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc`   
 **File:** TGA-COVID19-Vaccine-Safety-Monitoring-Audit-1.9.7.zip   
 **Size:** 66.15 MiB (69.4 MB)   
-**Status:** CONFIRMED — permanent and publicly retrievable   
+**Status:** CONFIRMED — publicly retrievable   
 
 Retrieve via [turbo-gateway](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc) or [arweave.net](https://arweave.net/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc). 
 
@@ -344,7 +343,7 @@ Transaction independently verified via ViewBlock explorer ([screenshot](arweave-
 **Transaction ID:** `TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps`   
 **File:** TGA-COVID19-Vaccine-Safety-Monitoring-Audit-v1.9.2.zip   
 **Size:** 64.44 MB   
-**Status:** CONFIRMED — permanent and publicly retrievable   
+**Status:** CONFIRMED — publicly retrievable   
 
 Retrieve via [turbo-gateway](https://turbo-gateway.com/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps) or [arweave.net](https://arweave.net/TNVdy5y__FCWRvXA1pBTQQ-kEBJfG-SOdb7JEmnbeps). 
 
@@ -353,7 +352,7 @@ Verify on-chain: [ViewBlock](https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pB
 Transaction independently verified via ViewBlock explorer ([screenshot](arweave-transaction-verification-2026-03-29.png)) on 29 March 2026 (block 1,884,750; 1,468 confirmations as at that date).
 
 ### Significance   
-Arweave provides permanent, immutable storage of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
+Arweave provides decentralised storage, designed for long-term retention, of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
 
 ### Access   
 **Current Version (v1.9.7)**      
@@ -465,14 +464,14 @@ The revision identifier is the git commit hash. Compare it with commit aeeb66f o
 This audit is protected by multiple independent verification methods:
 
 - **National Library of Australia:** Official Australian Government archive with legal deposit registration and selective historical web archiving (AWA)
-- **Zenodo:** DOI-backed permanent academic archive: 10.5281/zenodo.17731054
+- **Zenodo:** DOI-backed academic archive: 10.5281/zenodo.17731054
 - **Harvard Dataverse:** Harvard University research data repository supporting long-term preservation, citation, and reproducibility: https://doi.org/10.7910/DVN/BDKZQJ  
 - **SSRN:** Academic preprint repository; registered by ORCID: https://ssrn.com/abstract=6333058  
 - **Mendeley Data:** Companion dataset repository; Elsevier ecosystem; long-term archiving by DANS: https://data.mendeley.com/datasets/y5wmt6f8j9  
 - **SocArXiv – OSF Preprints (Social Sciences):** Social science preprint repository; registered by ORCID: https://doi.org/10.31235/osf.io/sb4gz_v13  
 - **NIH National Library of Medicine Dataset Catalog:** lists the Zenodo, Mendeley Data and Harvard Dataverse records of the audit (metadata only)
 - **Bitcoin:** Cryptographic timestamp proving existence on 3 December 2026 (block 978564)
-- **Arweave:** Permanent storage ensuring file accessibility forever
+- **Arweave:** Decentralised storage of the release file, retrievable by anyone to check the timestamp
 - **Internet Archive:** Web presence verification with dated snapshots, and preservation copies of the repository and audit report (both updated 7 December 2026)
 - **Software Heritage:** holds a capture of the repository and its history at revision aeeb66f, taken 7 December 2026
 - **GitHub:** Public version control with complete history
@@ -497,7 +496,7 @@ The repository supports long-term preservation and reproducibility consistent wi
 
 https://www.nhmrc.gov.au/about-us/publications/australian-code-responsible-conduct-research-2018
 
-Together, the technical preservation layers ensure the audit cannot be suppressed, altered, backdated, or disappeared.
+Together, the layers make it difficult to remove, alter or backdate the audit without detection.
 
 ## Update Policy
 
@@ -505,4 +504,4 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 19 December 2026
+**Last updated:** 20 December 2026
