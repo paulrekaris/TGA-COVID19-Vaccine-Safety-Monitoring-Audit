@@ -71,6 +71,7 @@
 - Reference documents: kept the updated Sparke Helmore case note and removed the superseded earlier copies.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 - Blockchain and archival verification records: refined wording on what the archive layers guarantee, added a purpose and limits section, refined the LOCKSS and OAIS descriptions and added a references section.
+- Version control policy: refined the Arweave Yellow Paper reference to list all authors and note its draft status.
 
 ### Publications
 

@@ -254,7 +254,7 @@ Version history combined with OSINT documentation enables accountability infrast
 
 15. Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System*. <https://bitcoin.org/bitcoin.pdf>
 
-16. Williams, S. (2018). *Arweave Yellow Paper*. <https://www.arweave.org/yellow-paper.pdf>
+16. Williams, S., Diordiiev, V., Berman, L., Raybould, I., & Uemlianin, I. (n.d.). *Arweave: A protocol for economically sustainable information permanence* (Yellow Paper, draft 1). <https://arweave.org/yellow-paper.pdf>
 
 17. Internet Archive. (2024). Wayback Machine. <https://web.archive.org/>
     
@@ -290,6 +290,6 @@ Version history combined with OSINT documentation enables accountability infrast
 
 29. The Turing Way Community. (n.d.). *Citable versioning*. <https://book.the-turing-way.org/communication/citable/citable-versioning>
 
-**Last updated**: 12 December 2026
+**Last updated**: 20 December 2026
 
 [↑ Back to top](#table-of-contents)
