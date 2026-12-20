@@ -1028,13 +1028,17 @@ Updates occur as new official documents (e.g., FOI, OAIC material) or substantiv
 
 ## About the Author
 
-Paul Rekaris [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-green.svg)](https://orcid.org/0009-0000-1338-9578) is a senior policy and governance professional with over 30 years' experience across government, higher education and financial services. Based in Melbourne, Australia, his career spans public policy, strategy, regulatory analysis, technology governance, financial risk and compliance. His work has focused on improving institutional performance, reducing organisational risk and addressing complex policy and governance challenges.
+Paul Rekaris [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-green.svg)](https://orcid.org/0009-0000-1338-9578) is a senior policy and governance professional with over 30 years' experience across government, higher education and financial services. Based in Melbourne, Australia, he has a career spanning public policy, strategy, regulatory analysis, technology governance, financial risk and compliance. His work has focused on improving institutional performance, reducing organisational risk and addressing complex policy and governance challenges.
 
-His professional experience includes preparing evidence-based submissions to state cabinet on infrastructure, energy, procurement, finance and regulation; developing procurement reform and eProcurement initiatives to increase competition in the government procurement market; authoring information security governance frameworks across 1,600 schools; designing a facilities maintenance monitoring system and its compliance framework; managing governance for senior university committees and reviewing IT and capital projects; conducting sovereign and cross-border credit risk assessments for a major bank; and producing more than 100 independent policy costings for parliamentarians.
+His professional experience includes:
 
-Since 2022, he has undertaken independent public-interest research into regulatory accountability. He developed the open-source Regulatory Accountability Audit Framework, drawing on ISO 19011 and Australian National Audit Office guidance, to assess whether public institutions deliver on their stated commitments and whether delivery can be independently verified from documentary evidence, and applied it in this self-funded, independent audit of the TGA's enhanced monitoring of COVID-19 vaccine safety.
+- **Policy and regulation:** preparing evidence-based submissions to State Cabinet on infrastructure, energy, procurement, finance and regulation; developing procurement reform and eProcurement initiatives to increase competition in government procurement.
+- **Governance and technology:** authoring information security governance frameworks across 1,600 schools; designing a facilities maintenance monitoring system and its compliance framework; providing governance support to senior university committees and reviewing IT and capital projects.
+- **Risk and financial analysis:** conducting sovereign and cross-border credit risk assessments for a major bank; producing more than 100 independent policy costings for parliamentarians.
 
-He holds postgraduate and undergraduate qualifications in business and economics.
+Since 2022, he has undertaken independent public-interest research into regulatory accountability. He developed the open-source Regulatory Accountability Audit Framework, drawing on ISO 19011 and Australian National Audit Office guidance, to assess whether public institutions deliver on their stated commitments and whether delivery can be independently verified from documentary evidence. He applied it in this self-funded, independent audit of the TGA's enhanced monitoring of COVID-19 vaccine safety.
+
+He holds undergraduate and postgraduate qualifications in business and economics.
 
 ## Conflicts of Interest
 
