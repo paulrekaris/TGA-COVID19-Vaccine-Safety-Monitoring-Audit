@@ -79,7 +79,7 @@ The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuf
 - **Harvard Dataverse**: Harvard University research data repository; DOI-registered scholarly dataset archive supporting long-term preservation, discoverability, citation, and reproducibility
 - **Mendeley Data**: Elsevier dataset repository powered by Digital Commons Data; DOI-supported, preserved long term by DANS (Dutch national research data repository, Royal Netherlands Academy of Arts and Sciences)¹⁰; FAIR data principles¹³; companion dataset to SSRN preprint
 
-**National Permanence and Decentralised Verification**
+**National Preservation and Decentralised Verification**
 - **National Library of Australia (AWA)**: Legal deposit confirming heritage preservation as a significant Australian policy publication
 - **Internet Archive**: International web preservation via direct upload and Wayback Machine snapshots
 - **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded¹⁴
@@ -185,7 +185,7 @@ AWA is a selective web archive operated by the National Library of Australia. Th
 
 ### Significance
 
-Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed long-term archiving for research outputs of all kinds. The repository is linked directly to GitHub, enabling automatic archiving of each release with a versioned DOI. As the primary citable identifier for this audit, the Zenodo DOI provides stable academic referencing independent of any single platform. CERN backing provides institutional credibility and a long-term preservation commitment⁹. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a permanent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
+Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed long-term archiving for research outputs of all kinds. The repository is linked directly to GitHub, enabling automatic archiving of each release with a versioned DOI. As the primary citable identifier for this audit, the Zenodo DOI provides stable academic referencing independent of any single platform. CERN backing provides institutional credibility and a long-term preservation commitment⁹. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a persistent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
 
 ### Access
 

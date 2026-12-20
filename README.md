@@ -1075,7 +1075,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 **Document Version:** 1.9.7   
 **Last Updated:** 20 December 2026  
 **First Published:** 27 November 2025  
-**Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 December 2026). 
+**Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 and 6 December 2026). 
 
 The live repository and website may include changes made since the latest release. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. Significant unreleased changes are listed in the [Version History](audit-governance/version-history.md).
 
