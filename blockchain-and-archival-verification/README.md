@@ -66,7 +66,7 @@ The design has limits:
 
 Archival platforms were selected across three functional categories to prevent a single point of failure and to ensure dissemination, reproducibility, and national permanence. Together they form a multi-layer stack that meets academic standards while supporting verification of each release.
 
-The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuff Safe") — the established digital preservation standard that no single archive, platform, or jurisdiction should be a single point of failure for material of enduring public significance.
+The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuff Safe"), the long-established digital preservation practice of keeping many copies in separate places so that no single archive, platform or jurisdiction is a single point of failure for material of enduring public significance.
 
 **Dissemination and Reach**
 - **SSRN**: World's largest social science preprint repository; maximises reach across policy, law, and public administration communities
@@ -84,7 +84,7 @@ The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuf
 - **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded
 - **Bitcoin timestamp**: OpenTimestamps OP_RETURN transaction; proof of existence recorded on the Bitcoin blockchain
 
-The blockchain and decentralised storage layers provide tamper-evident verification aligned with OSINT methodology, the ISO 19011 evidence-based approach, and ISO 15489-1:2016 records management principles — so that each release can be independently verified and no single platform failure removes the record.
+The blockchain and decentralised storage layers provide tamper-evident verification aligned with OSINT methodology, the ISO 19011 evidence-based approach, and ISO 15489-1:2016 records management principles, so that each release can be independently verified and no single platform failure removes the record.
 
 ---
 
@@ -504,7 +504,7 @@ Full deposit records are maintained in [permanent-archive-records](permanent-arc
 
 [![ISO 14721:2025](https://img.shields.io/badge/ISO-14721%3A2025-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/87471.html)
 
-The multi-layer archival architecture aligns with ISO 14721:2025 — Open Archival Information System (OAIS) reference model, the international standard for long-term digital preservation. OAIS defines the framework for ingest, archival storage, data management, access, and preservation planning. The independent preservation layers documented above implement OAIS principles of multi-copy redundancy, designated-community access, and long-term availability independent of any single platform.
+The multi-layer archival architecture aligns with ISO 14721:2025 (Open Archival Information System, OAIS) reference model, the international standard for long-term digital preservation. OAIS defines the framework for ingest, archival storage, data management, access, and preservation planning. The independent preservation layers documented above draw on the same ideas: several copies, access for the intended readers, and long-term availability independent of any single platform.
 
 https://www.iso.org/standard/87471.html
 
