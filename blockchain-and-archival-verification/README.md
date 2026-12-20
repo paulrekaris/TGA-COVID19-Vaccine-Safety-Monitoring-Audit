@@ -70,7 +70,7 @@ Archival platforms were selected across three functional categories to prevent a
 The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuff Safe")⁴, the long-established digital preservation practice of keeping many copies in separate places so that no single archive, platform or jurisdiction is a single point of failure for material of enduring public significance.
 
 **Dissemination and Reach**
-- **SSRN**: World's largest social science preprint repository; maximises reach across policy, law, and public administration communities
+- **SSRN**: Preprint repository for social science, law, economics and public policy²⁰; maximises reach across policy, law, and public administration communities
 - **SocArXiv/OSF**: Primary open-access preprint repository for social science; registered by ORCID; hosted by the Center for Open Science
 
 **Reproducibility and Archiving**
@@ -231,7 +231,7 @@ Harvard Dataverse is a research data repository run by Harvard University’s In
 
 ### Significance
 
-SSRN is the world's largest preprint repository for social science, law, economics, and public policy research, owned by Elsevier and registered by ORCID. Listing ensures the audit appears in academic search results globally and is discoverable by researchers, parliamentary staff, legal practitioners, and journalists using academic search tools. The audit sits within the policy and governance research domain rather than medical preprint classification. Both SSRN and Mendeley Data are Elsevier platforms, providing discoverability within the same academic ecosystem and a direct preprint-to-dataset link.
+SSRN is a preprint repository for social science, law, economics, and public policy research²⁰, owned by Elsevier and registered by ORCID. Listing ensures the audit appears in academic search results globally and is discoverable by researchers, parliamentary staff, legal practitioners, and journalists using academic search tools. The audit sits within the policy and governance research domain rather than medical preprint classification. Both SSRN and Mendeley Data are Elsevier platforms, providing discoverability within the same academic ecosystem and a direct preprint-to-dataset link.
 
 ### Access
 **Direct Link:** https://ssrn.com/abstract=6333058  
@@ -256,7 +256,7 @@ SSRN is the world's largest preprint repository for social science, law, economi
 
 ### Significance
 
-SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science and hosted at the University of Maryland. Pre-moderation by academic volunteers ensures minimum scholarly standards before acceptance. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 13, which carries the revised ratings, was accepted on 17 December 2026.
+SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science, with the University of Maryland Libraries as its institutional home¹⁶. Volunteer moderators screen submissions for scholarly content before they appear. This is not peer review¹⁵. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 13, which carries the revised ratings, was accepted on 17 December 2026.
 
 ### Access
 
@@ -294,7 +294,7 @@ Mendeley Data is Elsevier's dataset repository. It holds the companion dataset t
 
 ### Significance
 
-The catalogue holds metadata only and links to the host repository. The listing makes the audit's datasets discoverable to biomedical researchers beyond the host repositories.
+The catalogue holds metadata only and links to the host repository¹⁹. The listing makes the audit's datasets discoverable to biomedical researchers beyond the host repositories.
 
 ### Access
 
@@ -466,7 +466,7 @@ Internet Archive dates are shown in Pacific Time, as recorded by the Archive.
 
 ### Significance
 
-Software Heritage is a non-profit archive of public source code, launched by Inria in 2016 and supported by UNESCO. This is the second capture of the repository's contents and commit history. It was made at the audit author's request through the "Save code now" service. Later commits are not included until a further visit.
+Software Heritage is a non-profit archive of public source code, launched by Inria in 2016¹⁷, with a UNESCO partnership since 2017¹⁸. This is the second capture of the repository's contents and commit history. It was made at the audit author's request through the "Save code now" service. Later commits are not included until a further visit.
 
 A SWHID is an intrinsic identifier: it is derived from the content it identifies, so it needs no register. This complements the DOIs, which are extrinsic identifiers that depend on a register. See [Saving Research Software: Supporting Open Science](https://www.softwareheritage.org/save-reference-research-software/).
 
@@ -552,6 +552,18 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 13. Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. <https://doi.org/10.1038/sdata.2016.18>
 
 14. Williams, S., Diordiiev, V., Berman, L., Raybould, I., & Uemlianin, I. (n.d.). *Arweave: A protocol for economically sustainable information permanence* (Yellow Paper, draft 1). <https://arweave.org/yellow-paper.pdf>
+
+15. SocArXiv. (n.d.). Moderation policy. <https://socopen.org/moderation-policy/>
+
+16. SocArXiv. (2021). University of Maryland Libraries becomes the institutional home of SocArXiv. <https://socopen.org/tag/umd/>
+
+17. Inria. (2016). Software Heritage press release, 30 June 2016. <https://www.softwareheritage.org/wp-content/uploads/2016/06/PressReleasePressKit-2016-06-30.en_.pdf>
+
+18. Inria. (2017). UNESCO-Inria partnership: Preservation and sharing of Software Heritage (agreement signed 3 April 2017). <https://project.inria.fr/siliconvalley/?p=3959>
+
+19. National Library of Medicine. (n.d.). NLM Dataset Catalog: About. <https://datasetcatalog.nlm.nih.gov/about.html>
+
+20. Elsevier. (n.d.). SSRN. <https://www.elsevier.com/solutions/ssrn>
 
 [↑ Back to top](#table-of-contents)
 
