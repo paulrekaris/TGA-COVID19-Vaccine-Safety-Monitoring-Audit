@@ -25,7 +25,7 @@ This audit is protected by multiple verification and archival methods including 
 ## Table of Contents
 
 - [Purpose and limits of the archival method](#purpose-and-limits-of-the-archival-method)
-- [Case study: How a DOI record can be permanently removed without warning](##case-study-how-a-doi-record-can-be-permanently-removed-without-warning)
+- [Case study: How a DOI record can be permanently removed without warning](##case-study:-how-a-doi-record-can-be-permanently-removed-without-warning)
 - [Rationale for Platform Selection](#rationale-for-platform-selection)
 - [National Library of Australia – National edeposit (NED)](#national-library-of-australia--national-edeposit-ned)
 - [National Library of Australia – Australian Web Archive (AWA)](#national-library-of-australia--australian-web-archive-awa)
