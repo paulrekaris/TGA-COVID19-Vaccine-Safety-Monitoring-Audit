@@ -25,6 +25,7 @@ This audit is protected by multiple verification and archival methods including 
 ## Table of Contents
 
 - [Purpose and limits of the archival method](#purpose-and-limits-of-the-archival-method)
+  - [Case: repository policy as a risk to the record](#case-repository-policy-as-a-risk-to-the-record)
 - [Rationale for Platform Selection](#rationale-for-platform-selection)
 - [National Library of Australia – National edeposit (NED)](#national-library-of-australia--national-edeposit-ned)
 - [National Library of Australia – Australian Web Archive (AWA)](#national-library-of-australia--australian-web-archive-awa)
@@ -62,6 +63,16 @@ The design has limits:
 - Each timestamp covers one release only.
 - Records are snapshots with no guarantee of future availability. Several copies reduce the risk of loss without removing it.
 - Independent scrutiny comes from review, not from preservation.
+- Repository terms can reserve the right to remove deposited content at any time⁸, so a DOI on any one platform is not guaranteed. Each platform also applies its own rules on identifiers, duplicate deposits, licensing and metadata, and may apply them after a record is published.
+
+### Case: repository policy as a risk to the record
+
+> [!NOTE]
+> In late 2026, a repository holding a research dataset notified this depositor that the record breached its terms and would be removed. The record had already been cited and indexed elsewhere, meaning its removal risked breaking established links. This depositor sought a review, and the record was retained following negotiation with repository staff and agreement on a practical solution.
+>
+> **The risk.** Copying a record across platforms provides protection against the failure of any one platform, but each repository operates under its own policies and retains its own authority over deposited content. A record can therefore be removed or restricted at any time, independently of any technical failure, including where the depositor believes the deposit complies with the repository's requirements. A DOI does not, by itself, guarantee the continued availability of the underlying content.
+>
+> **Lessons.** Depositors should examine each repository's deposit policies before depositing, including provisions concerning separate identifiers, duplicate deposits, licensing and metadata, and should not assume that a deposit accepted today is guaranteed to remain hosted. Each repository should have a distinct preservation or dissemination role, with one clearly designated primary record for citation. Where removal cannot be avoided, the depositor should seek deaccession rather than deletion, so that the DOI continues to resolve to a landing page. A DOI alone should not be relied upon to establish the identity or contents of a particular release. The release file, its hash where recorded and independently verifiable timestamp evidence should be preserved separately from the repository record, which provides an independent means of establishing what was released and when, even if a repository subsequently restricts or removes the deposited material.
 
 ## Rationale for Platform Selection
 
@@ -70,22 +81,22 @@ Archival platforms were selected across three functional categories to prevent a
 The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuff Safe")², the long-established digital preservation practice of keeping many copies in separate places so that no single archive, platform or jurisdiction is a single point of failure for material of enduring public significance.
 
 **Dissemination and Reach**
-- **SSRN**: Preprint repository for social science, law, economics and public policy⁸; maximises reach across policy, law, and public administration communities
+- **SSRN**: Preprint repository for social science, law, economics and public policy⁹; maximises reach across policy, law, and public administration communities
 - **SocArXiv/OSF**: Primary open-access preprint repository for social science; registered by ORCID; hosted by the Center for Open Science
 
 **Reproducibility and Archiving**
 - **GitHub**: Live repository hosting complete methodology, evidence, and data for independent replication
 - **Zenodo**: CERN-backed long-term archive; assigns versioned DOIs enabling precise academic citation; concept DOI captures all versions
 - **Harvard Dataverse**: Harvard University research data repository; DOI-registered scholarly dataset archive supporting long-term preservation, discoverability, citation, and reproducibility
-- **Mendeley Data**: Elsevier dataset repository powered by Digital Commons Data; DOI-supported, preserved long term by DANS (Dutch national research data repository, Royal Netherlands Academy of Arts and Sciences)⁹; FAIR data principles¹⁰; companion dataset to SSRN preprint
+- **Mendeley Data**: Elsevier dataset repository powered by Digital Commons Data; DOI-supported, preserved long term by DANS (Dutch national research data repository, Royal Netherlands Academy of Arts and Sciences)¹⁰; FAIR data principles¹¹; companion dataset to SSRN preprint
 
 **National Preservation and Decentralised Verification**
 - **National Library of Australia (AWA)**: Legal deposit confirming heritage preservation as a significant Australian policy publication
 - **Internet Archive**: International web preservation via direct upload and Wayback Machine snapshots
-- **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded¹¹
+- **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded¹²
 - **Bitcoin timestamp**: OpenTimestamps OP_RETURN transaction; proof of existence recorded on the Bitcoin blockchain
 
-The blockchain and decentralised storage layers provide tamper-evident verification aligned with OSINT methodology, the ISO 19011¹² evidence-based approach, and ISO 15489-1:2016¹ records management principles, so that each release can be independently verified and no single platform failure removes the record.
+The blockchain and decentralised storage layers provide tamper-evident verification aligned with OSINT methodology, the ISO 19011¹³ evidence-based approach, and ISO 15489-1:2016¹ records management principles, so that each release can be independently verified and no single platform failure removes the record.
 
 ---
 
@@ -143,7 +154,7 @@ The blockchain and decentralised storage layers provide tamper-evident verificat
 
 ### Significance
 
-National edeposit fulfils Commonwealth digital legal deposit requirements¹³. Registered with the National Library of Australia for long-term preservation as part of Australia's official national collection.
+National edeposit fulfils Commonwealth digital legal deposit requirements¹⁴. Registered with the National Library of Australia for long-term preservation as part of Australia's official national collection.
 
 ### Access
 
@@ -185,7 +196,7 @@ AWA is a selective web archive operated by the National Library of Australia. Th
 
 ### Significance
 
-Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed long-term archiving for research outputs of all kinds. The repository is linked directly to GitHub, enabling automatic archiving of each release with a versioned DOI. As the primary citable identifier for this audit, the Zenodo DOI provides stable academic referencing independent of any single platform. CERN backing provides institutional credibility and a long-term preservation commitment¹⁴. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a persistent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
+Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed long-term archiving for research outputs of all kinds. The repository is linked directly to GitHub, enabling automatic archiving of each release with a versioned DOI. As the primary citable identifier for this audit, the Zenodo DOI provides stable academic referencing independent of any single platform. CERN backing provides institutional credibility and a long-term preservation commitment¹⁵. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a persistent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
 
 ### Access
 
@@ -206,7 +217,7 @@ Zenodo is a general-purpose open research repository operated by CERN and develo
 
 ### Significance
 
-Harvard Dataverse is a research data repository run by Harvard University’s Institute for Quantitative Social Science and open to researchers worldwide. It provides DOI-backed archival preservation, citation infrastructure, metadata indexing, and long-term public access for research datasets. Publication in Harvard Dataverse supports transparency, reproducibility, discoverability, and independent verification of the audit evidence base. The repository forms part of the project’s multi-layer preservation architecture built around the LOCKSS principle (“Lots of Copies Keep Stuff Safe”), so that the evidence register and coded findings stay accessible if any single platform or jurisdiction fails¹⁵.
+Harvard Dataverse is a research data repository run by Harvard University’s Institute for Quantitative Social Science and open to researchers worldwide. It provides DOI-backed archival preservation, citation infrastructure, metadata indexing, and long-term public access for research datasets. Publication in Harvard Dataverse supports transparency, reproducibility, discoverability, and independent verification of the audit evidence base. The repository forms part of the project’s multi-layer preservation architecture built around the LOCKSS principle (“Lots of Copies Keep Stuff Safe”), so that the evidence register and coded findings stay accessible if any single platform or jurisdiction fails¹⁶.
 
 ### Access
 
@@ -231,7 +242,7 @@ Harvard Dataverse is a research data repository run by Harvard University’s In
 
 ### Significance
 
-SSRN is a preprint repository for social science, law, economics, and public policy research⁸, owned by Elsevier and registered by ORCID. Listing ensures the audit appears in academic search results globally and is discoverable by researchers, parliamentary staff, legal practitioners, and journalists using academic search tools. The audit sits within the policy and governance research domain rather than medical preprint classification. Both SSRN and Mendeley Data are Elsevier platforms, providing discoverability within the same academic ecosystem and a direct preprint-to-dataset link.
+SSRN is a preprint repository for social science, law, economics, and public policy research⁹, owned by Elsevier and registered by ORCID. Listing ensures the audit appears in academic search results globally and is discoverable by researchers, parliamentary staff, legal practitioners, and journalists using academic search tools. The audit sits within the policy and governance research domain rather than medical preprint classification. Both SSRN and Mendeley Data are Elsevier platforms, providing discoverability within the same academic ecosystem and a direct preprint-to-dataset link.
 
 ### Access
 **Direct Link:** https://ssrn.com/abstract=6333058  
@@ -256,7 +267,7 @@ SSRN is a preprint repository for social science, law, economics, and public pol
 
 ### Significance
 
-SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science, with the University of Maryland Libraries as its institutional home¹⁶. Volunteer moderators screen submissions for scholarly content before they appear. This is not peer review¹⁷. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 13, which carries the revised ratings, was accepted on 17 December 2026.
+SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science, with the University of Maryland Libraries as its institutional home¹⁷. Volunteer moderators screen submissions for scholarly content before they appear. This is not peer review¹⁸. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 13, which carries the revised ratings, was accepted on 17 December 2026.
 
 ### Access
 
@@ -277,7 +288,7 @@ SocArXiv is an open access preprint platform for the social sciences operated by
 
 ### Significance
 
-Mendeley Data is Elsevier's dataset repository. It holds the companion dataset to the SSRN preprint, is DOI-supported, and is preserved long term by DANS⁹.
+Mendeley Data is Elsevier's dataset repository. It holds the companion dataset to the SSRN preprint, is DOI-supported, and is preserved long term by DANS¹⁰.
 
 ### Access
 
@@ -294,7 +305,7 @@ Mendeley Data is Elsevier's dataset repository. It holds the companion dataset t
 
 ### Significance
 
-The catalogue holds metadata only and links to the host repository¹⁸. The listing makes the audit's datasets discoverable to biomedical researchers beyond the host repositories.
+The catalogue holds metadata only and links to the host repository¹⁹. The listing makes the audit's datasets discoverable to biomedical researchers beyond the host repositories.
 
 ### Access
 
@@ -373,7 +384,7 @@ Verify on-chain: [ViewBlock](https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pB
 Transaction independently verified via ViewBlock explorer ([screenshot](arweave-transaction-verification-2026-03-29.png)) on 29 March 2026 (block 1,884,750; 1,468 confirmations as at that date).
 
 ### Significance   
-Arweave provides decentralised storage, designed for long-term retention¹¹, of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
+Arweave provides decentralised storage, designed for long-term retention¹², of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
 
 ### Access   
 **Current Version (v1.9.7)**      
@@ -466,7 +477,7 @@ Internet Archive dates are shown in Pacific Time, as recorded by the Archive.
 
 ### Significance
 
-Software Heritage is a non-profit archive of public source code, launched by Inria in 2016¹⁹, with a UNESCO partnership since 2017²⁰. This is the second capture of the repository's contents and commit history⁴. It was made at the audit author's request through the "Save code now" service. Later commits are not included until a further visit.
+Software Heritage is a non-profit archive of public source code, launched by Inria in 2016²⁰, with a UNESCO partnership since 2017²¹. This is the second capture of the repository's contents and commit history⁴. It was made at the audit author's request through the "Save code now" service. Later commits are not included until a further visit.
 
 A SWHID is an intrinsic identifier: it is derived from the content it identifies, so it needs no register⁴. This complements the DOIs, which are extrinsic identifiers that depend on a register. See [Saving Research Software: Supporting Open Science](https://www.softwareheritage.org/save-reference-research-software/).
 
@@ -505,7 +516,7 @@ Full deposit records are maintained in [permanent-archive-records](permanent-arc
 
 [![ISO 14721:2025](https://img.shields.io/badge/ISO-14721%3A2025-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/87471.html)
 
-The multi-layer archival architecture aligns with ISO 14721:2025²¹ (Open Archival Information System, OAIS) reference model, the international standard for long-term digital preservation. OAIS defines the framework for ingest, archival storage, data management, access, and preservation planning. The independent preservation layers documented above draw on the same ideas: several copies, access for the intended readers, and long-term availability independent of any single platform.
+The multi-layer archival architecture aligns with ISO 14721:2025²² (Open Archival Information System, OAIS) reference model, the international standard for long-term digital preservation. OAIS defines the framework for ingest, archival storage, data management, access, and preservation planning. The independent preservation layers documented above draw on the same ideas: several copies, access for the intended readers, and long-term availability independent of any single platform.
 
 https://www.iso.org/standard/87471.html
 
@@ -539,33 +550,35 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 
 7. Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System*. <https://bitcoin.org/bitcoin.pdf>
 
-8. Elsevier. (n.d.). SSRN. <https://www.elsevier.com/solutions/ssrn>
+8. Harvard Dataverse. (n.d.). General terms of use. <https://support.dataverse.harvard.edu/harvard-dataverse-general-terms-use>
 
-9. Mendeley Data. (n.d.). Archive process. <https://data.mendeley.com/archive-process>
+9. Elsevier. (n.d.). SSRN. <https://www.elsevier.com/solutions/ssrn>
 
-10. Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. <https://doi.org/10.1038/sdata.2016.18>
+10. Mendeley Data. (n.d.). Archive process. <https://data.mendeley.com/archive-process>
 
-11. Williams, S., Diordiiev, V., Berman, L., Raybould, I., & Uemlianin, I. (n.d.). *Arweave: A protocol for economically sustainable information permanence* (Yellow Paper, draft 1). <https://arweave.org/yellow-paper.pdf>
+11. Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. <https://doi.org/10.1038/sdata.2016.18>
 
-12. ISO 19011:2018 - Guidelines for auditing management systems. [International Organization for Standardization](https://www.iso.org/standard/70017.html). The edition in force while the audit was conducted; see the [conformity assessment checklist](../analysis/ISO-19011-conformity-assessment-checklist.md).
+12. Williams, S., Diordiiev, V., Berman, L., Raybould, I., & Uemlianin, I. (n.d.). *Arweave: A protocol for economically sustainable information permanence* (Yellow Paper, draft 1). <https://arweave.org/yellow-paper.pdf>
 
-13. National Library of Australia. (n.d.). Legal deposit. <https://www.library.gov.au/services/legal-deposit>
+13. ISO 19011:2018 - Guidelines for auditing management systems. [International Organization for Standardization](https://www.iso.org/standard/70017.html). The edition in force while the audit was conducted; see the [conformity assessment checklist](../analysis/ISO-19011-conformity-assessment-checklist.md).
 
-14. Zenodo. (n.d.). General policies. <https://about.zenodo.org/policies>
+14. National Library of Australia. (n.d.). Legal deposit. <https://www.library.gov.au/services/legal-deposit>
 
-15. Harvard Dataverse. (2020, last modified January). Preservation policy. <https://support.dataverse.harvard.edu/harvard-dataverse-preservation-policy>
+15. Zenodo. (n.d.). General policies. <https://about.zenodo.org/policies>
 
-16. SocArXiv. (2021). University of Maryland Libraries becomes the institutional home of SocArXiv. <https://socopen.org/tag/umd/>
+16. Harvard Dataverse. (2020, last modified January). Preservation policy. <https://support.dataverse.harvard.edu/harvard-dataverse-preservation-policy>
 
-17. SocArXiv. (n.d.). Moderation policy. <https://socopen.org/moderation-policy/>
+17. SocArXiv. (2021). University of Maryland Libraries becomes the institutional home of SocArXiv. <https://socopen.org/tag/umd/>
 
-18. National Library of Medicine. (n.d.). NLM Dataset Catalog: About. <https://datasetcatalog.nlm.nih.gov/about.html>
+18. SocArXiv. (n.d.). Moderation policy. <https://socopen.org/moderation-policy/>
 
-19. Inria. (2016). Software Heritage press release, 30 June 2016. <https://www.softwareheritage.org/wp-content/uploads/2016/06/PressReleasePressKit-2016-06-30.en_.pdf>
+19. National Library of Medicine. (n.d.). NLM Dataset Catalog: About. <https://datasetcatalog.nlm.nih.gov/about.html>
 
-20. Inria. (2017). UNESCO-Inria partnership: Preservation and sharing of Software Heritage (agreement signed 3 April 2017). <https://project.inria.fr/siliconvalley/?p=3959>
+20. Inria. (2016). Software Heritage press release, 30 June 2016. <https://www.softwareheritage.org/wp-content/uploads/2016/06/PressReleasePressKit-2016-06-30.en_.pdf>
 
-21. ISO 14721:2025 - Space data system practices: Reference model for an open archival information system (OAIS). [International Organization for Standardization](https://www.iso.org/standard/87471.html).
+21. Inria. (2017). UNESCO-Inria partnership: Preservation and sharing of Software Heritage (agreement signed 3 April 2017). <https://project.inria.fr/siliconvalley/?p=3959>
+
+22. ISO 14721:2025 - Space data system practices: Reference model for an open archival information system (OAIS). [International Organization for Standardization](https://www.iso.org/standard/87471.html).
 
 [↑ Back to top](#table-of-contents)
 
