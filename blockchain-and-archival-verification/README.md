@@ -25,7 +25,7 @@ This audit is protected by multiple verification and archival methods including 
 ## Table of Contents
 
 - [Purpose and limits of the archival method](#purpose-and-limits-of-the-archival-method)
-- [Case study: How a DOI record can be permanently removed without warning](#case-study-how-a-doi-record-can-be-permanently-removed-without-warning)
+- [Case study: How a DOI record can be removed with little notice](#case-study-how-a-doi-record-can-be-removed-with-little-notice)
 - [Rationale for Platform Selection](#rationale-for-platform-selection)
 - [National Library of Australia – National edeposit (NED)](#national-library-of-australia--national-edeposit-ned)
 - [National Library of Australia – Australian Web Archive (AWA)](#national-library-of-australia--australian-web-archive-awa)
@@ -65,7 +65,7 @@ The design has limits:
 - Independent scrutiny comes from review, not from preservation.
 - Repository terms can reserve the right to remove deposited content at any time⁸, so a DOI on any one platform is not guaranteed. Each platform also applies its own rules on identifiers, duplicate deposits, licensing and metadata, and may apply them after a record is published.
 
-## Case study: How a DOI record can be permanently removed without warning 
+## Case study: How a DOI record can be removed with little notice 
 
 > In late 2026, a repository holding a research dataset notified this depositor that the record breached its terms and would be removed. The depositor had been transparent in the record's metadata about where else the work was held, and earlier versions of the record had been published without objection. The record had already been cited and indexed elsewhere, meaning its removal risked breaking established links. This depositor sought a review, and the record was retained following negotiation with senior repository staff and agreement on a practical solution.
 >
@@ -581,4 +581,4 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 20 December 2026
+**Last updated:** 21 December 2026
