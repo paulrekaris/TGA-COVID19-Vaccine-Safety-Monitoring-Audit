@@ -82,7 +82,7 @@ The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuf
 **National Permanence and Decentralised Verification**
 - **National Library of Australia (AWA)**: Legal deposit confirming heritage preservation as a significant Australian policy publication
 - **Internet Archive**: International web preservation via direct upload and Wayback Machine snapshots
-- **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded
+- **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded¹⁴
 - **Bitcoin timestamp**: OpenTimestamps OP_RETURN transaction; proof of existence recorded on the Bitcoin blockchain
 
 The blockchain and decentralised storage layers provide tamper-evident verification aligned with OSINT methodology, the ISO 19011¹ evidence-based approach, and ISO 15489-1:2016² records management principles, so that each release can be independently verified and no single platform failure removes the record.
@@ -373,7 +373,7 @@ Verify on-chain: [ViewBlock](https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pB
 Transaction independently verified via ViewBlock explorer ([screenshot](arweave-transaction-verification-2026-03-29.png)) on 29 March 2026 (block 1,884,750; 1,468 confirmations as at that date).
 
 ### Significance   
-Arweave provides decentralised storage, designed for long-term retention, of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
+Arweave provides decentralised storage, designed for long-term retention¹⁴, of the complete audit archive. The archived file is immutable once recorded on the network. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
 
 ### Access   
 **Current Version (v1.9.7)**      
@@ -550,6 +550,8 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 12. National Library of Australia. (n.d.). Legal deposit. <https://www.library.gov.au/services/legal-deposit>
 
 13. Wilkinson, M. D., et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. *Scientific Data*, 3, 160018. <https://doi.org/10.1038/sdata.2016.18>
+
+14. Williams, S., Diordiiev, V., Berman, L., Raybould, I., & Uemlianin, I. (n.d.). *Arweave: A protocol for economically sustainable information permanence* (Yellow Paper, draft 1). <https://arweave.org/yellow-paper.pdf>
 
 [↑ Back to top](#table-of-contents)
 
