@@ -70,12 +70,12 @@ The Zenodo record for each release is typed as a report, because the report is t
 - **Transparency**: All version changes publicly visible—every FOI response, OAIC submission update, and methodology refinement documented and traceable.
 - **Integrity**: Records protected against unauthorised alteration through Git version control and blockchain timestamping, enabling retrospective changes to be identified and the integrity of preserved versions to be verified.
 - **Accountability**: Clear responsibility for version changes with documented rationale—corrections, evidence additions, and analytical refinements explicitly identified.
-- **Availability**: Complete version history retrievable through GitHub and permanent archives (Zenodo, SSRN, Mendeley Data, Harvard Dataverse, SocArXiv, National Library of Australia, Arweave, blockchain), enabling independent verification by oversight bodies.
+- **Availability**: Complete version history retrievable through GitHub and long-term archives (Zenodo, SSRN, Mendeley Data, Harvard Dataverse, SocArXiv, National Library of Australia, Arweave, blockchain), enabling independent verification by oversight bodies.
 
 **Open Access Principles**
 - **Free accessibility**: All versions publicly available without paywalls or restrictions, enabling OAIC, Ombudsman, ANAO, Parliament, and peer reviewers to access the complete evidence base [Suber, 2012](https://cyber.harvard.edu/hoap/Open_Access_(the_book)).³,⁴
 - **Reusability**: Content licensed under CC BY 4.0 enabling adaptation and reuse with attribution by researchers, oversight bodies, and FOI applicants.
-- **Persistent identifiers**: Zenodo DOIs ensure permanent citability for regulatory proceedings, academic citation, and parliamentary reference.
+- **Persistent identifiers**: Zenodo DOIs provide persistent citability for regulatory proceedings, academic citation, and parliamentary reference.
 - **Version transparency**: Full evolution of findings visible—showing how TGA FOI responses, OAIC reviews, and Senate testimony shaped analysis since February 2022.
 
 See also: [Open Access Framework](../README.md#open-access-framework)
@@ -88,7 +88,7 @@ See also: [Open Access Framework](../README.md#open-access-framework)
 
 **Research Integrity Standards**
 - **Reproducibility**: Detailed changelogs document how findings evolved as TGA responses contradicted earlier positions—enabling reviewers to trace analytical development, and a citation that gives the version lets a reader confirm they hold the version cited.²¹,²⁷
-- **Falsifiability**: Version history creates an immutable record of claims at each point—TGA can disprove findings by producing contradicting documentation.²²
+- **Falsifiability**: Version history creates a dated, versioned record of claims at each point—TGA can disprove findings by producing contradicting documentation.²²
 - **Intellectual honesty**: Corrections openly acknowledged rather than silently fixed—arithmetic errors, citation corrections, and analytical refinements explicitly documented.
 
 ## Implementation
@@ -99,7 +99,7 @@ This audit employs comprehensive version control combining records management st
 - **Version numbering**: Major versions (e.g., 2.0.0) mark substantive changes meeting the Major Update criteria, such as major new FOI or OAIC evidence, significant Senate evidence, or material changes to the audit methodology or findings; patch-level releases (e.g., 1.9.2, 1.9.3, 1.9.4) document corrections, evidence additions, and analytical refinements that do not meet that threshold.
 - **Structured changelogs**: Human-readable history documenting what changed (new evidence), why it changed (FOI response, OAIC finding), and what remained unchanged (core findings).
 - **OSINT documentation**: FOI request methodology, OAIC search scope analysis, disclosure log sweep, and source verification processes documented in Appendix A of [Main Audit Report](../analysis/documentation-gap-analysis-audit-report.pdf) for independent replication.
-- **Permanent archiving**: Zenodo DOI, Mendeley Data DOI, Harvard Dataverse DOI, SSRN and SocArXiv preprint deposits, blockchain timestamping (Bitcoin, Arweave), National Library of Australia and Internet Archive web snapshots ensure version history survives potential GitHub removal or institutional pressure.¹⁷
+- **Long-term archiving**: Zenodo DOI, Mendeley Data DOI, Harvard Dataverse DOI, SSRN and SocArXiv preprint deposits, blockchain timestamping (Bitcoin, Arweave), National Library of Australia and Internet Archive web snapshots help the version history survive potential GitHub removal.¹⁷
 - **Version-agnostic filenames**: Documents use stable filenames with version control through Git tags—enabling persistent citation in OAIC submissions, Ombudsman complaints, and Senate references.
   
 **See:** [Complete Version History](version-history.md) and [Audit Review and Improvement Log](audit-review-and-improvement-log.md)
@@ -136,7 +136,7 @@ Following ISO 15489-1:2016 records management principles² and OSINT documentati
 **Phase 3: Blockchain Verification**
 1. Download the release ZIP once and record its SHA-256. Use that file for every step
 2. Create the Bitcoin timestamp with OpenTimestamps (OP_RETURN transaction)¹⁴,¹⁵ and keep the pending proof
-3. Upload the same ZIP to Arweave permanent storage¹⁶
+3. Upload the same ZIP to Arweave decentralised storage¹⁶
 4. After Bitcoin confirmation, upgrade the proof²⁶ and record the block number, block hash and transaction ID
 5. Download the Arweave copy and confirm that its SHA-256 matches²³. Until it does, record the check as pending
 6. Keep the ZIP, proofs and screenshots in at least two separate locations²⁴,²⁵
@@ -147,7 +147,7 @@ Following ISO 15489-1:2016 records management principles² and OSINT documentati
 Blockchain verification occurs after public release rather than before to ensure cryptographic integrity of the published version:
 
 - **Authenticity principle²**: Blockchain verifies the published version with stable DOI, not a pre-release draft—this ensures verification references the canonical academic record
-- **ISO 15489-1:2016 alignment²**: Blockchain verification provides proof of existence at a point in time for the publicly accessible version—the content remains immutable while verification proves when the published version was fixed
+- **ISO 15489-1:2016 alignment²**: Blockchain verification provides proof of existence at a point in time for the publicly accessible version—the published version is identified by its SHA-256 hash, and verification proves when it was fixed
 - **OSINT standards⁶,⁸,⁹**: Verification metadata documents *when* the published evidence was fixed, not *what* evidence contains—this separation ensures independent verification of investigative findings
 - **Audit trail transparency¹³**: Sequential workflow (content → release → verification) creates clear evidence sequence: findings documented, then publicly released with DOI, then cryptographically proven to exist at that time
 - **Flexibility**: Allows minor corrections before cryptographic timestamping while maintaining complete transparency through version control
@@ -160,7 +160,7 @@ This workflow minimises complexity while maintaining verification integrity. Fol
 
 - **Single version per release**: Content and verification combined in one version (e.g., v1.9.1) rather than multiple patches, reducing version tracking overhead
 - **Sequential workflow**: Linear progression (content → release → verification) enables independent verification at each stage
-- **Permanent results**: Each phase produces persistent or independently verifiable outputs (Git commits, GitHub releases, Zenodo DOI, blockchain transactions)
+- **Persistent results**: Each phase produces persistent or independently verifiable outputs (Git commits, GitHub releases, Zenodo DOI, blockchain transactions)
 - **Minimal dependencies**: Three verification mechanisms (Git, Zenodo, Bitcoin/Arweave) provide redundancy without excessive complexity
 
 Simpler verification workflows reduce error opportunities while increasing transparency—oversight bodies can reproduce the verification chain without navigating multiple version variants or complex metadata structures.
@@ -205,7 +205,7 @@ This audit applies transparency and records management standards to its own meth
 Detailed version control combined with OSINT documentation serves multiple accountability purposes:
 
 1. **Documents evolution**: Shows how findings developed as TGA positions shifted—initial FOI refusals (2022), OAIC-directed sample searches (September 2024), subsequent practical refusal (June 2025), and Senate testimony confirming no systematic tracking (October 2025).
-2. **Prevents retrospective revision**: Creates an immutable record making silent correction of claims detectable if TGA later produces contradicting documentation—all prior versions remain accessible.
+2. **Prevents retrospective revision**: Creates a dated, versioned record, which makes silent correction of claims detectable if TGA later produces contradicting documentation—all prior versions remain accessible.
 3. **Demonstrates rigour**: Shows systematic, evidence-based OSINT methodology rather than predetermined conclusions—findings emerged from documented contradictions in TGA's own statements.
 4. **Enables verification**: Allows ANAO, OAIC, Ombudsman, Parliament, and peer reviewers to examine both analytical development and independently replicate FOI/Senate/OAIC evidence gathering.
 5. **Builds trust**: Transparent error correction demonstrates intellectual honesty—documented OSINT methodology enables oversight bodies to verify investigative approach meets IC standards.

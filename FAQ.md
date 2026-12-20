@@ -32,7 +32,7 @@ Any person or organisation may scrutinise, challenge, or build upon this work th
 
 - **Fork the repository** — create your own copy, correct errors, or publish alternative analysis
 - **Open an Issue** — ask questions, raise concerns, or suggest corrections publicly
-- **Cite the permanent archives** — use the NLA, Zenodo, Harvard Dataverse or SSRN identifiers for scholarly or legal reference
+- **Cite the archived records** — use the NLA, Zenodo, Harvard Dataverse or SSRN identifiers for scholarly or legal reference
 - **Submit corrections** — email the author or open a pull request with proposed changes
 
 For more information please see: [Open Review Architecture](audit-governance/open-review-architecture.md)
@@ -42,7 +42,7 @@ For more information please see: [Open Review Architecture](audit-governance/ope
 ### All materials are open source and freely accessible:
 
 - **GitHub:** https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
-- **Zenodo DOI (permanent archive):** https://doi.org/10.5281/zenodo.17731054
+- **Zenodo DOI (long-term archive):** https://doi.org/10.5281/zenodo.17731054
 - **Harvard Dataverse:** https://doi.org/10.7910/DVN/BDKZQJ
 - **SSRN:** https://doi.org/10.2139/ssrn.6333058
 - **Mendeley Data:** https://doi.org/10.17632/y5wmt6f8j9
@@ -128,7 +128,7 @@ If delivery of the monitoring committed to under the National Cabinet-endorsed p
 The matter is now before the OAIC (MR25/01153), the Commonwealth Ombudsman (complaint reference 2025‑806374), the Australian National Audit Office and a Senate committee.
 
 **Evidence Base**  
-All audit reports, timelines and source documents are fully public and permanently archived at DOI: [10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054)
+All audit reports, timelines and source documents are fully public and archived at DOI: [10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054)
 
 **Read Time**  
 Around 15 minutes is sufficient to grasp the main findings and their implications.
@@ -610,7 +610,7 @@ This pattern indicates not poor record-keeping, but an absence of the systematic
 - Matter referred to Senate Community Affairs Legislation Committee
 - Senate testimony on record regarding implementation gaps
 
-All oversight bodies have access to the complete audit evidence through public GitHub repository and permanent Zenodo archive. For evidence access, see [Q32](#q32-how-can-people-access-the-evidence).
+All oversight bodies have access to the complete audit evidence through public GitHub repository and Zenodo archive. For evidence access, see [Q32](#q32-how-can-people-access-the-evidence).
 
 ### Q29: What would close this audit gap?
 
@@ -642,7 +642,7 @@ My investigation follows scientific principles of falsifiability and replicabili
 - Timeline reconstruction from official sources
 - Documentation of contradictions across multiple sources
 - [Version control policy](audit-governance/version-control-policy.md) aligned with ISO 15489-1:2016 (records management) ensuring transparency, integrity, and accountability through Git version control, structured changelogs, and permanent archiving
-- Permanent archiving [Zenodo DOI: 10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054) and [Harvard Dataverse DOI: 10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ). See [Q32](#q32-how-can-people-access-the-evidence).
+- Long-term archiving [Zenodo DOI: 10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054) and [Harvard Dataverse DOI: 10.7910/DVN/BDKZQJ](https://doi.org/10.7910/DVN/BDKZQJ). See [Q32](#q32-how-can-people-access-the-evidence).
 
 All evidence is primary-source and publicly verifiable. The repository contains complete documentation allowing independent scrutiny and practical replication of my findings.
 
@@ -661,12 +661,12 @@ For the full epistemological framework, see [Black Box Governance methodology do
 
 ### Q32: How can people access the evidence?
 
-All evidence, methodology, and findings are open source and permanently archived:
+All evidence, methodology, and findings are open source and archived long term:
 
 **GitHub Repository:**  
 https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
 
-**Permanent Archive:**
+**Archive records:**
 
 - Zenodo DOI: https://doi.org/10.5281/zenodo.17731054
 - Harvard Dataverse: https://doi.org/10.7910/DVN/BDKZQJ
@@ -692,7 +692,7 @@ Rekaris, P. (2026). Documentation Gap Analysis: Independent Audit of TGA COVID-1
 
 Several important limitations:
 
-1. **Not yet peer-reviewed**: This work has not yet completed formal peer review. The audit's open review architecture — public version control, forkability, and permanent archiving — functions as a continuous public scrutiny mechanism. See [Open Review Architecture](audit-governance/open-review-architecture.md) for detail.
+1. **Not yet peer-reviewed**: This work has not yet completed formal peer review. The audit's open review architecture — public version control, forkability, and long-term archiving — functions as a continuous public scrutiny mechanism. See [Open Review Architecture](audit-governance/open-review-architecture.md) for detail.
 2. **Individual researcher**: Conducted in my personal capacity, not institutional research. Self-funded, applying ISO 19011:2018 as a method. It is not an accredited or statutory audit.
 3. **Document-dependent**: Analysis based on publicly available documents and materials TGA released (or confirmed don’t exist) through FOI
 4. **Cannot assess undocumented activity**: My findings address what can be demonstrated through documentation, not what may have occurred without records
@@ -710,7 +710,7 @@ Multiple reasons:
 
 **Test my findings**: By publishing openly, I invite correction. If my analysis is flawed, expert scrutiny will reveal that.
 
-**Historical record**: Australia’s largest deployment of provisionally approved medicines requires proper documentation. This investigation creates a permanent record.
+**Historical record**: Australia’s largest deployment of provisionally approved medicines requires proper documentation. This investigation creates a dated public record.
 
 **Professional obligation**: With 30 years’ experience in public policy, regulation and risk management, I have relevant expertise to conduct this type of accountability research.
 
@@ -726,7 +726,7 @@ Yes, absolutely. I’ve published this investigation openly specifically to invi
 
 If errors are identified in my analysis, I will correct them and document the corrections in the repository. When new evidence arrived in October 2026, three ratings were revised, and the change is recorded in the [audit review and improvement log](audit-governance/audit-review-and-improvement-log.md). If TGA or others can provide evidence that implementation records exist, or that my interpretation of the documentary record is flawed, I welcome that information and will subsequently amend my findings.
 
-The research is archived permanently [DOI: 10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054), but the [GitHub repository](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit) remains open for updates and corrections based on new evidence or valid criticism. See [Q32](#q32-how-can-people-access-the-evidence).
+The research is archived long term [DOI: 10.5281/zenodo.17731054](https://doi.org/10.5281/zenodo.17731054), but the [GitHub repository](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit) remains open for updates and corrections based on new evidence or valid criticism. See [Q32](#q32-how-can-people-access-the-evidence).
 
 **How to provide feedback:**
 
@@ -781,7 +781,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 19 December 2026   
+**Last Updated:** 20 December 2026   
 **Licence:** CC BY 4.0
 
 
