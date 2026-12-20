@@ -67,7 +67,7 @@ The design has limits:
 
 ## Case study: repository policy as a risk to the record
 
-> In late 2026, a repository holding a research dataset notified this depositor that the record breached its terms and would be removed. Earlier versions of the record had been published without objection. The record had already been cited and indexed elsewhere, meaning its removal risked breaking established links. This depositor sought a review, and the record was retained following negotiation with repository staff and agreement on a practical solution.
+> In late 2026, a repository holding a research dataset notified this depositor that the record breached its terms and would be removed. The depositor had been transparent in the record's metadata about where else the work was held, and earlier versions of the record had been published without objection. The record had already been cited and indexed elsewhere, meaning its removal risked breaking established links. This depositor sought a review, and the record was retained following negotiation with repository staff and agreement on a practical solution.
 >
 > **The risk.** A DOI does not, by itself, guarantee the continued availability of the underlying content. Copying a record across platforms provides protection against the failure of any one platform, but each repository operates under its own policies and retains its own authority over deposited content. A record can therefore be removed or restricted at any time, independently of any technical failure, including where the depositor believes the deposit complies with the repository's requirements and earlier versions were accepted.
 >
