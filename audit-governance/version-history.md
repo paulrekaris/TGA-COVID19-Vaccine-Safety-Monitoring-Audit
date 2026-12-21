@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 20 December 2026
+**Last updated:** 21 December 2026
 
 
 ---
@@ -71,7 +71,7 @@
 - Reference documents: kept the updated Sparke Helmore case note and removed the superseded earlier copies.
 - NEWS, TIMELINE, README, FAQ and Ombudsman folder: added the Ombudsman's 17 December 2026 reconsideration decision.
 - Blockchain and archival verification records: refined wording on what the archive layers guarantee, added a purpose and limits section, refined the LOCKSS and OAIS descriptions, added a references section and refined the SSRN, SocArXiv and Software Heritage descriptions.
-- Blockchain and archival verification records: added a case study on repository policy risk and a related limit.
+- Blockchain and archival verification records: added a case study on repository policy risk and a related limit, and refined the timestamp wording with a supporting reference.
 - README: added an About the Author section and header badge.
 - Version control policy: refined the Arweave Yellow Paper reference to list all authors and note its draft status.
 - Version control policy and FAQ: refined wording on the permanence and immutability of the archive records.

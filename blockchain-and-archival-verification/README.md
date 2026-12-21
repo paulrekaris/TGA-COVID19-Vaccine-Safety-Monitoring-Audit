@@ -335,7 +335,7 @@ The catalogue holds metadata only and links to the host repository¹⁹. The lis
 **Verification Screenshot:** [View](bitcoin-timestamp-verification-2026-03-29.png)
 
 ### Significance
-Bitcoin blockchain timestamps provide cryptographic proof that this audit existed in its verified form by a specific point in time. Unlike institutional archives, a timestamp cannot practically be altered after the fact without detection, because that would require rewriting the Bitcoin blockchain⁵⁻⁷, which makes it suitable for proving that a release existed in a given form on a given date.
+Bitcoin blockchain timestamps provide cryptographic proof that this audit existed in its verified form by a specific point in time. Unlike institutional archives, a timestamp cannot practically be altered after the fact without detection, because that would require rewriting the Bitcoin blockchain⁵⁻⁷, which makes it suitable for proving that a release existed in a given form on a given date. In a test of OpenTimestamps on 4,702 files, every deliberately altered file and timestamp was detected, with no false results. The same study found that Bitcoin attestation took about 45 minutes on average and up to about 7 hours²⁰, so a timestamp shows that a file existed by a given time, not at the moment it was submitted.
 
 ### Verification 
 **Version 1.9.7**
@@ -476,7 +476,7 @@ Internet Archive dates are shown in Pacific Time, as recorded by the Archive.
 
 ### Significance
 
-Software Heritage is a non-profit archive of public source code, launched by Inria in 2016²⁰, with a UNESCO partnership since 2017²¹. This is the second capture of the repository's contents and commit history⁴. It was made at the audit author's request through the "Save code now" service. Later commits are not included until a further visit.
+Software Heritage is a non-profit archive of public source code, launched by Inria in 2016²¹, with a UNESCO partnership since 2017²². This is the second capture of the repository's contents and commit history⁴. It was made at the audit author's request through the "Save code now" service. Later commits are not included until a further visit.
 
 A SWHID is an intrinsic identifier: it is derived from the content it identifies, so it needs no register⁴. This complements the DOIs, which are extrinsic identifiers that depend on a register. See [Saving Research Software: Supporting Open Science](https://www.softwareheritage.org/save-reference-research-software/).
 
@@ -515,7 +515,7 @@ Full deposit records are maintained in [permanent-archive-records](permanent-arc
 
 [![ISO 14721:2025](https://img.shields.io/badge/ISO-14721%3A2025-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/87471.html)
 
-The multi-layer archival architecture aligns with ISO 14721:2025²² (Open Archival Information System, OAIS) reference model, the international standard for long-term digital preservation. OAIS defines the framework for ingest, archival storage, data management, access, and preservation planning. The independent preservation layers documented above draw on the same ideas: several copies, access for the intended readers, and long-term availability independent of any single platform.
+The multi-layer archival architecture aligns with ISO 14721:2025²³ (Open Archival Information System, OAIS) reference model, the international standard for long-term digital preservation. OAIS defines the framework for ingest, archival storage, data management, access, and preservation planning. The independent preservation layers documented above draw on the same ideas: several copies, access for the intended readers, and long-term availability independent of any single platform.
 
 https://www.iso.org/standard/87471.html
 
@@ -573,11 +573,13 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 
 19. National Library of Medicine. (n.d.). NLM Dataset Catalog: About. <https://datasetcatalog.nlm.nih.gov/about.html>
 
-20. Inria. (2016). Software Heritage press release, 30 June 2016. <https://www.softwareheritage.org/wp-content/uploads/2016/06/PressReleasePressKit-2016-06-30.en_.pdf>
+20. Weilbach, W. T., & Motara, Y. M. (2019). Applying distributed ledger technology to digital evidence integrity. *SAIEE Africa Research Journal*, 110(2), 77-93. <https://www.scielo.org.za/j/arj/a/kbrtq3J7PNnBkmYwNzQQYNs/?lang=en>
 
-21. Inria. (2017). UNESCO-Inria partnership: Preservation and sharing of Software Heritage (agreement signed 3 April 2017). <https://project.inria.fr/siliconvalley/?p=3959>
+21. Inria. (2016). Software Heritage press release, 30 June 2016. <https://www.softwareheritage.org/wp-content/uploads/2016/06/PressReleasePressKit-2016-06-30.en_.pdf>
 
-22. ISO 14721:2025 - Space data system practices: Reference model for an open archival information system (OAIS). [International Organization for Standardization](https://www.iso.org/standard/87471.html).
+22. Inria. (2017). UNESCO-Inria partnership: Preservation and sharing of Software Heritage (agreement signed 3 April 2017). <https://project.inria.fr/siliconvalley/?p=3959>
+
+23. ISO 14721:2025 - Space data system practices: Reference model for an open archival information system (OAIS). [International Organization for Standardization](https://www.iso.org/standard/87471.html).
 
 [↑ Back to top](#table-of-contents)
 
