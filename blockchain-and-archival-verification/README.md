@@ -47,7 +47,7 @@ This audit is protected by multiple verification and archival methods including 
 
 ## Purpose and limits of the archival method
 
-The method has no single point of failure, because each risk below is covered by more than one layer. This is consistent with ISO 15489-1:2016¹ (records that stay authentic, reliable, intact and usable) and the LOCKSS principle² of keeping many copies. The audit makes findings about a public regulator, so a reader testing them needs to know which version said what and that it has not changed since. Checking a release needs only the release file and its timestamp proof.
+The method avoids a single point of failure, because each risk below is covered by more than one layer. This is consistent with ISO 15489-1:2016¹ (records that stay authentic, reliable, intact and usable) and the LOCKSS principle² of keeping many copies. The audit makes findings about a public regulator, so a reader testing them needs to know which version said what and that it has not changed since. Checking a release needs only the release file and its timestamp proof.
 
 The archive addresses five risks:
 
@@ -404,7 +404,7 @@ Arweave provides decentralised storage, designed for long-term retention¹², of
 
 ### Significance
 
-Internet Archive preserves dated snapshots of this repository's public web presence, providing legally-recognised evidence that content was publicly accessible at specific points in time. This complements blockchain verification by proving not just that files existed (Bitcoin/Arweave) but that they were publicly visible on the web.
+Internet Archive preserves dated snapshots of this repository's public web presence, which can serve as evidence that content was publicly accessible at specific points in time. This complements blockchain verification by showing not just that files existed (Bitcoin/Arweave) but that they were publicly visible on the web.
 
 ### Access
 
