@@ -335,7 +335,7 @@ The catalogue holds metadata only and links to the host repository¹⁹. The lis
 **Verification Screenshot:** [View](bitcoin-timestamp-verification-2026-03-29.png)
 
 ### Significance
-Bitcoin blockchain timestamps provide cryptographically immutable proof that this audit existed in its verified form at a specific point in time. Unlike institutional archives, a timestamp cannot practically be altered after the fact, because that would require rewriting the Bitcoin blockchain, which makes it suitable for proving that a release existed in a given form on a given date.
+Bitcoin blockchain timestamps provide cryptographic proof that this audit existed in its verified form by a specific point in time. Unlike institutional archives, a timestamp cannot practically be altered after the fact without detection, because that would require rewriting the Bitcoin blockchain⁵⁻⁷, which makes it suitable for proving that a release existed in a given form on a given date.
 
 ### Verification 
 **Version 1.9.7**
