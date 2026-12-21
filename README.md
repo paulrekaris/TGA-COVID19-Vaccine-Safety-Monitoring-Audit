@@ -156,7 +156,7 @@ Enhanced monitoring was presented in the relevant policy and regulatory material
 
 **Open Access** - CC BY 4.0 licence; long-term archives via Zenodo DOIs, Harvard Dataverse, Mendeley Data, GitHub, and Arweave.
 
-> **Provenance and Authenticity Statement**: This audit preserves a verifiable record of what could be independently established about the implementation of Australia's COVID-19 vaccine safety monitoring framework at a specific point in time, using only public accountability mechanisms. To ensure the integrity and historical persistence of that record, the audit's core artefacts and findings have been cryptographically timestamped and anchored to a public blockchain. This provides an immutable reference point, allowing future reviewers—including courts, inquiries, and researchers—to determine what evidence was publicly available, in what form, and at what time, independent of subsequent institutional reinterpretation, record reconstruction or changes to public accessibility.
+> **Provenance and Authenticity Statement**: This audit preserves a verifiable record of what could be independently established about the implementation of Australia's COVID-19 vaccine safety monitoring framework at a specific point in time, using only public accountability mechanisms. To ensure the integrity and historical persistence of that record, the audit's core artefacts and findings have been cryptographically timestamped and anchored to a public blockchain. This provides a tamper-evident reference point, allowing future reviewers—including courts, inquiries, and researchers—to determine what evidence was publicly available, in what form, and at what time, independent of subsequent institutional reinterpretation, record reconstruction or changes to public accessibility.
 >
 
 ## Important Distinction: Routine vs Enhanced Monitoring
@@ -910,7 +910,7 @@ The comprehensive audit report includes:
 
 This work is open access by design: all sources, methods, reasoning, and revisions are publicly available, reusable, and challengeable without restriction.
 
-The audit is disseminated via a green open access pathway<sup>1</sup> with all materials self-archived through GitHub (version control), Zenodo (persistent DOIs), Harvard Dataverse, Mendeley Data, SSRN, SocArXiv, and Arweave (immutable backup)<sup>2</sup>. This ensures:
+The audit is disseminated via a green open access pathway<sup>1</sup> with all materials self-archived through GitHub (version control), Zenodo (persistent DOIs), Harvard Dataverse, Mendeley Data, SSRN, SocArXiv, and Arweave (decentralised backup)<sup>2</sup>. This ensures:
 
 - Independent verification of all claims
 - Reproducible and inspectable research methods
