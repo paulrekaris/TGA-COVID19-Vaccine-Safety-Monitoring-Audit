@@ -2,7 +2,7 @@
 
 This audit is protected by multiple verification and archival methods including version control/reproducibility (GitHub), blockchain-based cryptographic verification (Bitcoin, Arweave), web archival services (Internet Archive Wayback Machine, direct upload, NLA Legal deposit + Australian Web Archive), and academic repositories (Zenodo, Harvard Dataverse, SSRN, SocArXiv, Mendeley Data).
 
-[![Permanent Archive](https://img.shields.io/static/v1?label=Permanent+Archive&message=Multi+Layer+Verification&color=2D6F4D&labelColor=512B58)](permanent-archive-records-2026-12-18.pdf) [![NLA](https://img.shields.io/static/v1?label=NLA&message=Web+Archive&color=2D6F4D&labelColor=512B58)](https://webarchive.nla.gov.au/tep/221557) [![National Library of Australia](https://img.shields.io/badge/National%20Library%20of%20Australia-Collection%20Development%20Policy-000000?labelColor=000000&style=flat-square)](https://www.library.gov.au/visit/about-us/corporate-information/collection-policies-and-plans/collection-development-policy)
+[![Permanent Archive](https://img.shields.io/static/v1?label=Permanent+Archive&message=Multi+Layer+Verification&color=2D6F4D&labelColor=512B58)](permanent-archive-records-2026-12-22.pdf) [![NLA](https://img.shields.io/static/v1?label=NLA&message=Web+Archive&color=2D6F4D&labelColor=512B58)](https://webarchive.nla.gov.au/tep/221557) [![National Library of Australia](https://img.shields.io/badge/National%20Library%20of%20Australia-Collection%20Development%20Policy-000000?labelColor=000000&style=flat-square)](https://www.library.gov.au/visit/about-us/corporate-information/collection-policies-and-plans/collection-development-policy)
 
 [![ISO 19011:2018](https://img.shields.io/badge/ISO-19011%3A2018-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/70017.html) [![ISO 15489-1:2016](https://img.shields.io/badge/ISO-15489--1%3A2016-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/62542.html) [![ISO 14721:2025](https://img.shields.io/badge/ISO-14721%3A2025-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/87471.html) [![LOCKSS](https://img.shields.io/badge/LOCKSS-Lots%20of%20Copies%20Keep%20Stuff%20Safe-8C1515?labelColor=8C1515&style=flat-square)](https://www.lockss.org/) 
 
@@ -511,7 +511,7 @@ This audit is protected by multiple independent verification methods:
 
 **Dataset Paper:** The companion dataset paper and evidence matrix are separately archived at Zenodo (10.5281/zenodo.20175557) and SSRN (10.2139/ssrn.6610438).  
 
-Full deposit records are maintained in [permanent-archive-records](permanent-archive-records-2026-12-18.pdf).
+Full deposit records are maintained in [permanent-archive-records](permanent-archive-records-2026-12-22.pdf).
 
 ### Preservation Standard
 
@@ -533,7 +533,7 @@ Together, the layers make it difficult to remove, alter or backdate the audit wi
 
 ## Update Policy
 
-The archival records in this folder and the [Permanent Archive Records PDF](permanent-archive-records-2026-12-18.pdf) are snapshots. The project strives to refresh them at major releases, or sooner if a record is materially inaccurate. A change to any rating is treated as a major release. All records are updated as soon as practicable after the release, and the repository and version history show the current ratings in the meantime. Between refreshes, the repository and its version history are the current record. This is consistent with ISO 14721:2025 (OAIS), which treats archived content as fixed, identified versions. A blockchain timestamp covers one release only. The records document where the audit is preserved and do not guarantee future availability.
+The archival records in this folder and the [Permanent Archive Records PDF](permanent-archive-records-2026-12-22.pdf) are snapshots. The project strives to refresh them at major releases, or sooner if a record is materially inaccurate. A change to any rating is treated as a major release. All records are updated as soon as practicable after the release, and the repository and version history show the current ratings in the meantime. Between refreshes, the repository and its version history are the current record. This is consistent with ISO 14721:2025 (OAIS), which treats archived content as fixed, identified versions. A blockchain timestamp covers one release only. The records document where the audit is preserved and do not guarantee future availability.
 
 ## References
 
