@@ -8,6 +8,8 @@ This classification is consistent with ISO 15489-1:2016 principles concerning re
 
 Supporting analytical and contextual material is located in the [Reference Documents](../reference-documents) folder.
 
+Named officers are cited in their official capacity; see the [Legal Disclaimer](../README.md#legal-disclaimer).
+
 ---
 
 ## Folder Structure
@@ -27,5 +29,5 @@ Supporting analytical and contextual material is located in the [Reference Docum
 
 ---
 
-**Last Updated:** 22 October 2026.  
+**Last Updated:** 24 December 2026.  
 **Licence:** CC BY 4.0

@@ -208,6 +208,8 @@ This audit provides **reasonable assurance** (not absolute certainty) based on s
 
 These constraints are stated openly.
 
+**Named officers.** Cited in their official capacity; see the [Legal Disclaimer](../README.md#legal-disclaimer).
+
 **Access.** No access to TGA internal systems, databases or non-public records; no staff interviews or operational walkthroughs; all assessment is documentary.
 
 **Evidence.** Reliant on the TGA's FOI responsiveness and record-keeping quality; limited to publicly released or FOI-obtained documents; cannot verify the completeness of the TGA's internal searches beyond the OAIC-directed process.
@@ -858,7 +860,7 @@ A four-year investigation (2022 to 2026) through escalating formal processes: in
 
 This audit used ISO 19011:2018 as its method to provide a systematic, independent and documented assessment of the implementation of the TGA's COVID-19 Vaccine Safety Monitoring Plan. It is not an ISO certification audit. All evidence, methods and findings are public, for verification and critique.
 
-**Last updated:** 12 December 2026
+**Last updated:** 24 December 2026
 
 [Back to top](#table-of-contents)
 

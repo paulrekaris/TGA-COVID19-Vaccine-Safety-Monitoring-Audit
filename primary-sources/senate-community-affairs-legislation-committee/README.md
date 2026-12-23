@@ -3,6 +3,8 @@
 
 [![ISO 15489-1:2016](https://img.shields.io/badge/ISO-15489--1%3A2016-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/62542.html)
 
+Named officers are cited in their official capacity; see the [Legal Disclaimer](../../README.md#legal-disclaimer).
+
 ### Links
 
 **Video recording (timestamped):**  
@@ -55,4 +57,4 @@ On the statement that there is “ample information in the public domain which p
 
 Senate testimony is consistent with findings from FOI requests and OAIC reviews that Plan implementation was not tracked as a distinct framework despite Cabinet endorsement and the role enhanced monitoring was intended to play alongside provisional approval. The characterisation of Plan strategies as "day-to-day processes" is consistent with the audit finding that the documentary record does not show enhanced monitoring was implemented as operationally distinct from routine pharmacovigilance.
 
-**Last updated:** 2 December 2026
+**Last updated:** 24 December 2026

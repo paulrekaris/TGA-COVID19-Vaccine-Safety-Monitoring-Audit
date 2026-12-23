@@ -1050,11 +1050,11 @@ This independent audit examines institutional processes and documentary evidence
 
 The dataset comprises documentary materials, including government records, FOI responses, parliamentary testimony, and public regulatory publications, obtained through lawful public accountability mechanisms. It does not involve human participants, clinical data, or identifiable personal information, and no ethics approval was required.
 
-References to named individuals reflect standard documentation practices, citing who presented information in their official capacity as identified in public source materials. No attribution of misconduct or deliberate misrepresentation to any person or organisation is intended or should be inferred.
+References to named individuals cite who presented information in their official capacity. Quotations are taken from the cited record and should be read in context; where a record redacts an author's name, any attribution is the audit's inference from other cited documents. The findings are agency-level findings about the TGA's documentary accountability for the enhanced monitoring commitments made in the Plan, and rest on triangulation across several independent sources. They are not findings about any individual. No attribution of misconduct or deliberate misrepresentation to any person or organisation is intended or should be inferred.
 
 **Copyright:** Use of source materials, including Crown Copyright documents, is for non-commercial research, criticism, review, and public interest analysis pursuant to fair dealing provisions of the Copyright Act 1968 (Cth).
 
-**Corrections:** Feedback identifying inadvertent mischaracterisation of fact, evidence, or position will be promptly reviewed and addressed.
+**Corrections:** Feedback identifying inadvertent mischaracterisation of fact, evidence, or position, including from any person or organisation referred to in the audit, will be promptly reviewed and addressed. See [Accuracy and Good Faith](#accuracy-and-good-faith).
 
 -----
 
@@ -1080,7 +1080,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 23 December 2026  
+**Last Updated:** 24 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 and 6 December 2026). 
 

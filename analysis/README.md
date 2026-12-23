@@ -2,6 +2,8 @@
 
 This directory contains the main audit report and supporting analysis materials.
 
+Named officers are cited in their official capacity; see the [Legal Disclaimer](../README.md#legal-disclaimer).
+
 [![ISO 19011:2018](https://img.shields.io/badge/ISO-19011%3A2018-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/70017.html) [![ISO 15489-1:2016](https://img.shields.io/badge/ISO-15489--1%3A2016-CC0000?labelColor=CC0000&style=flat-square)](https://www.iso.org/standard/62542.html) [![ANAO](https://img.shields.io/badge/ANAO-Audit%20Insights-1B2A4A?labelColor=1B2A4A&style=flat-square)](https://www.anao.gov.au/work/insights/performance-audit-process) [![GAO](https://img.shields.io/badge/GAO-Government%20Auditing%20Standards%202018-1B2A4A?labelColor=1B2A4A&style=flat-square)](https://www.gao.gov/yellowbook)
 
 ## Main Audit Report
@@ -40,5 +42,5 @@ This directory contains the main audit report and supporting analysis materials.
 
 - [TGA Safety Plan Audit](tga-safety-plan-audit.pdf) - Visual executive summary presentation with implementation dashboard and key gaps
 
-**Last Updated:** 13 November 2026    
+**Last Updated:** 24 December 2026    
 **Licence:** CC BY 4.0

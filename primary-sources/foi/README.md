@@ -4,6 +4,8 @@
 
 This folder contains Freedom of Information requests and responses constituting primary evidentiary material for the audit.
 
+Named officers are cited in their official capacity; see the [Legal Disclaimer](../../README.md#legal-disclaimer).
+
 ---
 ## FOI 5225/FOI 2389 – Pfizer COMIRNATY Provisional Registration Documents (July 2021)
 
@@ -133,5 +135,5 @@ TGA document describing the preliminary assessment of fatal adverse event report
 
 ---
 
-**Last Updated:** 18 December 2026  
+**Last Updated:** 24 December 2026  
 **Licence:** CC BY 4.0

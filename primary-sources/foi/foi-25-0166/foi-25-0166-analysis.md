@@ -4,6 +4,8 @@
 **Decision Date:** 3 June 2025  
 **Outcome:** Practical refusal under s24(1)(b) FOI Act 1982 (item 2's subjectivity, together with item 1, stated as the reason)
 
+Named officers are cited in their official capacity; see the [Legal Disclaimer](../../../README.md#legal-disclaimer).
+
 ---
 
 ## Summary
@@ -282,6 +284,6 @@ The question of whether practical refusal provisions under s24(1)(b) can legitim
 
 **Document Type:** Supporting analysis   
 **Prepared:** 23 January 2026  
-**Last Revised:** 18 October 2026  
+**Last Revised:** 24 December 2026  
 **Author:** Paul Rekaris  
 **Status:** Reference material only. Not part of main audit assessment.

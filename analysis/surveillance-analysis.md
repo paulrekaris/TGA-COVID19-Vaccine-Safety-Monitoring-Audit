@@ -80,6 +80,8 @@ This systematic analysis examines TGA's COVID-19 vaccine safety surveillance rep
 
 **Key Question:** Do published surveillance reports demonstrate that the Plan's enhanced monitoring strategies were implemented as distinct, documentable processes beyond routine pharmacovigilance, enabling independent verification of the enhanced monitoring commitments accompanying the provisional-approval framework?
 
+Named officers are cited in their official capacity; see the [Legal Disclaimer](../README.md#legal-disclaimer).
+
 ---
 
 ## Visual Timeline: Surveillance Degradation Pattern
@@ -458,7 +460,7 @@ The question "Was the Plan implemented as operational accountability framework a
 
 **Document Status:** Evidence-based analysis following ISO 19011, ANAO, ICH E2E, and GVP IX standards
 
-**Last updated:** 30 November 2026
+**Last updated:** 24 December 2026
 
 **Archive:** Complete 150+ report corpus preserved in National Library of Australia Trove and Internet Archive Wayback Machine
 

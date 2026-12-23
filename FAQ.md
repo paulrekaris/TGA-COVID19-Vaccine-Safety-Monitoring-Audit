@@ -480,6 +480,8 @@ In testimony to the Senate Community Affairs Legislation Committee on 9 October 
 - Asked whether the documents associated with the Plan could be produced: “There would be some difficulty in doing that. … the five key themes outlined in that report essentially describe our day-to-day processes. This is our standard sort of process in terms of post market surveillance and pharmacovigilance. There would be a vast volume of documents that would relate to our day-to-day work since February 2021.”
 - On FOI, Professor Lawler said: “We’re very happy to receive any requests for freedom of information.”
 
+Named officers are cited in their official capacity; see the [Legal Disclaimer](README.md#legal-disclaimer).
+
 The audit concludes that monitoring was not systematically tracked against Plan objectives, indicated by the TGA’s evidence that there is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”.
 
 **What did the audit find on the “ample public information” claim?** The audit tests that statement against the public record and finds it does not support it. Three of the Plan’s 19 outputs are rated Fully, 13 Partially and 3 Not Documented. The TGA’s examples describe activity, not delivery against the Plan. A count of signals and actions does not show how any signal was assessed or what followed from it, and no public record links the two. The adverse event database records reports received, not the assessment of signals. The audit tests the public record only. It does not conclude that the TGA holds no other documents, or that the monitoring did not occur.
@@ -781,7 +783,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 20 December 2026   
+**Last Updated:** 24 December 2026   
 **Licence:** CC BY 4.0
 
 
