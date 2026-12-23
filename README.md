@@ -1038,7 +1038,7 @@ The author has no financial interests to declare. The author was the applicant i
 
 ## Use of AI Tools
 
-Claude (Anthropic) is used for editing, document formatting and checking that changes are carried consistently through the repository's 140,000+ words, not counting the attached source documents. It does not replace human judgement, decision making, thinking or analysis. Since October 2026, it has also committed changes at the author's direction, each proposed and approved by the author before it was made. Git records may therefore name Claude as committer or co-author. Claude is not an author of the work. The research, analysis, ideas, findings, ratings and conclusions are the author's. The author reviews the content and takes full responsibility for the work.
+Claude (Anthropic) is used for editing, document formatting and checking that changes are carried consistently through the repository's 140,000+ words, not counting the attached source documents. It does not replace human judgement, decision making, thinking or analysis. Since October 2026, it has committed changes at the author's direction, each proposed and approved by the author before it was made. Git records may therefore name Claude as committer or co-author. Claude is not an author of the work. The research, analysis, ideas, findings, ratings and conclusions are the author's. The author reviews the content and takes full responsibility for the work.
 
 Two GitHub Actions workflows update the NEWS.md timestamp (as `github-actions[bot]`) and export traffic statistics to a separate repository. Neither makes editorial or analytical changes.
 
@@ -1080,7 +1080,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 21 December 2026  
+**Last Updated:** 23 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 and 6 December 2026). 
 
