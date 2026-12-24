@@ -8,7 +8,7 @@
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--1338--9578-green.svg)](https://orcid.org/0009-0000-1338-9578) [![About the Author](https://img.shields.io/badge/About-the%20Author-green.svg)](#about-the-author) [![CC BY 4.0](https://i.creativecommons.org/l/by/4.0/80x15.png)](http://creativecommons.org/licenses/by/4.0/)
 
-[![Version](https://img.shields.io/github/v/release/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit?label=Version&color=blue)](audit-governance/version-history.md) [![Download Latest Release](https://img.shields.io/badge/⬇️%20Download%20Latest%20Release-E67E22?style=flat)](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases/latest) [![GitHub last commit](https://img.shields.io/github/last-commit/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit)](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/commits/main)
+[![Version](https://img.shields.io/github/v/release/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit?label=Version&color=blue)](audit-governance/version-history.md) [![Download Live Repository ZIP](https://img.shields.io/badge/⬇️%20Download%20Live%20Repository%20ZIP-000000?style=flat)](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/archive/refs/heads/main.zip) [![GitHub last commit](https://img.shields.io/github/last-commit/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit)](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/commits/main)
 
 [![Latest News](https://img.shields.io/github/last-commit/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit?path=NEWS.md&label=Latest%20News&color=000000&labelColor=000000&logo=rss&logoColor=white&style=for-the-badge)](NEWS.md)
 

@@ -112,7 +112,7 @@
 - README, FAQ and pages naming officers: added pointers to the Legal Disclaimer and refined its wording on quotations and context.
 - Australian Government policy folder: added the 13 November 2020 National Cabinet media statement as a source file.
 - Website: linked the TGA's Senate statement on the absence of a single evaluation report and the public domain information to the hearing video at the point it is said.
-- README and version control policy: pointed the version and download badges at the latest release and added the Revision and Release versioning principle.
+- README and version control policy: pointed the version badge at the latest release and added the Revision and Release versioning principle.
 
 # Version 1.9.7 (1 December 2026)
 
