@@ -111,7 +111,7 @@
 - README and FAQ: stated that the audit is self-funded, applies ISO 19011:2018 as a method, and is not an accredited or statutory audit.
 - README, FAQ and pages naming officers: added pointers to the Legal Disclaimer and refined its wording on quotations and context.
 - Australian Government policy folder: added the 13 November 2020 National Cabinet media statement as a source file.
-- Website: linked the TGA's "ample documentation" Senate quote to the hearing video at the point it is said.
+- Website: linked the TGA's Senate statement on the absence of a single evaluation report and the public domain information to the hearing video at the point it is said.
 
 # Version 1.9.7 (1 December 2026)
 
