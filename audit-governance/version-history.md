@@ -110,6 +110,7 @@
 - Blockchain and archival verification records: added a Mendeley Data section.
 - README and FAQ: stated that the audit is self-funded, applies ISO 19011:2018 as a method, and is not an accredited or statutory audit.
 - README, FAQ and pages naming officers: added pointers to the Legal Disclaimer and refined its wording on quotations and context.
+- Australian Government policy folder: added the 13 November 2020 National Cabinet media statement as a source file.
 
 # Version 1.9.7 (1 December 2026)
 

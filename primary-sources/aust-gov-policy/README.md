@@ -16,6 +16,10 @@ Commits the Australian Government to active and comprehensive post-market safety
 
 **File:** [covid-19-vaccination-australian-covid-19-vaccination-policy.pdf](covid-19-vaccination-australian-covid-19-vaccination-policy.pdf)
 
+**National Cabinet endorsement (media statement):** Prime Minister Scott Morrison, 13 November 2020 media statement following the 31st National Cabinet meeting, stating that National Cabinet endorsed the Australian COVID-19 Vaccination Policy.  
+
+**File:** [national-cabinet-endorsement-covid-19-vaccination-policy-pm-media-statement-13-nov-2020.pdf](national-cabinet-endorsement-covid-19-vaccination-policy-pm-media-statement-13-nov-2020.pdf)
+
 **Federal Cabinet adoption:** Prime Minister Scott Morrison, 7 January 2021 press conference at Australian Parliament House, confirming the policy was adopted by Federal Cabinet in November and subsequently endorsed by National Cabinet. [https://pmtranscripts.pmc.gov.au/release/transcript-43194](https://pmtranscripts.pmc.gov.au/release/transcript-43194)  
 
 **File:** [federal-cabinet-adoption-covid-19-vaccination-policy-morrison-transcript.pdf](federal-cabinet-adoption-covid-19-vaccination-policy-morrison-transcript.pdf)
