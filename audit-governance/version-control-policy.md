@@ -44,7 +44,7 @@ The repository is updated for material new evidence, significant corrections, su
 
 Best efforts are made to document substantive changes. The Version History log is maintained on a best-efforts basis and is not exhaustive. For a complete record of all changes, refer to the repository's commit history.
 
-**Live and fixed versions:** The live repository and website may include changes made since the latest release. Following Keep a Changelog principles¹¹, significant unreleased changes are recorded at the top of the Version History until the next release. Each tagged GitHub release¹² and its Zenodo version DOI¹⁸ is the fixed version for citation and checking.
+**Live and fixed versions:** The live repository and website may include changes made since the latest release. Following Keep a Changelog principles¹¹, significant unreleased changes are recorded at the top of the Version History until the next release. Each tagged GitHub release¹² and its Zenodo version DOI¹⁸ is the fixed version for citation and checking. The repository distinguishes between revisions to the live working record and formally issued releases. This approach is informed by the records integrity principles of ISO 15489-1:2016², the audit report preparation, dating and distribution provisions of ISO 19011:2018 (6.5.1 and 6.5.2)¹, and the Revision and Release principles described by Klump et al. (2021)³⁰. DataCite's versioning guidance³¹ covers identifying and linking individual versions. Git commits record changes to the live repository; tagged GitHub releases and their Zenodo version DOIs identify the released versions intended for citation and checking. The live repository may be ahead of the latest release. Files identified as belonging to a release must correspond to that release.
 
 **Review and improvement:** The Version History records every change. Changes that affect ratings or how evidence is described are also reviewed against the audit criteria, and the decision is recorded in the [Audit Review and Improvement Log](audit-review-and-improvement-log.md). This follows the monitoring and improvement guidance in ISO 19011:2018 (5.6 and 5.7).
 
@@ -290,6 +290,10 @@ Version history combined with OSINT documentation enables accountability infrast
 
 29. The Turing Way Community. (n.d.). *Citable versioning*. <https://book.the-turing-way.org/communication/citable/citable-versioning>
 
-**Last updated**: 20 December 2026
+30. Klump, J., Wyborn, L., Wu, M., Martin, J., Downs, R. R., & Asmi, A. (2021). Versioning data is about more than revisions: A conceptual framework and proposed principles. *Data Science Journal*, 20(1), 12. <https://doi.org/10.5334/dsj-2021-012>
+
+31. DataCite. (n.d.). *Versioning*. DataCite Support. <https://support.datacite.org/docs/versioning>
+
+**Last updated**: 24 December 2026
 
 [↑ Back to top](#table-of-contents)
