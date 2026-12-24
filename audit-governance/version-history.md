@@ -113,6 +113,7 @@
 - Australian Government policy folder: added the 13 November 2020 National Cabinet media statement as a source file.
 - Website: linked the TGA's Senate statement on the absence of a single evaluation report and the public domain information to the hearing video at the point it is said.
 - README and version control policy: pointed the version badge at the latest release and added the Revision and Release versioning principle.
+- Archival records: updated the National Library of Australia capture list to include the 21 December 2026 capture.
 
 # Version 1.9.7 (1 December 2026)
 

@@ -170,8 +170,8 @@ National edeposit fulfils Commonwealth digital legal deposit requirements¹⁴. 
 **Title:** TGA COVID-19 Vaccine Safety Monitoring Audit  
 **Target:** https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit  
 **Status:** Publicly accessible via webarchive.nla.gov.au and Trove  
-**Captures:** the [NLA title page](https://webarchive.nla.gov.au/tep/221557) lists, as at 22 December 2026, captures on 4 and 6 February, then monthly from 10 March to 10 October 2026.  
-**Advice from the Library:** the Web Archiving section of the National Library of Australia advised by email on 22 December 2026 that a new capture of the repository was made on 21 December 2026 and that it will now capture the repository quarterly. That capture was not yet listed on the title page when this record was updated.
+**Captures:** the [NLA title page](https://webarchive.nla.gov.au/tep/221557) lists, as at 24 December 2026, captures on 4 and 6 February 2026, then monthly from 10 March to 10 October 2026, and a capture on 21 December 2026.  
+**Advice from the Library:** the Web Archiving section of the National Library of Australia advised by email on 22 December 2026 that a new capture of the repository was made on 21 December 2026 and that it will now capture the repository quarterly. That capture is now listed on the title page.
 
 ### Significance
 
@@ -585,4 +585,4 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 22 December 2026
+**Last updated:** 24 December 2026
