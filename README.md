@@ -359,7 +359,7 @@ Recognised pharmacovigilance good practice expects **traceable audit trails** of
 - The enhanced monitoring framework cannot be verified.  
 - Compliance with the Plan's enhanced monitoring commitments during the provisional‑approval period cannot be demonstrated.  
 - Regulatory decision‑making remains opaque despite significant public‑health implications.
-- TGA's FOI refusals for signal investigation documentation—despite Senate evidence that the TGA has 'ample documentation demonstrating compliance' with the Plan's principles and objectives—withhold population-level evidence that could assist treating doctors in forming evidence-based causation opinions for Vaccine Claims Scheme applications. See [Compensation Analysis](analysis/compensation-analysis.md) for details. 
+- TGA's FOI refusals for signal investigation documentation—despite Senate evidence that the TGA has 'ample documentation demonstrating compliance' with the Plan's principles and objectives—leave population-level evidence unavailable that could assist treating doctors in forming evidence-based causation opinions for Vaccine Claims Scheme applications. See [Compensation Analysis](analysis/compensation-analysis.md) for details. 
 
 
 ### Gap 2: Enhanced Monitoring Verification at Provisional Approval 
@@ -843,7 +843,7 @@ Three possible explanations exist for the documented gaps:
 2. **Records existed but were not retained:** If routine processes did generate records, the TGA has not produced them. Failing to retain them would itself constitute a serious governance failure for a Cabinet-endorsed framework governing 68.4 million provisional doses.
 3. **Documents in scope have not been produced**: in FOI 25-0166 the TGA estimated that more than 399 documents comprising 3,926 pages fell within scope of the request, and refused access on practical-refusal grounds. The two FOI processes were differently framed: the OAIC-directed sample searches in MR22/00538 sought Plan implementation records (one term returned 531+ TRIM containers) and located none, while FOI 25-0166 sought documents of specified types relating to each objective and was refused before any document was examined.
 
-All three explanations represent significant accountability failures. The first indicates a gap between commitment and delivery. The second indicates a breach of Commonwealth records management obligations. The third would indicate a failure of both FOI compliance and parliamentary accountability. The audit's findings and recommendations apply regardless of which explanation proves correct.
+All three explanations represent significant accountability failures. The first indicates a gap between commitment and delivery. The second would indicate a breach of Commonwealth records management obligations. The third would indicate a failure of both FOI compliance and parliamentary accountability. The audit's findings and recommendations apply regardless of which explanation proves correct.
 
 
 ## What's in This Repository
