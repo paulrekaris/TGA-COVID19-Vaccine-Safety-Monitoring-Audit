@@ -26,8 +26,9 @@ Named officers are cited in their official capacity; see the [Legal Disclaimer](
 | [aust-gov-policy/](aust-gov-policy/) | Australian Government and state vaccination policy documents |
 | [vaccination-data/](vaccination-data/) | COVID-19 vaccination administration data |
 | [vaccine-surveillance/](vaccine-surveillance/) | Vaccine surveillance reports and related materials |
+| [file-index.md](file-index.md) | List of every held document, with its date and a link |
 
 ---
 
-**Last Updated:** 24 December 2026.  
+**Last Updated:** 27 December 2026.  
 **Licence:** CC BY 4.0
