@@ -6,7 +6,7 @@
 
 **Unreleased changes:** The entry marked "in preparation" records significant changes to the live repository and website since the latest release, following [Keep a Changelog](https://keepachangelog.com/) principles. To cite or check a fixed version, use the tagged GitHub release or its Zenodo version DOI. See the [Version Control Policy](version-control-policy.md#maintenance-policy).
 
-**Last updated:** 29 December 2026
+**Last updated:** 27 December 2026
 
 
 ---
@@ -117,7 +117,6 @@
 - Media coverage: linked each article to its archived PDF copy in the folder README and refreshed the archived copy of the Stairs to Nowhere article.
 - README: refined two sentences to match the audit's agency-level, no-intent scope.
 - Primary sources: added a file index listing each held document with a link, linked from the folder README.
-- Blockchain folder README: changed the DOI case study heading to match what happened.
 
 # Version 1.9.7 (1 December 2026)
 
