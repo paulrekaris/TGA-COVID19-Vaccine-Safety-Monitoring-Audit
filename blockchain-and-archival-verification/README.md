@@ -435,7 +435,7 @@ Dates are as recorded by the Internet Archive and can differ by a day depending 
 
 ### Current Version (v1.9.7) — Full Repository
 **Original Upload Date:** 2026-12-01 05:29 UTC  
-**Updated:** File replaced with updated copies on 6, 13 and 14 December 2026, most recently on 17 December 2026, 00:04 UTC (11:04 am AEDT), as at 22 December 2026  
+**Updated:** File replaced with updated copies on 6, 13, 14 and 17 December 2026 (17 December at 00:04 UTC, 11:04 am AEDT), and most recently on 30 December 2026, 03:13 UTC (2:13 pm AEDT)  
 **Identifier:** tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7  
 **Archive ARK:** ark:/13960/s24cvzg11md  
 **Licence:** CC BY 4.0  
