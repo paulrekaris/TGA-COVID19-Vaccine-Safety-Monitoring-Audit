@@ -258,10 +258,10 @@ SSRN is a preprint repository for social science, law, economics, and public pol
 
 **First submitted:** 16 March 2026              
 **First accepted:** 17 March 2026              
-**Version 13 submitted:** 17 December 2026              
-**Version 13 accepted:** 17 December 2026              
-**Preprint DOI:** 10.31235/osf.io/sb4gz_v13          
-**Direct Link:** https://doi.org/10.31235/osf.io/sb4gz             
+**Version 7 submitted:** 17 December 2026  
+**Version 7 accepted:** 17 December 2026  
+**Preprint DOI (all versions):** 10.31235/osf.io/sb4gz  
+**Version 7 DOI:** 10.31235/osf.io/sb4gz_v13  
 **Title:** Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan                   
 **Author:** Paul Rekaris            
 **Licence:** CC BY 4.0             
@@ -270,11 +270,14 @@ SSRN is a preprint repository for social science, law, economics, and public pol
 
 ### Significance
 
-SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science, with the University of Maryland Libraries as its institutional home¹⁷. Volunteer moderators screen submissions for scholarly content before they appear. This is not peer review¹⁸. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 13, which carries the revised ratings, was accepted on 17 December 2026.
+SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science, with the University of Maryland Libraries as its institutional home¹⁷. Volunteer moderators screen submissions for scholarly content before they appear. This is not peer review¹⁸. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 7, which carries the revised ratings, was accepted on 17 December 2026.
+
+This version reflects the audit report as updated after release 1.9.7. It holds the main audit report PDF only and is not the hash-verified release file, which is the ZIP recorded in the Bitcoin and Arweave sections.
 
 ### Access
 
-**Direct Link:** https://doi.org/10.31235/osf.io/sb4gz_v13            
+**All versions:** https://doi.org/10.31235/osf.io/sb4gz  
+**Version 7:** https://doi.org/10.31235/osf.io/sb4gz_v13  
 **Supplemental Materials:** https://osf.io/jvqyt            
 
 ---
@@ -503,7 +506,7 @@ This audit is protected by multiple independent verification methods:
 - **Harvard Dataverse:** Harvard University research data repository supporting long-term preservation, citation, and reproducibility: https://doi.org/10.7910/DVN/BDKZQJ  
 - **SSRN:** Academic preprint repository; registered by ORCID: https://ssrn.com/abstract=6333058  
 - **Mendeley Data:** Companion dataset repository; Elsevier ecosystem; long-term archiving by DANS: https://data.mendeley.com/datasets/y5wmt6f8j9  
-- **SocArXiv – OSF Preprints (Social Sciences):** Social science preprint repository; registered by ORCID: https://doi.org/10.31235/osf.io/sb4gz_v13  
+- **SocArXiv – OSF Preprints (Social Sciences):** Social science preprint repository; registered by ORCID: https://doi.org/10.31235/osf.io/sb4gz (all versions); version 7: https://doi.org/10.31235/osf.io/sb4gz_v13  
 - **NIH National Library of Medicine Dataset Catalog:** lists the Zenodo, Mendeley Data and Harvard Dataverse records of the audit (metadata only)
 - **Bitcoin:** Cryptographic timestamp proving existence on 3 December 2026 (block 978564)
 - **Arweave:** Decentralised storage of the release file, retrievable by anyone to check the timestamp

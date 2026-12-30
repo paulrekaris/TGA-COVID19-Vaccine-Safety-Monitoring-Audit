@@ -120,6 +120,7 @@
 - Blockchain and archival verification records: added Software Heritage to the Rationale for Platform Selection list.
 - Blockchain and archival verification records: updated the Zenodo section to the 1.9.7 version DOI and release date.
 - Blockchain and archival verification records: added Software Heritage to the opening paragraph and a link to the Document Archival and Timestamp Verification repository.
+- Blockchain and archival verification records: refined the SocArXiv section to show the all-versions and version 7 preprint DOIs, and noted that it holds the main audit report PDF only.
 
 # Version 1.9.7 (1 December 2026)
 
