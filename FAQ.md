@@ -679,6 +679,7 @@ https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit
 - Bitcoin timestamp: 3 December 2026
 - Arweave (blockchain): [Permanent Storage](blockchain-and-archival-verification/)
 - Internet Archive: [Direct Upload](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7) | [Wayback Machine](https://web.archive.org/web/*/github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit*)
+- Software Heritage: [Repository capture, 7 December 2026](https://archive.softwareheritage.org/swh:1:dir:82c15e3922f79a70249ea4a74eb1d9aae64c8f7b;origin=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit;visit=swh:1:snp:4de19fddac18246e2be363ca30fc29757ed41e31;anchor=swh:1:rev:aeeb66fa42345954dbc639d49fdcdd0d8ccd5aef)
 
 **Verification Documentation:**  
 [Blockchain and Archival Verification Records](blockchain-and-archival-verification/README.md)
@@ -783,7 +784,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 24 December 2026   
+**Last Updated:** 30 December 2026   
 **Licence:** CC BY 4.0
 
 

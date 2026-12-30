@@ -1080,7 +1080,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 24 December 2026  
+**Last Updated:** 30 December 2026  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 and 6 December 2026). 
 
@@ -1120,6 +1120,8 @@ This audit has been archived on several platforms and cryptographically timestam
 - **Arweave:** [Permanent Storage](https://turbo-gateway.com/0Z_o90rpkDl3pGeIOERfsBtg6v5YLPZ4cmbmhognPvc)
 
 - **Internet Archive:** [Full Repository (v1.9.7)](https://archive.org/details/tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7) | [Audit Report PDF](https://archive.org/details/documentation-gap-analysis-audit-report_202610) | [Web Snapshots](https://web.archive.org/web/*/github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit*) Complete archive and dated snapshots proving public web presence
+
+- **Software Heritage:** [Repository capture, 7 December 2026](https://archive.softwareheritage.org/swh:1:dir:82c15e3922f79a70249ea4a74eb1d9aae64c8f7b;origin=https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit;visit=swh:1:snp:4de19fddac18246e2be363ca30fc29757ed41e31;anchor=swh:1:rev:aeeb66fa42345954dbc639d49fdcdd0d8ccd5aef)
 
 The archival stack was designed to support dissemination, reproducibility and national long-term preservation. The rationale is documented in the [Permanent Archive README](blockchain-and-archival-verification/README.md#rationale-for-platform-selection).  
 
