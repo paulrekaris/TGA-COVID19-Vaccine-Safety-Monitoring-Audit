@@ -118,6 +118,7 @@
 - README: refined two sentences to match the audit's agency-level, no-intent scope.
 - Primary sources: added a file index listing each held document with a link, linked from the folder README.
 - Blockchain and archival verification records: added Software Heritage to the Rationale for Platform Selection list.
+- Blockchain and archival verification records: updated the Zenodo section to the 1.9.7 version DOI and release date.
 
 # Version 1.9.7 (1 December 2026)
 

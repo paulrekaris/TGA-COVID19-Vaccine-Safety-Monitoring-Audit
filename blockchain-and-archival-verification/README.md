@@ -187,9 +187,10 @@ AWA is a selective web archive operated by the National Library of Australia. Th
 
 ## Zenodo Archive
 
-**DOI:** 10.5281/zenodo.17731054 (all versions)   
-**Version:** v1.9.5         
-**Date:** 7 September 2026       
+**DOI:** 10.5281/zenodo.17731054 (all versions)  
+**Version DOI:** 10.5281/zenodo.24706077  
+**Version:** v1.9.7  
+**Date:** 1 December 2026  
 **Title:** Documentation Gap Analysis: Independent Audit of TGA COVID-19 Vaccine Safety Monitoring Plan     
 **Author:** Paul Rekaris     
 **Licence:** CC BY 4.0     
@@ -198,7 +199,7 @@ AWA is a selective web archive operated by the National Library of Australia. Th
 
 ### Significance
 
-Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed long-term archiving for research outputs of all kinds. The repository is linked directly to GitHub, enabling automatic archiving of each release with a versioned DOI. As the primary citable identifier for this audit, the Zenodo DOI provides stable academic referencing independent of any single platform. CERN backing provides institutional credibility and a long-term preservation commitment¹⁵. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a persistent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
+Zenodo is a general-purpose open research repository operated by CERN and developed under the European OpenAIRE programme. It provides DOI-backed long-term archiving for research outputs of all kinds. As the primary citable identifier for this audit, the Zenodo DOI provides stable academic referencing independent of any single platform. CERN backing provides institutional credibility and a long-term preservation commitment¹⁵. Each major release receives its own versioned DOI, enabling precise citation of specific versions, while a persistent concept DOI (10.5281/zenodo.17731054) links all versions and always resolves to the latest release.
 
 ### Access
 
