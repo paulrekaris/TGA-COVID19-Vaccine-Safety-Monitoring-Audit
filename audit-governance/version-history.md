@@ -17,7 +17,7 @@
 - [Version 1.9.6 (16 October 2026) — Ratings Revision and Quality Assurance](#version-196-16-october-2026--ratings-revision-and-quality-assurance)
 - [Version 1.9.5 (7 September 2026)](#version-195-7-september-2026)
 - [Version 1.9.4 (5 August 2026)](#version-194-5-august-2026)
-- [Version 1.9.3 (14 June 2026)](#version-193-14-june-2026)
+- [Version 1.9.3 (16 June 2026)](#version-193-16-june-2026)
 - [Version 1.9.2 (26 March 2026)](#version-192-26-march-2026)
 - [Version 1.9.1 (7 February 2026)](#version-191-7-february-2026)
 - [Version 1.9 (14 January 2026)](#version-19-14-january-2026)
@@ -505,7 +505,7 @@ Safety, 11:2042098620909614, alongside the existing ICH E2E/CIOMS traceability c
 ### OAIC and Ombudsman Case Management updates
 - Updated dates and case notes to include advise received from OAIC and Ombudsman on progress of respective cases
 
-# Version 1.9.3 (14 June 2026)
+# Version 1.9.3 (16 June 2026)
 
 [Release Notes](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/releases/tag/1.9.3)
 
