@@ -124,6 +124,7 @@
 - Blockchain and archival verification records: refined the Internet Archive update dates to match the permanent archive records of 22 December 2026.
 - Blockchain and archival verification records: refined wording on discoverability, Arweave storage, academic standards and platform independence to avoid absolute claims.
 - Blockchain and archival verification records: added a short explanation of how the word "permanent" is used, with reference to ISO 14721 and ISO 15489-1.
+- Blockchain and archival verification records: refined the Internet Archive time zone note.
 
 # Version 1.9.7 (1 December 2026)
 

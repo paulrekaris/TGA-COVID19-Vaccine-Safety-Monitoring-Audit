@@ -431,7 +431,7 @@ To view historical snapshots:
 
 ## Internet Archive – Direct Upload
 
-Internet Archive dates are shown in Pacific Time, as recorded by the Archive.
+Dates are as recorded by the Internet Archive and can differ by a day depending on the time zone used. Times marked UTC are in UTC, and AEDT equivalents are given where shown.
 
 ### Current Version (v1.9.7) — Full Repository
 **Original Upload Date:** 2026-12-01 05:29 UTC  
