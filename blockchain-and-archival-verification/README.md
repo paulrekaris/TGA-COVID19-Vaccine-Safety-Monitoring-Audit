@@ -92,6 +92,7 @@ The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuf
 **National Preservation and Decentralised Verification**
 - **National Library of Australia (AWA)**: Legal deposit confirming heritage preservation as a significant Australian policy publication
 - **Internet Archive**: International web preservation via direct upload and Wayback Machine snapshots
+- **Software Heritage**: Non-profit archive of public source code, launched by Inria and partnered with UNESCO²¹ ²²; holds a capture of the repository and its commit history, identified by an intrinsic identifier (SWHID) that can be checked against the content
 - **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded¹²
 - **Bitcoin timestamp**: OpenTimestamps OP_RETURN transaction; proof of existence recorded on the Bitcoin blockchain
 
@@ -585,4 +586,4 @@ The archival records in this folder and the [Permanent Archive Records PDF](perm
 
 [↑ Back to top](#table-of-contents)
 
-**Last updated:** 24 December 2026
+**Last updated:** 30 December 2026
