@@ -122,6 +122,7 @@
 - Blockchain and archival verification records: added Software Heritage to the opening paragraph and a link to the Document Archival and Timestamp Verification repository.
 - Blockchain and archival verification records: refined the SocArXiv section to show the all-versions and version 7 preprint DOIs, and noted that it holds the main audit report PDF only.
 - Blockchain and archival verification records: refined the Internet Archive update dates to match the permanent archive records of 22 December 2026.
+- Blockchain and archival verification records: refined wording on discoverability, Arweave storage, academic standards and platform independence to avoid absolute claims.
 
 # Version 1.9.7 (1 December 2026)
 

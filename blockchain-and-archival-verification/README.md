@@ -51,7 +51,7 @@ The method avoids a single point of failure, because each risk below is covered 
 
 The archive addresses five risks:
 
-- **Platform failure.** Web content cited in scholarship often disappears: one study found about one in five science, technology and medicine articles cited web content that could no longer be reached³. Code hosting is no safer: when Gitorious and Google Code closed in 2015, more than 1.5 million projects had to move⁴. The audit is held on independent platforms: GitHub, Zenodo, Harvard Dataverse, Mendeley Data, SSRN and SocArXiv.
+- **Platform failure.** Web content cited in scholarship often disappears: one study found about one in five science, technology and medicine articles cited web content that could no longer be reached³. Code hosting is no safer: when Gitorious and Google Code closed in 2015, more than 1.5 million projects had to move⁴. The audit is held on separate platforms: GitHub, Zenodo, Harvard Dataverse, Mendeley Data, SSRN and SocArXiv.
 - **Loss in one country.** Copies sit in Australia (National Library of Australia), the United States (Harvard Dataverse, Internet Archive), Europe (Zenodo, Software Heritage) and the Netherlands (DANS, for Mendeley Data).
 - **Alteration or backdating, including by rewriting repository history.** Releases 1.9.2 and 1.9.7 carry SHA-256 hashes and Bitcoin OpenTimestamps proofs⁵⁻⁷, with an Arweave copy of the archive.
 - **Disputes over which version said what.** Ratings changed between releases, so each release is dated and versioned.
@@ -75,7 +75,7 @@ The design has limits:
 
 ## Rationale for Platform Selection
 
-Archival platforms were selected across three functional categories to prevent a single point of failure and to support dissemination, reproducibility, and national long-term preservation. Together they form a multi-layer stack that meets academic standards while supporting verification of each release.
+Archival platforms were selected across three functional categories to prevent a single point of failure and to support dissemination, reproducibility, and national long-term preservation. Together they form a multi-layer stack consistent with the LOCKSS principle and ISO 14721 (OAIS), as set out below, while supporting verification of each release.
 
 The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuff Safe")², the long-established digital preservation practice of keeping many copies in separate places so that no single archive, platform or jurisdiction is a single point of failure for material of enduring public significance.
 
@@ -93,7 +93,7 @@ The multi-layer approach follows the LOCKSS principle ("Lots of Copies Keep Stuf
 - **National Library of Australia (AWA)**: Legal deposit confirming heritage preservation as a significant Australian policy publication
 - **Internet Archive**: International web preservation via direct upload and Wayback Machine snapshots
 - **Software Heritage**: Non-profit archive of public source code, launched by Inria and partnered with UNESCO¹² ¹³; holds a capture of the repository and its commit history, identified by an intrinsic identifier (SWHID) that can be checked against the content
-- **Arweave**: Decentralised blockchain storage; data cannot be changed once recorded¹⁴
+- **Arweave**: Decentralised blockchain storage; an altered copy would no longer match the recorded transaction¹⁴
 - **Bitcoin timestamp**: OpenTimestamps OP_RETURN transaction; proof of existence recorded on the Bitcoin blockchain
 
 The blockchain and decentralised storage layers provide tamper-evident verification aligned with OSINT methodology, the ISO 19011¹⁵ evidence-based approach, and ISO 15489-1:2016¹ records management principles, so that each release can be independently verified and no single platform failure removes the record.
@@ -245,7 +245,7 @@ Harvard Dataverse is a research data repository run by Harvard University’s In
 
 ### Significance
 
-SSRN is a preprint repository for social science, law, economics, and public policy research⁹, owned by Elsevier and registered by ORCID. Listing ensures the audit appears in academic search results globally and is discoverable by researchers, parliamentary staff, legal practitioners, and journalists using academic search tools. The audit sits within the policy and governance research domain rather than medical preprint classification. Both SSRN and Mendeley Data are Elsevier platforms, providing discoverability within the same academic ecosystem and a direct preprint-to-dataset link.
+SSRN is a preprint repository for social science, law, economics, and public policy research⁹, owned by Elsevier and registered by ORCID. Listing supports the audit appearing in academic search results and being found by researchers, parliamentary staff, legal practitioners, and journalists using academic search tools. The audit sits within the policy and governance research domain rather than medical preprint classification. Both SSRN and Mendeley Data are Elsevier platforms, providing discoverability within the same academic ecosystem and a direct preprint-to-dataset link.
 
 ### Access
 **Direct Link:** https://ssrn.com/abstract=6333058  
@@ -270,7 +270,7 @@ SSRN is a preprint repository for social science, law, economics, and public pol
 
 ### Significance
 
-SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science, with the University of Maryland Libraries as its institutional home¹⁹. Volunteer moderators screen submissions for scholarly content before they appear. This is not peer review²⁰. Acceptance ensures the audit is discoverable by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 7, which carries the revised ratings, was accepted on 17 December 2026.
+SocArXiv is an open access preprint platform for the social sciences operated by the Center for Open Science, with the University of Maryland Libraries as its institutional home¹⁹. Volunteer moderators screen submissions for scholarly content before they appear. This is not peer review²⁰. Acceptance supports discoverability by social science researchers, policy analysts, and open science practitioners using OSF and ORCID. The audit was accepted following pre-moderation on 17 March 2026. Version 7, which carries the revised ratings, was accepted on 17 December 2026.
 
 This version reflects the audit report as updated after release 1.9.7. It holds the main audit report PDF only and is not the hash-verified release file, which is the ZIP recorded in the Bitcoin and Arweave sections.
 
@@ -390,7 +390,7 @@ Verify on-chain: [ViewBlock](https://viewblock.io/arweave/tx/TNVdy5y__FCWRvXA1pB
 Transaction independently verified via ViewBlock explorer ([screenshot](arweave-transaction-verification-2026-03-29.png)) on 29 March 2026 (block 1,884,750; 1,468 confirmations as at that date).
 
 ### Significance   
-Arweave provides decentralised storage, designed for long-term retention¹⁴, of the complete audit archive. The archived file cannot be changed once recorded on the network, so any altered copy would no longer match the recorded transaction. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
+Arweave provides decentralised storage, designed for long-term retention¹⁴, of the complete audit archive. Any altered copy of the archived file would no longer match the recorded transaction. Transactions are verified on the Arweave blockchain and stored across the distributed network. Arweave's verification documentation draws the same distinction between storage integrity (the data is held on the network) and delivery integrity (a gateway served the correct bytes) ([ar.io](https://docs.ar.io/learn/verification/)). The release ZIP is downloaded back and its SHA-256 compared with the original, so retrieval is verified, not assumed.
 
 ### Access   
 **Current Version (v1.9.7)**      
