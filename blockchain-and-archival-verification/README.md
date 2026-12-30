@@ -433,7 +433,7 @@ Internet Archive dates are shown in Pacific Time, as recorded by the Archive.
 
 ### Current Version (v1.9.7) — Full Repository
 **Original Upload Date:** 2026-12-01 05:29 UTC  
-**Updated:** 2026-12-06 (file replaced with an updated copy)  
+**Updated:** File replaced with updated copies on 6, 13 and 14 December 2026, most recently on 17 December 2026, 00:04 UTC (11:04 am AEDT), as at 22 December 2026  
 **Identifier:** tga-covid-19-vaccine-safety-monitoring-audit-v-1.9.7  
 **Archive ARK:** ark:/13960/s24cvzg11md  
 **Licence:** CC BY 4.0  
@@ -510,7 +510,7 @@ This audit is protected by multiple independent verification methods:
 - **NIH National Library of Medicine Dataset Catalog:** lists the Zenodo, Mendeley Data and Harvard Dataverse records of the audit (metadata only)
 - **Bitcoin:** Cryptographic timestamp proving existence on 3 December 2026 (block 978564)
 - **Arweave:** Decentralised storage of the release file, retrievable by anyone to check the timestamp
-- **Internet Archive:** Web presence verification with dated snapshots, and preservation copies of the repository and audit report (both updated 7 December 2026)
+- **Internet Archive:** Web presence verification with dated snapshots, and preservation copies of the repository and audit report
 - **Software Heritage:** holds a capture of the repository and its history at revision aeeb66f, taken 7 December 2026
 - **GitHub:** Public version control with complete history
 
