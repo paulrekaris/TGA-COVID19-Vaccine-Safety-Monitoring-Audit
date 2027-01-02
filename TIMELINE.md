@@ -73,6 +73,7 @@ This timeline documents the full chronology of FOI requests, Information Commiss
   - There is "no single specific evaluation report outlining or benchmarking us against the elements of that plan".
   - Producing the documents sought would involve "some difficulty" and "a vast volume of documents that would relate to our day-to-day work since February 2021".
   - 148 safety signals were investigated and 57 regulatory actions taken — the audit found that no documentation linked specific signals to specific actions.
+  - Summing up the material it had cited (safety signals investigated, product information updates, its adverse event database and FOI releases), it said each "is evidence of us working toward the principles and objectives contained in that [plan]", after saying earlier in the same answer that it has "ample documentation demonstrating compliance with the principles and objectives of that COVID vaccine safety monitoring plan".
 
 - [Hansard](https://www.aph.gov.au/Parliamentary_Business/Hansard/Hansard_Display?bid=committees/estimate/29000/&sid=0003) | [Video (timestamped 2:30:40–2:37:00)](https://www.youtube.com/watch?v=YLFNBFdICU0&t=9040s) | [Senate primary sources](primary-sources/senate-community-affairs-legislation-committee/README.md)
 
@@ -141,4 +142,4 @@ IC review MR25/01153 (lodged June 2025) — pending. Based on the precedent of M
 
 *For detailed analysis of each Commonwealth process, see the [Main Audit Report](analysis/documentation-gap-analysis-audit-report.pdf) and [Supporting Documentation](README.md#supporting-documentation).*
 
-**Last updated:** 19 December 2026
+**Last updated:** 2 January 2027

@@ -296,6 +296,7 @@ The TGA told the Senate that:
   - There is "no single specific evaluation report outlining or benchmarking us against the elements of that plan".
   - Producing the documents sought would involve “some difficulty” and “a vast volume of documents that would relate to our day-to-day work since February 2021”.
   - It investigated 148 safety signals (150 in the answer to QON 559).
+  - Summing up the material it had cited (safety signals investigated, product information updates, its adverse event database and FOI releases), it said each "is evidence of us working toward the principles and objectives contained in that [plan]", after saying earlier in the same answer that it has "ample documentation demonstrating compliance with the principles and objectives of that COVID vaccine safety monitoring plan".
 
 The audit concludes that:
 
@@ -1080,7 +1081,7 @@ Special thanks to **Dr Julie Sladden** and **Dr Maryanne Demasi** for collaborat
 ## Version History and Maintenance
 
 **Document Version:** 1.9.7   
-**Last Updated:** 30 December 2026  
+**Last Updated:** 2 January 2027  
 **First Published:** 27 November 2025  
 **Archive:** Zenodo DOI current. Bitcoin and Arweave records verified for release 1.9.7 (5 and 6 December 2026). 
 

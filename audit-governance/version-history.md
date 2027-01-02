@@ -43,6 +43,7 @@
 
 - FAQ Q18 and Senate evidence README: added the TGA's statement to the Senate that there is "ample information in the public domain which provides evidence of compliance with the plan", with the audit's finding that the public record does not support it.
 - Overview page, FAQ Q18 and README: expanded the account of the TGA's 9 October 2025 Senate evidence to quote its answers on producing the Plan's documents in full, and replaced two FAQ Q18 bullets with the verbatim wording and attribution from Hansard.
+- README, FAQ Q18 and timeline: added the TGA's summary to the Senate that the material it cited is "evidence of us working toward the principles and objectives contained in that" plan, quoted from Hansard with its earlier statement of compliance.
 - ISO checklist: added the TGA's October 2023 pharmacovigilance FAQ to the references as the source for the statement that the TGA has not adopted EMA GVP Module IX. The references that follow are renumbered.
 - Main audit report: added the TGA's October 2023 pharmacovigilance FAQ as a footnote and reference for the statement that the TGA has not adopted EMA GVP Module IX.
 - Main audit report: added the TGA's Senate statement that there is ample information in the public domain showing compliance to Finding 2, with the audit's finding that it could not be verified, and added the Documentary verifiability paper and the Trial Site News article to the publications and public interest reporting lists.

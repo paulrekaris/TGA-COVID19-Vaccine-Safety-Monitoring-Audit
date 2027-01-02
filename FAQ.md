@@ -477,6 +477,7 @@ In testimony to the Senate Community Affairs Legislation Committee on 9 October 
 - It has “ample documentation demonstrating compliance with the principles and objectives of that COVID vaccine safety monitoring plan”.
 - There is “no single specific evaluation report outlining or benchmarking us against the elements of that plan”.
 - There is “ample information in the public domain which provides evidence of compliance with the plan”, citing 148 safety signals investigated, 57 updates to product information and consumer medicine information, the adverse event notification database and documents released under FOI.
+- Summing up the material it had cited (safety signals investigated, product information updates, its adverse event database and FOI releases), it said each “is evidence of us working toward the principles and objectives contained in that [plan]”.
 - Asked whether the documents associated with the Plan could be produced: “There would be some difficulty in doing that. … the five key themes outlined in that report essentially describe our day-to-day processes. This is our standard sort of process in terms of post market surveillance and pharmacovigilance. There would be a vast volume of documents that would relate to our day-to-day work since February 2021.”
 - On FOI, Professor Lawler said: “We’re very happy to receive any requests for freedom of information.”
 
@@ -784,7 +785,7 @@ I don’t claim to have all the answers. I’m simply someone who asked question
 
 -----
 
-**Last Updated:** 30 December 2026   
+**Last Updated:** 2 January 2027   
 **Licence:** CC BY 4.0
 
 
