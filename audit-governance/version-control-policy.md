@@ -42,7 +42,7 @@ Blockchain verification is applied only to major updates (X.0.0) or to releases 
 
 The repository is updated for material new evidence, significant corrections, substantive methodological or analytical changes, major developments in related oversight proceedings, or publication-related revisions. Routine procedural developments, minor correspondence and other changes that do not materially affect the research record may not result in an update.
 
-Best efforts are made to document substantive changes. The Version History log is maintained on a best-efforts basis and is not exhaustive. For a complete record of all changes, refer to the repository's commit history.
+Best efforts are made to document substantive changes. The Version History log is maintained on a best-efforts basis and is not exhaustive. For a complete record of all changes, refer to the repository's [commit history](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/commits/main). The [commit activity chart](https://github.com/paulrekaris/TGA-COVID19-Vaccine-Safety-Monitoring-Audit/graphs/commit-activity) shows the number of commits over time. It does not show how significant a change was.
 
 **Live and fixed versions:** The live repository and website may include changes made since the latest release. Following Keep a Changelog principles¹¹, significant unreleased changes are recorded at the top of the Version History until the next release. Each tagged GitHub release¹² and its Zenodo version DOI¹⁸ is the fixed version for citation and checking. The repository distinguishes between revisions to the live working record and formally issued releases. This approach is informed by the records integrity principles of ISO 15489-1:2016², the audit report preparation, dating and distribution provisions of ISO 19011:2018 (6.5.1 and 6.5.2)¹, and the Revision and Release principles described by Klump et al. (2021)³⁰. DataCite's versioning guidance³¹ covers identifying and linking individual versions. Git commits record changes to the live repository; tagged GitHub releases and their Zenodo version DOIs identify the released versions intended for citation and checking. The live repository may be ahead of the latest release. Files identified as belonging to a release must correspond to that release.
 
@@ -294,6 +294,6 @@ Version history combined with OSINT documentation enables accountability infrast
 
 31. DataCite. (n.d.). *Versioning*. DataCite Support. <https://support.datacite.org/docs/versioning>
 
-**Last updated**: 24 December 2026
+**Last updated**: 2 January 2027
 
 [↑ Back to top](#table-of-contents)
